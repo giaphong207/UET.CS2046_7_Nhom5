@@ -1,4 +1,4 @@
-"""qa_baseline.py - D3: QA chéo độc lập cho dữ liệu, chỉ số chia tập và kết quả baseline.
+"""qa_baseline.py (v0.2) - D3: QA chéo độc lập cho dữ liệu, chỉ số chia tập và kết quả baseline.
 
 Script KHÔNG import code của A, B hay C. Chỉ dùng numpy, pandas, scikit-learn.
 
@@ -8,8 +8,15 @@ Kiểm tra:
      phân tầng, và trùng từng phần tử với phép chia chuẩn seed 42 (70/15/15).
   3. Vector đặc trưng dùng chung giữa các tập (chỉ thống kê, không xóa gì).
   4. Kết quả đã báo cáo của A và C trên Validation: cùng split chưa (tổng ma trận nhầm lẫn,
-     số mẫu dương), AP của Dummy bằng tỷ lệ dương, độ lệch AP giữa A và C.
+     số mẫu dương), AP của Dummy bằng tỷ lệ dương, độ lệch AP giữa A và C, và tính lại
+     F1/F2 từ tp/fp/fn để so với số báo cáo.
   5. (Tùy chọn) Tự chạy lại Dummy, Logistic Regression, Random Forest để đối chiếu.
+  6. (Tùy chọn) Kiểm số TEST của B: tính lại ma trận nhầm lẫn và AP từ test_predictions.npz.
+
+Phép chia chuẩn mặc định (--ref-method b) là của B: train_test_split(test_size=0.30) rồi chia
+đôi phần còn lại, stratify, seed 42 (B, C và B4 đều dùng). --ref-method a là cách của A
+(tách test trước, kích thước round(0.15*N)); hai cách cho cùng kích thước nhưng khác phần tử.
+Nếu truyền cả --split-npz (A) và --idx-dir (B), script còn so hai bộ chỉ số với nhau.
 
 Ví dụ:
   python qa_baseline.py --data data/diabetes_binary_health_indicators_BRFSS2015.csv \\
@@ -18,6 +25,9 @@ Ví dụ:
       --c-metrics results_C_baseline_none.csv --rerun-lr
 
   python qa_baseline.py --data ... --idx-dir <thu_muc_idx_cua_B>     # kiểm idx của B
+  python qa_baseline.py --data ... --idx-dir <idx_B> --split-npz <npz_A>   # A có trùng B không
+  python qa_baseline.py --data ... --idx-dir <idx_B> --b-npz test_predictions.npz \\
+      --b-final final_test_metrics.csv                                  # kiểm số TEST của B
 
 Mã thoát: 0 nếu không có mục FAIL, 1 nếu có.
 """
@@ -106,38 +116,46 @@ def check_data(args):
 
 
 # --------------------------------------------------------------------------- 2. Chia tập
-def reference_splits(y):
-    """Phép chia chuẩn của nhóm: stratified 70/15/15, seed 42, kích thước round(0.15*N)."""
+def reference_splits(y, method="b"):
+    """Phép chia chuẩn của nhóm. method "b": cách của B/C/B4 (test_size 0.30 rồi chia đôi);
+    method "a": cách của A (tách test trước, kích thước round(0.15*N))."""
     from sklearn.model_selection import train_test_split
     y = np.asarray(y)
     idx = np.arange(len(y))
-    n_test = int(round(len(y) * 0.15))
-    n_val = int(round(len(y) * 0.15))
-    remain, test = train_test_split(idx, test_size=n_test, random_state=SEED, stratify=y)
-    train, val = train_test_split(remain, test_size=n_val, random_state=SEED, stratify=y[remain])
+    if method == "a":
+        n = int(round(len(y) * 0.15))
+        remain, test = train_test_split(idx, test_size=n, random_state=SEED, stratify=y)
+        train, val = train_test_split(remain, test_size=n, random_state=SEED, stratify=y[remain])
+    else:
+        train, tmp = train_test_split(idx, test_size=0.30, random_state=SEED, stratify=y)
+        val, test = train_test_split(tmp, test_size=0.50, random_state=SEED, stratify=y[tmp])
     return {"train": np.sort(train), "validation": np.sort(val), "test": np.sort(test)}
 
 
 def load_splits(args):
+    """Trả về danh sách (dict ba tập, nguồn). Có thể có cả file của A và idx của B."""
+    out = []
     if args.split_npz:
         with np.load(args.split_npz, allow_pickle=False) as arc:
-            return {k: arc[k] for k in arc.files}, args.split_npz
+            out.append(({k: arc[k] for k in arc.files}, f"A:{args.split_npz}"))
     if args.idx_dir:
         root = Path(args.idx_dir)
-        out = {}
+        got = {}
         for name, options in (("train", ("idx_train.npy",)),
                               ("validation", ("idx_val.npy", "idx_validation.npy")),
                               ("test", ("idx_test.npy",))):
             found = next((root / o for o in options if (root / o).is_file()), None)
             if found is None:
                 record("FAIL", f"Tìm idx {name}", f"Không thấy {options} trong {root}")
-                return None, str(root)
-            out[name] = np.load(found, allow_pickle=False)
-        return out, str(root)
-    return None, None
+                got = None
+                break
+            got[name] = np.load(found, allow_pickle=False)
+        if got is not None:
+            out.append((got, f"B:{root}"))
+    return out
 
 
-def check_splits(splits, source, y, X):
+def check_splits(splits, source, y, X, method="b"):
     n = len(y)
     if set(splits) != set(SPLIT_NAMES):
         record("FAIL", "Tên các tập chia", f"{sorted(splits)} (chuẩn: {SPLIT_NAMES})")
@@ -156,12 +174,13 @@ def check_splits(splits, source, y, X):
     record("PASS" if exhaustive else "FAIL", "Ba tập rời nhau và phủ đủ 0..N-1")
     if not exhaustive:
         return None
-    ref = reference_splits(y)
+    ref = reference_splits(y, method)
     ref_sizes = {k: len(v) for k, v in ref.items()}
     record("PASS" if sizes == ref_sizes else "FAIL", "Kích thước đúng 70/15/15",
            f"{sizes} (chuẩn {ref_sizes})")
     same = all(np.array_equal(np.sort(splits[k]), ref[k]) for k in SPLIT_NAMES)
-    record("PASS" if same else "FAIL", "Trùng từng phần tử với phép chia chuẩn seed 42")
+    record("PASS" if same else "FAIL", f"Trùng từng phần tử với phép chia chuẩn seed 42 (cách {method.upper()})",
+           "" if same else f"{source} khác phép chia chuẩn; nếu hợp lệ về kích thước thì có thể chỉ khác cách chia (thử --ref-method a/b)")
     prev = float(np.mean(y))
     for k in SPLIT_NAMES:
         frac = float(np.mean(np.asarray(y)[splits[k]]))
@@ -194,7 +213,9 @@ def load_reported(path, label):
         key = str(r["model"]).split("_")[0]  # B0_dummy -> B0
         if key in ("B0", "B1", "B2", "B3"):
             rows[key] = dict(ap=float(r[ap_col]), tp=int(r[pick["tp"]]), fp=int(r[pick["fp"]]),
-                             fn=int(r[pick["fn"]]), tn=int(r[pick["tn"]]))
+                             fn=int(r[pick["fn"]]), tn=int(r[pick["tn"]]),
+                             f1=(float(r["f1_class1"]) if "f1_class1" in df.columns else None),
+                             f2=(float(r["f2_class1"]) if "f2_class1" in df.columns else None))
     return rows, has_test
 
 
@@ -211,6 +232,14 @@ def check_reported(rows, label, y, splits):
         else:
             record("FAIL", f"{label} {key}: KHÁC tập Validation chuẩn",
                    f"n={n:,} (chuẩn {n_val:,}), dương={pos:,} (chuẩn {pos_val:,}); số liệu không so sánh được")
+    for key, r in rows.items():
+        for name, beta, rep in (("F1", 1.0, r.get("f1")), ("F2", 2.0, r.get("f2"))):
+            if rep is None:
+                continue
+            calc = fbeta(r["tp"], r["fp"], r["fn"], beta)
+            d = abs(calc - rep)
+            record("PASS" if d <= 6e-4 else "FAIL", f"{label} {key}: tính lại {name} từ tp/fp/fn",
+                   f"tính {calc:.4f} / báo cáo {rep:.4f}")
     if "B0" in rows:
         expect = pos_val / n_val
         diff = abs(rows["B0"]["ap"] - expect)
@@ -267,6 +296,41 @@ def rerun(args, X, y, splits, a, c):
             record("INFO", f"Chạy lại {key}", f"AP Validation {ap:.4f} (không có số báo cáo để so)")
 
 
+def fbeta(tp, fp, fn, beta):
+    denom = (1 + beta ** 2) * tp + beta ** 2 * fn + fp
+    return (1 + beta ** 2) * tp / denom if denom else 0.0
+
+
+# --------------------------------------------------------------------------- 6. Số TEST của B
+def check_b_test(args):
+    """Tính lại ma trận nhầm lẫn và AP của B từ test_predictions.npz, so với final_test_metrics.csv.
+    Ngưỡng trong CSV bị làm tròn 4 chữ số nên cho phép lệch vài dòng (WARN), lệch lớn là FAIL."""
+    from sklearn.metrics import average_precision_score
+    z = np.load(args.b_npz)
+    y = z["y_test"].astype(int)
+    df = pd.read_csv(args.b_final)
+    record("INFO", "Test của B", f"{len(y):,} mẫu, {int(y.sum()):,} dương (file npz)")
+    names = {"primary": "primary", "stacking": "stacking", "random_forest": "random_forest",
+             "logistic": "logistic", "decision_tree": "decision_tree", "dummy": "dummy"}
+    for _, r in df.iterrows():
+        m = names.get(str(r["model"]))
+        if m is None or f"proba_{m}" not in z.files:
+            continue
+        p = z[f"proba_{m}"]
+        h = (p >= float(r["threshold"])).astype(int)
+        tp = int(((h == 1) & (y == 1)).sum()); fp = int(((h == 1) & (y == 0)).sum())
+        fn = int(((h == 0) & (y == 1)).sum()); tn = int(((h == 0) & (y == 0)).sum())
+        rep = (int(r["n_tp"]), int(r["n_fp"]), int(r["n_fn"]), int(r["n_tn"]))
+        diff = max(abs(a - b) for a, b in zip((tp, fp, fn, tn), rep))
+        status = "PASS" if diff == 0 else ("WARN" if diff <= 10 else "FAIL")
+        record(status, f"B test {m} {r['threshold_rule']}: ma trận nhầm lẫn",
+               f"tính {(tp, fp, fn, tn)} / báo cáo {rep}")
+        if r["threshold_rule"] == df["threshold_rule"].iloc[0]:
+            ap = float(average_precision_score(y, p))
+            record("PASS" if abs(ap - float(r["AP"])) <= 6e-4 else "FAIL", f"B test {m}: AP",
+                   f"tính {ap:.4f} / báo cáo {float(r['AP']):.4f}")
+
+
 # --------------------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -278,6 +342,10 @@ def main():
     ap.add_argument("--tol", type=float, default=0.002, help="dung sai AP giữa hai bên (mặc định 0.002)")
     ap.add_argument("--rerun-lr", action="store_true", help="tự chạy lại Logistic Regression và so AP")
     ap.add_argument("--rerun-rf", metavar="N,DEPTH", help="tự chạy lại Random Forest, ví dụ 300,12 hoặc 300,none")
+    ap.add_argument("--ref-method", choices=["a", "b"], default="b",
+                    help="cách chia chuẩn: b = B/C/B4 (mặc định), a = A")
+    ap.add_argument("--b-npz", help="test_predictions.npz của B")
+    ap.add_argument("--b-final", help="final_test_metrics.csv của B (dùng cùng --b-npz)")
     ap.add_argument("--expect-sha", help="SHA-256 ghi trong README")
     ap.add_argument("--expect-rows", type=int, default=253680)
     ap.add_argument("--expect-positives", type=int, default=35346)
@@ -289,11 +357,20 @@ def main():
     splits, a_rows, c_rows = None, None, None
     if loaded is not None:
         X, y = loaded
-        raw, source = load_splits(args)
-        if raw is not None:
-            splits = check_splits(raw, source, y, X)
-        else:
+        sources = load_splits(args)
+        checked = []
+        for raw, source in sources:
+            sp = check_splits(raw, source, y, X, args.ref_method)
+            if sp is not None:
+                checked.append((source, sp))
+        if len(sources) == 2:
+            a, b = sources[0][0], sources[1][0]
+            same = all(k in a and k in b and np.array_equal(np.sort(a[k]), np.sort(b[k])) for k in SPLIT_NAMES)
+            record("PASS" if same else "FAIL", "Chỉ số của A trùng chỉ số của B",
+                   "" if same else "hai bộ chỉ số khác nhau: không so sánh số của A và B/C trực tiếp được")
+        if not sources:
             record("INFO", "Kiểm tra chia tập", "Bỏ qua: không có --split-npz hoặc --idx-dir")
+        splits = checked[-1][1] if checked else None
         if splits is not None:
             if args.a_metrics:
                 a_rows, _ = load_reported(args.a_metrics, "A")
@@ -307,8 +384,10 @@ def main():
                 compare_ac(a_rows, c_rows, args.tol)
             if args.rerun_lr or args.rerun_rf:
                 rerun(args, X, y, splits, a_rows, c_rows)
-        elif raw is not None:
+        elif sources:
             record("INFO", "Bỏ qua so sánh kết quả", "vì chia tập không hợp lệ")
+    if args.b_npz and args.b_final:
+        check_b_test(args)
 
     counts = {s: sum(1 for r in RESULTS if r["status"] == s) for s in ("PASS", "WARN", "FAIL", "INFO")}
     print("\nTổng kết:", counts)
