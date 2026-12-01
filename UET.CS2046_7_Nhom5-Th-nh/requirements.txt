@@ -1,0 +1,12 @@
+# --- Core (B1 + B2/B3) ---
+pandas==2.2.3
+numpy==2.1.3
+scikit-learn==1.5.2
+imbalanced-learn==0.12.4
+matplotlib==3.9.2
+
+# --- XGBoost (mô hình boosting chính: B3/A1; CPU, tree_method=hist) ---
+xgboost==3.4.1
+
+# chỉ cho tests/smoke_test.sh
+pytest>=8

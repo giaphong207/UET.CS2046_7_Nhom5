@@ -1,0 +1,19 @@
+{
+  "aligned": true,
+  "reasons_if_not": [],
+  "rule": "21 cot dac trung giong het ten/thu tu/gia tri tung dong VA (Diabetes_012 == 2) <=> (Diabetes_binary == 1)",
+  "crosstab_3class_x_binary": {
+    "3class=0": {
+      "binary=0": 213703,
+      "binary=1": 0
+    },
+    "3class=1": {
+      "binary=0": 4631,
+      "binary=1": 0
+    },
+    "3class=2": {
+      "binary=0": 0,
+      "binary=1": 35346
+    }
+  }
+}

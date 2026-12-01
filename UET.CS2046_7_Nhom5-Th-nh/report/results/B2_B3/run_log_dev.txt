@@ -1,0 +1,195 @@
+
+===== RUN 2026-11-27 07:04:19 =====
+07:04:19 [INFO] code_version = 2026-11-25.3
+07:04:19 [INFO] phase = dev
+07:04:19 [INFO] seed = 42
+07:04:19 [INFO] n_folds = 3
+07:04:19 [INFO] n_boot = 1000
+07:04:19 [INFO] fast = False
+07:04:19 [INFO] beta(F2) = 2
+07:04:19 [INFO] n_jobs = 2
+[version] 2026-11-25.3 | PHASE=dev: KHONG dung TEST
+[OK] Du lieu: /kaggle/input/datasets/alexteboul/diabetes-health-indicators-dataset/diabetes_binary_health_indicators_BRFSS2015.csv
+[data] ma bam: sha256=19f367e3e3350768... | size=22,738,154 bytes
+[data] shape=(253680, 22) | target='Diabetes_binary' | phan bo: {0.0: 0.8607, 1.0: 0.1393}
+[prep] raw (khong dedup, giu nhan) raw=253,680 -> final=253,680 | doi 0 nhan/0 nhom | gop 0
+[prep] dedup (giu nhan)       raw=253,680 -> final=229,474 | doi 0 nhan/0 nhom | gop 0
+[prep] noise-majority (khong dedup) raw=253,680 -> final=253,680 | doi 1,640 nhan/1,566 nhom | gop 0
+[data] 253,680 dong / 227,908 vector khac nhau | ban sao 25,772 (10.16%) | 1,566 nhom nhan xung dot = 5,218 dong (2.06%) | bo phieu da so doi 1,640 nhan (0.65%)
+[split] train=177,576 | val=38,052 | test=38,052 (seed=42)
+[split] ty le lop benh (train/val/test): 0.1393 / 0.1393 / 0.1393
+[canonical] dữ liệu KHỚP bản chuẩn | split KHỚP shared_splits
+
+========================================================================
+7.2b TIM SIEU THAM SO (3-fold CV tren TRAIN, theo AP, khong trong so)
+========================================================================
+[tune] XGBoost best: {'n_estimators': 150, 'learning_rate': 0.1, 'max_depth': 4, 'cv_AP': 0.4365} (12 cau hinh, 3-fold, theo AP)
+[tune] RandomForest best: {'n_estimators': 300, 'max_depth': 12, 'cv_AP': 0.4304} (theo AP)
+[tune] xong sau 318s -> tham so da lock vao build_model()
+
+========================================================================
+ABLATION - YEU TO TIEN XU LY (CV tren TRAIN)
+========================================================================
+                     setting  n_final  cv_AP  delta_AP  cv_recall_1  cv_f1_macro
+ raw (khong dedup, giu nhan) 118384.0 0.4065       0.0       0.1565       0.5837
+            dedup (giu nhan) 110616.0 0.4065       0.0       0.1519       0.5810
+noise-majority (khong dedup) 118384.0 0.4065       0.0       0.1577       0.5842
+
+========================================================================
+MA TRAN: 6 model x 5 resample (CV tren TRAIN)
+========================================================================
+  [cv] dummy          x none         AP=0.1393 R1=0.000 F1m=0.463 (0.1s)
+  [cv] logistic       x none         AP=0.4065 R1=0.157 F1m=0.584 (1.3s)
+  [cv] logistic       x class_weight AP=0.4050 R1=0.766 F1m=0.634 (1.4s)
+  [cv] logistic       x smote        AP=0.4038 R1=0.763 F1m=0.633 (4.9s)
+  [cv] logistic       x adasyn       AP=0.4029 R1=0.780 F1m=0.625 (23.3s)
+  [cv] logistic       x undersample  AP=0.4051 R1=0.769 F1m=0.634 (0.8s)
+  [cv] decision_tree  x none         AP=0.1895 R1=0.329 F1m=0.592 (1.9s)
+  [cv] decision_tree  x class_weight AP=0.1849 R1=0.291 F1m=0.586 (2.0s)
+  [cv] decision_tree  x smote        AP=0.1885 R1=0.330 F1m=0.589 (6.4s)
+  [cv] decision_tree  x adasyn       AP=0.1892 R1=0.332 F1m=0.589 (25.0s)
+  [cv] decision_tree  x undersample  AP=0.2021 R1=0.651 F1m=0.555 (0.7s)
+  [cv] random_forest  x none         AP=0.4304 R1=0.114 F1m=0.560 (38.0s)
+  [cv] random_forest  x class_weight AP=0.4233 R1=0.724 F1m=0.649 (37.7s)
+  [cv] random_forest  x smote        AP=0.4216 R1=0.751 F1m=0.639 (67.0s)
+  [cv] random_forest  x adasyn       AP=0.4186 R1=0.773 F1m=0.628 (86.1s)
+  [cv] random_forest  x undersample  AP=0.4265 R1=0.793 F1m=0.626 (14.1s)
+  [cv] primary        x none         AP=0.4365 R1=0.167 F1m=0.594 (3.2s)
+  [cv] primary        x class_weight AP=0.4360 R1=0.795 F1m=0.629 (3.3s)
+  [cv] primary        x smote        AP=0.4294 R1=0.784 F1m=0.629 (8.3s)
+  [cv] primary        x adasyn       AP=0.4253 R1=0.809 F1m=0.619 (26.1s)
+  [cv] primary        x undersample  AP=0.4297 R1=0.795 F1m=0.627 (1.3s)
+  [cv] stacking       x none         AP=0.4358 R1=0.210 F1m=0.615 (138.2s)
+  [cv] stacking       x class_weight AP=0.4356 R1=0.150 F1m=0.584 (141.9s)
+  [cv] stacking       x smote        AP=0.2933 R1=0.079 F1m=0.525 (256.5s)
+  [cv] stacking       x adasyn       AP=0.2908 R1=0.123 F1m=0.552 (275.0s)
+  [cv] stacking       x undersample  AP=0.4298 R1=0.787 F1m=0.631 (45.9s)
+
+[CHON] strategy = 'class_weight' (CV AP=0.436, recall_1=0.7954) - trong nhom F1macro gan toi da
+
+========================================================================
+NGHIEM PHU: 3-lop (lop thieu ~1,8%)
+========================================================================
+[3-lop] thang hang voi file nhi phan -> chi dung TRAIN chinh (177,576 dong)
+[3-lop] strategy=none         AP(cua lop 2)=0.4347 | F1macro=0.4005
+[3-lop] strategy=class_weight AP(cua lop 2)=0.4125 | F1macro=0.4207
+
+========================================================================
+DO NHAY VOI TRUNG LAP: GroupKFold theo nhom vector (chi TRAIN)
+========================================================================
+[nhom] TRAIN 177,576 dong / 162,300 nhom vector | nhom lon nhat = 42 dong
+[nhom] AP stratified  = 0.4360 (sd 0.0035)
+[nhom] AP group split = 0.4350 (sd 0.0038)
+[nhom] chenh lech     = -0.0010 -> ket qua KHONG nhay
+
+========================================================================
+VAL: fit TRAIN -> chon nguong F2 tren VAL (chua cham TEST)
+========================================================================
+[val] B0_dummy           thr_0.5        AP=0.1393 R1=0.000 P1=0.000 F2=0.000 AUC=0.500
+[val] B0_dummy           thr_val_maxF2  AP=0.1393 R1=1.000 P1=0.139 F2=0.447 AUC=0.500
+[val] B1_logistic        thr_0.5        AP=0.4039 R1=0.162 P1=0.537 F2=0.188 AUC=0.821
+[val] B1_logistic        thr_val_maxF2  AP=0.4039 R1=0.836 P1=0.281 F2=0.599 AUC=0.821
+[val] B1b_decision_tree  thr_0.5        AP=0.1923 R1=0.337 P1=0.289 F2=0.326 AUC=0.600
+[val] B1b_decision_tree  thr_val_maxF2  AP=0.1923 R1=0.337 P1=0.289 F2=0.326 AUC=0.600
+[val] B2_random_forest   thr_0.5        AP=0.4231 R1=0.105 P1=0.592 F2=0.126 AUC=0.824
+[val] B2_random_forest   thr_val_maxF2  AP=0.4231 R1=0.805 P1=0.295 F2=0.598 AUC=0.824
+[val] B3_xgboost         thr_0.5        AP=0.4258 R1=0.164 P1=0.561 F2=0.191 AUC=0.829
+[val] B3_xgboost         thr_val_maxF2  AP=0.4258 R1=0.840 P1=0.284 F2=0.603 AUC=0.829
+[val] A1_xgboost         thr_0.5        AP=0.4256 R1=0.792 P1=0.304 F2=0.600 AUC=0.828
+[val] A1_xgboost         thr_val_maxF2  AP=0.4256 R1=0.829 P1=0.290 F2=0.604 AUC=0.828
+[val] A1_stacking        thr_0.5        AP=0.4274 R1=0.146 P1=0.568 F2=0.171 AUC=0.828
+[val] A1_stacking        thr_val_maxF2  AP=0.4274 R1=0.832 P1=0.288 F2=0.604 AUC=0.828
+
+[LOCK] da ghi report/results/B2_B3/locked_config.json
+========================================================================
+[OK] DEV XONG sau 1665s. TEST CHUA DUOC CHAM.
+     Buoc tiep: nhom xem val_metrics.csv + locked_config.json; khi KHOA ->
+     dat B_PHASE=test va chay lai (chi chay MOT LAN).
+========================================================================
+[deps] scikit-learn OK
+[deps] xgboost 3.4.1 OK (CPU, tree_method=hist)
+[tune] dung lai tham so B2/B3: XGB(n_est=150, lr=0.1, max_depth=4); RF(n_est=300, max_depth=12)
+[lock] dung locked_config.json cua B2/B3: strategy=class_weight | XGB={'n_estimators': 150, 'learning_rate': 0.1, 'max_depth': 4}
+07:32:05 [INFO] code_version = 2026-11-25.3
+07:32:05 [INFO] phase = dev
+07:32:05 [INFO] seed = 42
+07:32:05 [INFO] n_folds = 3
+07:32:05 [INFO] n_boot = 1000
+07:32:05 [INFO] fast = False
+07:32:05 [INFO] beta(F2) = 2
+07:32:05 [INFO] n_jobs = 2
+[version] 2026-11-25.3 | PHASE=dev: KHONG dung TEST | strategy=class_weight
+[OK] Du lieu: /kaggle/input/datasets/alexteboul/diabetes-health-indicators-dataset/diabetes_binary_health_indicators_BRFSS2015.csv
+[prep] raw=253,680 -> final=253,680 (giu du dong, khong dedup, giong B2/B3)
+[data] X=(253680, 21) | ty le lop benh=0.1393
+[split] DUNG LAI idx_*.npy tu report/results/B2_B3 -> train=177,576 val=38,052 test=38,052 (so lieu so sanh duoc)
+[verify] sha256(data)=19f367e3e3350768... | idx_train=5ea5ac1de346...
+[canonical] dữ liệu KHỚP bản chuẩn | split KHỚP shared_splits
+[verify] OK: du lieu + split khop B2/B3.
+[split] ty le lop benh (train/val): 0.1393 / 0.1393
+
+==========================================================================
+B4 - CHON LOC DAC TRUNG: phuong phap x so dac trung (CV tren TRAIN)
+==========================================================================
+  [cv] baseline       k=21 | AP=0.4360 R1=0.795 F1m=0.629 (3.3s)
+  [cv] variance       k=21 | AP=0.4360 R1=0.795 F1m=0.629 (3.2s)
+  [cv] variance       k=15 | AP=0.4280 R1=0.794 F1m=0.625 (3.2s)
+  [cv] variance       k=10 | AP=0.4136 R1=0.790 F1m=0.619 (2.9s)
+  [cv] variance       k= 5 | AP=0.3530 R1=0.741 F1m=0.587 (2.3s)
+  [cv] corr_dedup     k=21 | AP=0.4360 R1=0.795 F1m=0.629 (3.3s)
+  [cv] corr_dedup     k=15 | AP=0.4280 R1=0.794 F1m=0.625 (4.0s)
+  [cv] corr_dedup     k=10 | AP=0.4136 R1=0.790 F1m=0.619 (3.2s)
+  [cv] corr_dedup     k= 5 | AP=0.3530 R1=0.741 F1m=0.587 (2.7s)
+  [cv] mutual_info    k=21 | AP=0.4360 R1=0.795 F1m=0.629 (3.3s)
+  [cv] mutual_info    k=15 | AP=0.4296 R1=0.792 F1m=0.626 (46.2s)
+  [cv] mutual_info    k=10 | AP=0.4226 R1=0.791 F1m=0.623 (46.2s)
+  [cv] mutual_info    k= 5 | AP=0.4017 R1=0.767 F1m=0.615 (44.9s)
+  [cv] anova_f        k=21 | AP=0.4360 R1=0.795 F1m=0.629 (3.3s)
+  [cv] anova_f        k=15 | AP=0.4309 R1=0.791 F1m=0.627 (3.0s)
+  [cv] anova_f        k=10 | AP=0.4282 R1=0.789 F1m=0.625 (2.7s)
+  [cv] anova_f        k= 5 | AP=0.4056 R1=0.773 F1m=0.615 (2.3s)
+  [cv] xgb_gain       k=21 | AP=0.4360 R1=0.795 F1m=0.629 (3.3s)
+  [cv] xgb_gain       k=15 | AP=0.4352 R1=0.795 F1m=0.628 (5.8s)
+  [cv] xgb_gain       k=10 | AP=0.4316 R1=0.796 F1m=0.625 (5.5s)
+  [cv] xgb_gain       k= 5 | AP=0.3673 R1=0.790 F1m=0.597 (5.3s)
+  [cv] rfe_xgb        k=21 | AP=0.4360 R1=0.795 F1m=0.629 (3.2s)
+  [cv] rfe_xgb        k=15 | AP=0.4352 R1=0.795 F1m=0.628 (5.8s)
+  [cv] rfe_xgb        k=10 | AP=0.4316 R1=0.796 F1m=0.625 (5.5s)
+  [cv] rfe_xgb        k= 5 | AP=0.3673 R1=0.790 F1m=0.597 (5.3s)
+
+[CHON] method='xgb_gain' k=10 | CV AP=0.4316 (dAP vs 21 bien = -0.0044, tol=0.01) recall_1=0.796 F1macro=0.6248
+[final] selector 'xgb_gain' (XGBoost gain importance top-k) -> 10 dac trung: ['HighBP', 'GenHlth', 'HighChol', 'DiffWalk', 'Age', 'HeartDiseaseorAttack', 'BMI', 'CholCheck', 'HvyAlcoholConsump', 'Sex']
+[final] tap k=15 (xgb_gain, 15 bien): ['HighBP', 'GenHlth', 'HighChol', 'DiffWalk', 'Age', 'HeartDiseaseorAttack', 'BMI', 'CholCheck', 'HvyAlcoholConsump', 'Sex', 'Income', 'Stroke', 'Education', 'MentHlth', 'PhysHlth']
+
+==========================================================================
+VAL: fit TRAIN -> nguong F2 tren VAL (chua cham TEST)
+==========================================================================
+[val] all_features       n_feat=21 thr_0.5        AP=0.4256 R1=0.792 F2=0.600 AUC=0.828
+[val] all_features       n_feat=21 thr_val_maxF2  AP=0.4256 R1=0.829 F2=0.604 AUC=0.828
+[val] selected           n_feat=10 thr_0.5        AP=0.4226 R1=0.795 F2=0.598 AUC=0.826
+[val] selected           n_feat=10 thr_val_maxF2  AP=0.4226 R1=0.836 F2=0.601 AUC=0.826
+[val] k15_xgb_gain       n_feat=15 thr_0.5        AP=0.4258 R1=0.791 F2=0.599 AUC=0.828
+[val] k15_xgb_gain       n_feat=15 thr_val_maxF2  AP=0.4258 R1=0.827 F2=0.603 AUC=0.828
+
+==========================================================================
+PERMUTATION IMPORTANCE (tập val, 15 lần lặp)
+==========================================================================
+             feature  imp_mean  imp_std
+                 BMI    0.0798   0.0034
+             GenHlth    0.0764   0.0025
+                 Age    0.0367   0.0016
+              HighBP    0.0289   0.0024
+            HighChol    0.0265   0.0025
+   HvyAlcoholConsump    0.0068   0.0011
+HeartDiseaseorAttack    0.0055   0.0010
+            DiffWalk    0.0052   0.0006
+           CholCheck    0.0046   0.0007
+                 Sex    0.0039   0.0006
+  [OK] report/figures/B4/b4_feature_selection.png
+  [OK] report/figures/B4/b4_selected_importance.png
+
+==========================================================================
+[LOCK] da ghi report/results/B4/b4_locked_config.json
+[OK] DEV XONG sau 241s. TEST CHUA DUOC CHAM.
+     Khi nhom KHOA -> dat B_PHASE=test va chay lai (chi MOT LAN).
+==========================================================================
