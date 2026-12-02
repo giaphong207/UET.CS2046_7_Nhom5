@@ -72,7 +72,36 @@ python src/train_models.py
 # Bước 4: Đánh giá Test, kiểm định Paired Bootstrap (1.000 lần) & giải thích SHAP
 python src/evaluate_test.py
 ```
+## Công cụ QA (thư mục `qa/`)
 
+| File | Vai trò |
+|---|---|
+| `qa_label_check.py` | Đối chiếu 2 CSV (2 lớp và 3 lớp) để xác minh nghĩa nhãn. Kết quả thật: lớp 0 = 213.703, lớp 1 (tiền ĐTĐ) = 4.631 đều ra nhãn 0, lớp 2 (ĐTĐ) = 35.346 ra nhãn 1 |
+| `qa_baseline.py` | Kiểm dữ liệu, split và đối chiếu số baseline B0–B2 của B và C |
+| `qa_a_dev.py` | Kiểm độc lập thư mục kết quả A4 V4 DEV (chỉ train và validation) |
+| `qa_a_run.py` | Kiểm đầu ra A4/A5 bản V3. **Không dùng cho DEV V4**; giữ lại cho giai đoạn FINAL nếu có |
+| `make_synthetic_brfss.py` | Tạo CSV giả cùng schema để diễn tập, không dùng để báo cáo |
+| `test_*.py` | 51 test trên dữ liệu tổng hợp: `python -m pytest qa -q` |
+
+### Chạy kiểm A4 V4 DEV
+
+```bash
+python qa/qa_a_dev.py --dev-dir <thu_muc_ket_qua_DEV> \
+  --data data/diabetes_binary_health_indicators_BRFSS2015.csv \
+  --ref-split-npz shared_split_indices.npz \
+  --protocol <protocol_v4.json> --lock requirements-lock.txt \
+  --approval A4_DEV_AUTHORIZATION.json --author "<tên tác giả code>" \
+  --manifest-sha <SHA256 manifest do người kiểm độc lập ghi> --official
+```
+
+Thoát với mã 1 nếu có mục FAIL.
+
+### Giới hạn (đọc trước khi dùng kết quả)
+- `qa_a_dev.py` và `qa_a_run.py` mới được kiểm trên artifact tổng hợp (51 test). Chưa chạy trên kết quả DEV thật vì môi trường QA thiếu xgboost.
+- Nếu lần chạy thật báo FAIL lạ, kiểm tra script trước, rồi mới kết luận lỗi ở kết quả của A.
+- `docs/qa_baseline_report.json` và `docs/qa_b_val.json` là kết quả kiểm ngày 24–25/11 trên pipeline cũ. Đây là lịch sử, không phải kết quả cuối.
+- Con số chính thức nằm ở kết quả A4 V4 DEV (30/11): B3 AP validation 0,4258, REDUCED = A3-10.
+- Công cụ QA không thay thế phê duyệt của con người. Người duyệt DEV hiện ghi là tác giả A, nên nhóm cần bổ sung xác nhận của QA.
 ---
 
 ## 6. Phân công Nhóm Thực hiện
