@@ -1,6 +1,6 @@
-"""qa_baseline.py (v0.2) - D3: QA chéo độc lập cho dữ liệu, chỉ số chia tập và kết quả baseline.
+"""qa_baseline.py (v0.4) - D3: QA chéo độc lập cho dữ liệu, chỉ số chia tập và kết quả baseline.
 
-Script KHÔNG import code của A, B hay C. Chỉ dùng numpy, pandas, scikit-learn.
+Script KHÔNG import code của A, B hay C. Chỉ dùng numpy, pandas, scikit-learn (thêm xgboost nếu dùng --rerun-xgb).
 
 Kiểm tra:
   1. Dữ liệu gốc: SHA-256, 253.680 x 22, số mẫu dương, 0 missing, số dòng trùng, miền giá trị.
@@ -12,11 +12,21 @@ Kiểm tra:
      F1/F2 từ tp/fp/fn để so với số báo cáo.
   5. (Tùy chọn) Tự chạy lại Dummy, Logistic Regression, Random Forest để đối chiếu.
   6. (Tùy chọn) Kiểm số TEST của B: tính lại ma trận nhầm lẫn và AP từ test_predictions.npz.
+  7. Kiểm ĐỘC LẬP việc chọn ngưỡng (khi có --rerun-*): từ xác suất Validation do script tự chạy
+     lại, chọn ngưỡng tối ưu theo --beta (mặc định 2 = F2, theo protocol v1.0) trên lưới 199 mức
+     linspace(0.01, 0.99), hòa -> --tie (mặc định lowest = ngưỡng nhỏ nhất), rồi so với ngưỡng
+     A/C/B đã báo cáo và kiểm ngưỡng báo cáo có nằm trên lưới không.
+  8. Kiểm file xác suất của C (--c-val-npz, --c-test-npz, --c-lock): SHA từng mảng xác suất so với
+     c_locked_config.json, tính lại AP, ngưỡng F2 tối ưu (từ chính xác suất của C, không chạy lại
+     mô hình), ma trận nhầm lẫn so với CSV (--c-results), và idx khớp split chuẩn (cần --data).
+  9. Kiểm val_metrics.csv của B (--b-val): cùng tập Validation chuẩn, tính lại F1/F2, so AP với C.
 
-Phép chia chuẩn mặc định (--ref-method b) là của B: train_test_split(test_size=0.30) rồi chia
-đôi phần còn lại, stratify, seed 42 (B, C và B4 đều dùng). --ref-method a là cách của A
-(tách test trước, kích thước round(0.15*N)); hai cách cho cùng kích thước nhưng khác phần tử.
-Nếu truyền cả --split-npz (A) và --idx-dir (B), script còn so hai bộ chỉ số với nhau.
+Phép chia chuẩn mặc định (--ref-method b, theo protocol v1.0, chốt 25/11/2026) là của B:
+train_test_split(test_size=0.30) rồi chia đôi phần còn lại, stratify, seed 42 (B, C, B4 đều dùng).
+--ref-method a là cách cũ của A (tách test trước, kích thước round(0.15*N)); hai cách cho cùng
+kích thước nhưng khác phần tử, nên split_indices.npz của A phải được sinh theo cách của B.
+Nếu truyền cả --split-npz (A) và --idx-dir (B), script còn
+so hai bộ chỉ số với nhau.
 
 Ví dụ:
   python qa_baseline.py --data data/diabetes_binary_health_indicators_BRFSS2015.csv \\
@@ -24,10 +34,18 @@ Ví dụ:
       --a-metrics results/a4_full_001/validation_metrics.csv \\
       --c-metrics results_C_baseline_none.csv --rerun-lr
 
-  python qa_baseline.py --data ... --idx-dir <thu_muc_idx_cua_B>     # kiểm idx của B
+  python qa_baseline.py --data ... --idx-dir <thu_muc_idx_cua_B>     # kiểm idx của B (split chuẩn)
+  python qa_baseline.py --data ... --split-npz <npz_A>               # kiểm split_indices.npz của A (phải khớp B)
+  python qa_baseline.py --data ... --split-npz data/split_indices.npz --c-metrics <C.csv> \\
+      --rerun-lr --rerun-rf 300,12 --rerun-xgb 160,4,0.08   # tự chạy lại + kiểm ngưỡng F2
   python qa_baseline.py --data ... --idx-dir <idx_B> --split-npz <npz_A>   # A có trùng B không
   python qa_baseline.py --data ... --idx-dir <idx_B> --b-npz test_predictions.npz \\
       --b-final final_test_metrics.csv                                  # kiểm số TEST của B
+  python qa_baseline.py --data ... --idx-dir <idx_B> --b-val val_metrics.csv \\
+      --c-metrics <C.csv> --rerun-xgb 150,4,0.1                         # kiểm Validation của B
+  python qa_baseline.py --data ... --c-val-npz val_predictions_C.npz --c-lock c_locked_config.json \\
+      --c-results results_C_baseline_none.csv --c-test-npz test_predictions_C_baseline.npz
+                                                                        # kiểm file xác suất + khóa của C
 
 Mã thoát: 0 nếu không có mục FAIL, 1 nếu có.
 """
@@ -40,6 +58,12 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+# Trên Windows, khi đầu ra bị chuyển qua pipe (ví dụ pytest chạy script con) Python dùng bảng mã cp1252
+# và lỗi với tiếng Việt. Ép UTF-8 khi không phải terminal.
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure") and not _stream.isatty():
+        _stream.reconfigure(encoding="utf-8", errors="replace")
+
 TARGET = "Diabetes_binary"
 SEED = 42
 FILE_NAME = "diabetes_binary_health_indicators_BRFSS2015.csv"
@@ -49,6 +73,8 @@ BINARY = ["HighBP", "HighChol", "CholCheck", "Smoker", "Stroke", "HeartDiseaseor
 RANGES = {"GenHlth": (1, 5), "Age": (1, 13), "Education": (1, 6), "Income": (1, 8),
           "MentHlth": (0, 30), "PhysHlth": (0, 30)}
 SPLIT_NAMES = ("train", "validation", "test")
+EXPECT_VAL = (38052, 5302)  # cỡ và số dương chuẩn của Validation (split seed 42, 253.680 dòng)
+THR_GRID = np.linspace(0.01, 0.99, 199)  # lưới ngưỡng chuẩn của nhóm (199 mức)
 
 RESULTS = []
 
@@ -64,6 +90,16 @@ def sha256_file(path):
     with open(path, "rb") as f:
         for part in iter(lambda: f.read(1024 * 1024), b""):
             h.update(part)
+    return h.hexdigest()
+
+
+def array_sha(a):
+    """Cùng cách băm với c_run_guard.array_sha của C: dtype + shape + bytes."""
+    a = np.ascontiguousarray(a)
+    h = hashlib.sha256()
+    h.update(str(a.dtype).encode())
+    h.update(str(a.shape).encode())
+    h.update(a.tobytes())
     return h.hexdigest()
 
 
@@ -180,7 +216,7 @@ def check_splits(splits, source, y, X, method="b"):
            f"{sizes} (chuẩn {ref_sizes})")
     same = all(np.array_equal(np.sort(splits[k]), ref[k]) for k in SPLIT_NAMES)
     record("PASS" if same else "FAIL", f"Trùng từng phần tử với phép chia chuẩn seed 42 (cách {method.upper()})",
-           "" if same else f"{source} khác phép chia chuẩn; nếu hợp lệ về kích thước thì có thể chỉ khác cách chia (thử --ref-method a/b)")
+           "" if same else f"{source} khác phép chia chuẩn; nếu hợp lệ về kích thước thì có thể chỉ khác cách chia (thử --ref-method a/b; chuẩn của nhóm là b)")
     prev = float(np.mean(y))
     for k in SPLIT_NAMES:
         frac = float(np.mean(np.asarray(y)[splits[k]]))
@@ -203,17 +239,29 @@ def load_reported(path, label):
     pick = {}
     for key, options in cols.items():
         pick[key] = next((c for c in options if c in df.columns), None)
-    if ap_col is None or any(v is None for v in pick.values()) or "model" not in df or "split" not in df:
+    if ap_col is None or any(v is None for v in pick.values()) or "model" not in df:
         record("FAIL", f"Đọc kết quả {label}", f"Thiếu cột cần thiết trong {path}")
         return None, False
+    if "split" not in df:  # ví dụ val_metrics.csv của B: chỉ có Validation
+        df = df.assign(split="val")
     has_test = bool((df["split"].astype(str).str.lower() == "test").any())
+    thr_col = next((c for c in ("threshold", "thr", "thr_val") if c in df.columns), None)
+    rule_col = next((c for c in ("threshold_rule", "rule") if c in df.columns), None)
     rows = {}
     val = df[df["split"].astype(str).str.lower().isin(("val", "validation"))]
     for _, r in val.iterrows():
-        key = str(r["model"]).split("_")[0]  # B0_dummy -> B0
-        if key in ("B0", "B1", "B2", "B3"):
+        cfg = str(r["config"]) if "config" in df.columns else str(r["model"])
+        key = cfg.split("_")[0]  # B0_dummy -> B0
+        if key == "A1":
+            key = cfg  # A1_xgboost và A1_stacking là hai mô hình khác nhau
+        if key in ("B0", "B1", "B1b", "B2", "B3") or key.startswith("A1_"):
+            rule = str(r[rule_col]).lower() if rule_col else ""
+            chosen = (not rule_col) or ("val" in rule) or ("max" in rule)  # hàng dùng ngưỡng chọn trên Validation
+            if key in rows and rows[key]["chosen"] and not chosen:
+                continue
             rows[key] = dict(ap=float(r[ap_col]), tp=int(r[pick["tp"]]), fp=int(r[pick["fp"]]),
-                             fn=int(r[pick["fn"]]), tn=int(r[pick["tn"]]),
+                             fn=int(r[pick["fn"]]), tn=int(r[pick["tn"]]), chosen=chosen,
+                             thr=(float(r[thr_col]) if thr_col and pd.notna(r[thr_col]) else None),
                              f1=(float(r["f1_class1"]) if "f1_class1" in df.columns else None),
                              f2=(float(r["f2_class1"]) if "f2_class1" in df.columns else None))
     return rows, has_test
@@ -222,8 +270,11 @@ def load_reported(path, label):
 def check_reported(rows, label, y, splits):
     if rows is None:
         return
-    yv = np.asarray(y)[splits["validation"]]
-    n_val, pos_val = len(yv), int(yv.sum())
+    if y is None or splits is None:  # chưa có dữ liệu gốc: dùng số chuẩn của Validation (15% x 253.680)
+        n_val, pos_val = EXPECT_VAL
+    else:
+        yv = np.asarray(y)[splits["validation"]]
+        n_val, pos_val = len(yv), int(yv.sum())
     for key, r in rows.items():
         n = r["tp"] + r["fp"] + r["fn"] + r["tn"]
         pos = r["tp"] + r["fn"]
@@ -247,19 +298,72 @@ def check_reported(rows, label, y, splits):
                f"AP {rows['B0']['ap']:.4f} (kỳ vọng {expect:.4f})")
 
 
-def compare_ac(a, c, tol):
+def compare_ac(a, c, tol, la="A", lc="C"):
     for key in ("B0", "B1", "B2"):
         if key in a and key in c:
             d = abs(a[key]["ap"] - c[key]["ap"])
             status = "PASS" if d <= tol else ("WARN" if d <= 5 * tol else "FAIL")
-            record(status, f"So A với C, AP Validation {key}",
-                   f"A {a[key]['ap']:.4f} / C {c[key]['ap']:.4f} / lệch {d:.4f} (dung sai {tol})")
+            record(status, f"So {la} với {lc}, AP Validation {key}",
+                   f"{la} {a[key]['ap']:.4f} / {lc} {c[key]['ap']:.4f} / lệch {d:.4f} (dung sai {tol})")
         else:
-            record("INFO", f"So A với C, AP Validation {key}", "thiếu ở một trong hai bên")
+            record("INFO", f"So {la} với {lc}, AP Validation {key}", "thiếu ở một trong hai bên")
+
+
+# --------------------------------------------------------------------------- Chọn ngưỡng độc lập
+def fbeta(tp, fp, fn, beta):
+    denom = (1 + beta ** 2) * tp + beta ** 2 * fn + fp
+    return (1 + beta ** 2) * tp / denom if denom else 0.0
+
+
+def fbeta_at(y, p, thr, beta):
+    h = np.asarray(p) >= thr
+    y = np.asarray(y).astype(bool)
+    return fbeta(int((h & y).sum()), int((h & ~y).sum()), int((~h & y).sum()), beta)
+
+
+def best_threshold(y, p, beta=2.0, tie="lowest", grid=None):
+    """Ngưỡng tối ưu F-beta trên lưới; hòa (trong 1e-12) -> ngưỡng nhỏ nhất (lowest) hoặc lớn nhất (highest)."""
+    grid = THR_GRID if grid is None else np.asarray(grid)
+    scores = np.array([fbeta_at(y, p, t, beta) for t in grid])
+    top = np.flatnonzero(scores >= scores.max() - 1e-12)
+    i = int(top[0] if tie == "lowest" else top[-1])
+    return float(grid[i]), float(scores[i]), int(len(top))
+
+
+def check_threshold(key, yva, p, reported, args):
+    """So ngưỡng QA tự chọn với ngưỡng A/C báo cáo cho mô hình `key`."""
+    beta = float(args.beta)
+    thr_qa, f_qa, n_tied = best_threshold(yva, p, beta, args.tie)
+    name = f"F{args.beta:g}"
+    record("INFO", f"Chọn ngưỡng độc lập {key} ({name}, hòa -> {args.tie})",
+           f"QA ngưỡng {thr_qa:.4f}, {name} {f_qa:.4f}, số ngưỡng hòa {n_tied}")
+    compared = False
+    for label, rows in reported:
+        if not rows or key not in rows or rows[key].get("thr") is None:
+            continue
+        compared = True
+        thr_rep = float(rows[key]["thr"])
+        on_grid = bool(np.min(np.abs(THR_GRID - thr_rep)) <= 1.5e-3)
+        if not on_grid:
+            record("WARN", f"{label} {key}: ngưỡng báo cáo nằm trên lưới 199 mức", f"{thr_rep:.4f} không thuộc linspace(0.01, 0.99, 199)")
+        f_rep = fbeta_at(yva, p, thr_rep, beta)
+        diff = abs(thr_qa - thr_rep)
+        gap = f_qa - f_rep
+        detail = (f"QA ngưỡng {thr_qa:.4f} ({name} {f_qa:.4f}) / {label} ngưỡng {thr_rep:.4f} "
+                  f"({name} tại ngưỡng đó, trên xác suất của QA: {f_rep:.4f}) / lệch ngưỡng {diff:.4f}")
+        if diff <= args.thr_tol:
+            record("PASS", f"{label} {key}: ngưỡng tối ưu {name} trùng QA", detail)
+        elif gap <= 0.002:
+            record("WARN", f"{label} {key}: ngưỡng khác QA nhưng {name} gần bằng nhau (đỉnh phẳng hoặc quy tắc hòa)",
+                   detail + f" / chênh {name} {gap:.4f}")
+        else:
+            record("FAIL", f"{label} {key}: ngưỡng báo cáo KHÔNG phải ngưỡng tối ưu {name} trên Validation", detail)
+    if not compared and any(rows for _, rows in reported):
+        record("INFO", f"Ngưỡng báo cáo {key}", "file A/C không có cột ngưỡng (threshold/thr) để so; bỏ qua so sánh ngưỡng")
 
 
 # --------------------------------------------------------------------------- 5. Chạy lại độc lập
-def rerun(args, X, y, splits, a, c):
+def rerun(args, X, y, splits, a, c, b=None):
     from sklearn.dummy import DummyClassifier
     from sklearn.ensemble import RandomForestClassifier
     from sklearn.linear_model import LogisticRegression
@@ -275,6 +379,14 @@ def rerun(args, X, y, splits, a, c):
            f"AP Validation {average_precision_score(yva, dummy.predict_proba(Xva)[:, 1]):.4f}")
 
     models = {}
+    if args.rerun_xgb:
+        try:
+            from xgboost import XGBClassifier
+            n_est, depth, lr = args.rerun_xgb.split(",")
+            models["B3"] = XGBClassifier(n_estimators=int(n_est), max_depth=int(depth), learning_rate=float(lr),
+                                         tree_method="hist", eval_metric="aucpr", random_state=SEED, n_jobs=-1)
+        except ImportError:
+            record("WARN", "Chạy lại B3 (XGBoost)", "Chưa cài xgboost trên máy QA: pip install xgboost")
     if args.rerun_lr:
         models["B1"] = make_pipeline(StandardScaler(), LogisticRegression(max_iter=1000, random_state=SEED))
     if args.rerun_rf:
@@ -284,21 +396,18 @@ def rerun(args, X, y, splits, a, c):
             n_jobs=-1, random_state=SEED)
     for key, model in models.items():
         model.fit(Xtr, ytr)
-        ap = float(average_precision_score(yva, model.predict_proba(Xva)[:, 1]))
-        tol = args.tol if key == "B1" else 5 * args.tol  # RF phụ thuộc siêu tham số
-        for label, rep in (("A", a), ("C", c)):
+        proba = model.predict_proba(Xva)[:, 1]
+        ap = float(average_precision_score(yva, proba))
+        tol = args.tol if key == "B1" else 5 * args.tol  # RF/XGBoost phụ thuộc siêu tham số
+        for label, rep in (("A", a), ("B", b), ("C", c)):
             if rep and key in rep:
                 d = abs(ap - rep[key]["ap"])
                 status = "PASS" if d <= tol else ("WARN" if d <= 5 * tol else "FAIL")
                 record(status, f"Chạy lại {key} so với {label}",
                        f"QA {ap:.4f} / {label} {rep[key]['ap']:.4f} / lệch {d:.4f} (dung sai {tol})")
-        if not any(rep and key in rep for rep in (a, c)):
+        if not any(rep and key in rep for rep in (a, b, c)):
             record("INFO", f"Chạy lại {key}", f"AP Validation {ap:.4f} (không có số báo cáo để so)")
-
-
-def fbeta(tp, fp, fn, beta):
-    denom = (1 + beta ** 2) * tp + beta ** 2 * fn + fp
-    return (1 + beta ** 2) * tp / denom if denom else 0.0
+        check_threshold(key, yva, proba, (("A", a), ("B", b), ("C", c)), args)
 
 
 # --------------------------------------------------------------------------- 6. Số TEST của B
@@ -313,7 +422,8 @@ def check_b_test(args):
     names = {"primary": "primary", "stacking": "stacking", "random_forest": "random_forest",
              "logistic": "logistic", "decision_tree": "decision_tree", "dummy": "dummy"}
     for _, r in df.iterrows():
-        m = names.get(str(r["model"]))
+        cfg = str(r["config"]) if "config" in df.columns else None
+        m = cfg if (cfg and f"proba_{cfg}" in z.files) else names.get(str(r["model"]))
         if m is None or f"proba_{m}" not in z.files:
             continue
         p = z[f"proba_{m}"]
@@ -331,10 +441,100 @@ def check_b_test(args):
                    f"tính {ap:.4f} / báo cáo {float(r['AP']):.4f}")
 
 
+# --------------------------------------------------------------------------- 8. File xác suất + khóa của C
+def check_c_artifacts(args, y_all=None, ref=None):
+    """Kiểm val_predictions_C.npz / test_predictions_C_*.npz so với c_locked_config.json và CSV của C.
+    Không chạy lại mô hình: tính lại từ chính xác suất C đã lưu. y_all, ref (split chuẩn) tùy chọn."""
+    from sklearn.metrics import average_precision_score
+    lock = json.loads(Path(args.c_lock).read_text(encoding="utf-8")) if args.c_lock else None
+    results = pd.read_csv(args.c_results) if args.c_results else None
+    beta = float(args.beta)
+    name = f"F{args.beta:g}"
+
+    def csv_row(model, split):
+        if results is None or "model" not in results:
+            return None
+        sub = results[(results["model"] == model) & (results["split"].astype(str).str.lower() == split)
+                      & results["threshold_rule"].astype(str).str.contains("val|max", case=False)]
+        return None if sub.empty else sub.iloc[-1]
+
+    def compare_row(label, model, split, y, p, thr):
+        r = csv_row(model, split)
+        h = (p >= thr)
+        yb = y.astype(bool)
+        got = (int((h & yb).sum()), int((h & ~yb).sum()), int((~h & yb).sum()), int((~h & ~yb).sum()))
+        ap = float(average_precision_score(y, p))
+        record("INFO", f"{label} {model} ({split}): tính lại từ xác suất C",
+               f"AP {ap:.4f}, ngưỡng {thr:.4f}, (tp,fp,fn,tn) {got}")
+        if r is None:
+            return
+        rep_cm = (int(r["n_tp"]), int(r["n_fp"]), int(r["n_fn"]), int(r["n_tn"]))
+        diff = max(abs(x - z) for x, z in zip(got, rep_cm))
+        record("PASS" if diff == 0 else ("WARN" if diff <= 10 else "FAIL"),
+               f"{label} {model} ({split}): ma trận nhầm lẫn tại ngưỡng khóa", f"tính {got} / CSV {rep_cm}")
+        col = "AP" if "AP" in r.index else "average_precision"
+        record("PASS" if abs(ap - float(r[col])) <= 6e-4 else "FAIL", f"{label} {model} ({split}): AP",
+               f"tính {ap:.4f} / CSV {float(r[col]):.4f}")
+
+    if args.c_val_npz:
+        z = np.load(args.c_val_npz, allow_pickle=False)
+        yv = z["y_val"].astype(int)
+        idx = z["idx_val"]
+        record("INFO", "C val npz", f"{len(yv):,} mẫu, {int(yv.sum()):,} dương")
+        if lock and "val_predictions_file_sha256" in lock:
+            ok = sha256_file(args.c_val_npz) == lock["val_predictions_file_sha256"]
+            record("PASS" if ok else "FAIL", "C: SHA file val_predictions khớp khóa")
+        if y_all is not None:
+            record("PASS" if np.array_equal(np.asarray(y_all)[idx], yv) else "FAIL",
+                   "C val npz: nhãn khớp dữ liệu gốc theo idx_val")
+        if ref is not None:
+            record("PASS" if np.array_equal(np.sort(idx), ref["validation"]) else "FAIL",
+                   "C val npz: idx_val trùng Validation chuẩn")
+        for key in [k for k in z.files if k.startswith("proba_")]:
+            model = key[len("proba_"):]
+            p = z[key]
+            if lock and model in lock["models"]:
+                e = lock["models"][model]
+                record("PASS" if array_sha(p) == e["val_scores_sha256"] else "FAIL",
+                       f"C {model}: SHA xác suất Validation khớp khóa")
+                thr_lock = float(e["threshold"])
+                thr_qa, f_qa, n_tied = best_threshold(yv, p, beta, args.tie)
+                if abs(thr_qa - thr_lock) <= args.thr_tol:
+                    record("PASS", f"C {model}: ngưỡng khóa là ngưỡng tối ưu {name} (hòa -> {args.tie})",
+                           f"QA {thr_qa:.4f} / khóa {thr_lock:.4f}")
+                else:
+                    gap = f_qa - fbeta_at(yv, p, thr_lock, beta)
+                    record("WARN" if gap <= 0.002 else "FAIL",
+                           f"C {model}: ngưỡng khóa KHÁC ngưỡng tối ưu {name} tính lại",
+                           f"QA {thr_qa:.4f} ({name} {f_qa:.4f}) / khóa {thr_lock:.4f} / chênh {name} {gap:.4f}")
+                compare_row("C", model, "val", yv, p, thr_lock)
+            else:
+                record("INFO", f"C {model}: không có trong khóa", "bỏ qua kiểm ngưỡng")
+
+    if args.c_test_npz:
+        t = np.load(args.c_test_npz, allow_pickle=False)
+        yt = t["y_test"].astype(int)
+        idx_t = t["idx_test"]
+        record("INFO", "C test npz", f"{len(yt):,} mẫu, {int(yt.sum()):,} dương")
+        if args.c_val_npz:
+            ov = len(set(np.load(args.c_val_npz)["idx_val"].tolist()) & set(idx_t.tolist()))
+            record("PASS" if ov == 0 else "FAIL", "C: Validation và Test không chồng lấn", f"{ov} chỉ số chung")
+        if y_all is not None:
+            record("PASS" if np.array_equal(np.asarray(y_all)[idx_t], yt) else "FAIL",
+                   "C test npz: nhãn khớp dữ liệu gốc theo idx_test")
+        if ref is not None:
+            record("PASS" if np.array_equal(np.sort(idx_t), ref["test"]) else "FAIL",
+                   "C test npz: idx_test trùng Test chuẩn")
+        for key in [k for k in t.files if k.startswith("proba_")]:
+            model = key[len("proba_"):]
+            if lock and model in lock["models"]:
+                compare_row("C", model, "test", yt, t[key], float(lock["models"][model]["threshold"]))
+
+
 # --------------------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--data", required=True, help="đường dẫn file CSV gốc")
+    ap.add_argument("--data", help="đường dẫn file CSV gốc (có thể bỏ khi chỉ kiểm file xác suất của C)")
     ap.add_argument("--split-npz", help="split_indices.npz của A (khóa train/validation/test)")
     ap.add_argument("--idx-dir", help="thư mục chứa idx_train.npy, idx_val.npy, idx_test.npy của B")
     ap.add_argument("--a-metrics", help="validation_metrics.csv của A")
@@ -342,8 +542,18 @@ def main():
     ap.add_argument("--tol", type=float, default=0.002, help="dung sai AP giữa hai bên (mặc định 0.002)")
     ap.add_argument("--rerun-lr", action="store_true", help="tự chạy lại Logistic Regression và so AP")
     ap.add_argument("--rerun-rf", metavar="N,DEPTH", help="tự chạy lại Random Forest, ví dụ 300,12 hoặc 300,none")
+    ap.add_argument("--rerun-xgb", metavar="N,DEPTH,LR", help="tự chạy lại XGBoost không trọng số (B3), ví dụ 160,4,0.08 (cần xgboost)")
+    ap.add_argument("--beta", type=float, default=2.0, help="F-beta để chọn ngưỡng (mặc định 2 = F2, protocol v1.0)")
+    ap.add_argument("--tie", choices=["lowest", "highest"], default="lowest",
+                    help="quy tắc khi hòa ngưỡng (mặc định lowest = ngưỡng nhỏ nhất)")
+    ap.add_argument("--thr-tol", type=float, default=0.001, help="dung sai khi so ngưỡng QA với ngưỡng báo cáo")
     ap.add_argument("--ref-method", choices=["a", "b"], default="b",
-                    help="cách chia chuẩn: b = B/C/B4 (mặc định), a = A")
+                    help="cách chia chuẩn: b = B/C/B4 (mặc định, protocol v1.0), a = cách cũ của A")
+    ap.add_argument("--b-val", help="val_metrics.csv của B (kết quả Validation)")
+    ap.add_argument("--c-val-npz", help="val_predictions_C.npz của C (xác suất Validation)")
+    ap.add_argument("--c-test-npz", help="test_predictions_C_*.npz của C")
+    ap.add_argument("--c-lock", help="c_locked_config.json của C")
+    ap.add_argument("--c-results", help="results_C_*.csv tương ứng với file npz (baseline hoặc Xie)")
     ap.add_argument("--b-npz", help="test_predictions.npz của B")
     ap.add_argument("--b-final", help="final_test_metrics.csv của B (dùng cùng --b-npz)")
     ap.add_argument("--expect-sha", help="SHA-256 ghi trong README")
@@ -353,8 +563,13 @@ def main():
     ap.add_argument("--report", default=None, help="file JSON báo cáo (mặc định docs/qa_baseline_report.json)")
     args = ap.parse_args()
 
-    loaded = check_data(args)
-    splits, a_rows, c_rows = None, None, None
+    if args.data:
+        loaded = check_data(args)
+    else:
+        loaded = None
+        record("INFO", "Dữ liệu gốc", "Bỏ qua: không có --data (chỉ kiểm file được truyền)")
+    splits, a_rows, c_rows, b_rows = None, None, None, None
+    y_for_c, ref_for_c = None, None
     if loaded is not None:
         X, y = loaded
         sources = load_splits(args)
@@ -371,6 +586,8 @@ def main():
         if not sources:
             record("INFO", "Kiểm tra chia tập", "Bỏ qua: không có --split-npz hoặc --idx-dir")
         splits = checked[-1][1] if checked else None
+        y_for_c = np.asarray(y)
+        ref_for_c = reference_splits(y_for_c, args.ref_method)
         if splits is not None:
             if args.a_metrics:
                 a_rows, _ = load_reported(args.a_metrics, "A")
@@ -380,14 +597,28 @@ def main():
                 check_reported(c_rows, "C", y, splits)
                 if c_has_test:
                     record("WARN", "C đã chấm Test", "Kết quả C có hàng split=test: kiểm tra sổ chạy (Test chỉ được chấm một lần)")
+            if args.b_val:
+                b_rows, _ = load_reported(args.b_val, "B")
+                check_reported(b_rows, "B", y, splits)
             if a_rows and c_rows:
                 compare_ac(a_rows, c_rows, args.tol)
-            if args.rerun_lr or args.rerun_rf:
-                rerun(args, X, y, splits, a_rows, c_rows)
+            if b_rows and c_rows:
+                compare_ac(b_rows, c_rows, args.tol, "B", "C")
+            if a_rows and b_rows:
+                compare_ac(a_rows, b_rows, args.tol, "A", "B")
+            if args.rerun_lr or args.rerun_rf or args.rerun_xgb:
+                rerun(args, X, y, splits, a_rows, c_rows, b_rows)
         elif sources:
             record("INFO", "Bỏ qua so sánh kết quả", "vì chia tập không hợp lệ")
+    if args.b_val and b_rows is None:  # không có dữ liệu/split: vẫn kiểm nội dung file B
+        b_rows, _ = load_reported(args.b_val, "B")
+        check_reported(b_rows, "B", None, None)
+        if b_rows and c_rows:
+            compare_ac(b_rows, c_rows, args.tol, "B", "C")
     if args.b_npz and args.b_final:
         check_b_test(args)
+    if args.c_val_npz or args.c_test_npz:
+        check_c_artifacts(args, y_for_c, ref_for_c)
 
     counts = {s: sum(1 for r in RESULTS if r["status"] == s) for s in ("PASS", "WARN", "FAIL", "INFO")}
     print("\nTổng kết:", counts)

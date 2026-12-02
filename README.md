@@ -3,7 +3,7 @@
 **Học phần:** Trí tuệ nhân tạo (`UET.CS2046_7`) – **Nhóm 5** (Research Track)
 
 > **[Tuyên bố Giới hạn Diễn giải]**  
-> Nghiên cứu này chỉ thực hiện phân loại trạng thái khảo sát sức khỏe tại thời điểm thu thập dữ liệu (gộp nhãn tiền đái tháo đường và đái tháo đường). Mô hình **tuyệt đối không** dự báo thời điểm mắc bệnh trong tương lai, **không** suy luận quan hệ nhân quả y học và **không** thay thế chẩn đoán lâm sàng.
+> Nghiên cứu này chỉ thực hiện phân loại trạng thái khảo sát sức khỏe tại thời điểm thu thập dữ liệu phân loại trạng thái đái tháo đường (nhãn 1) so với không đái tháo đường (nhãn 0, gồm cả tiền đái tháo đường). Mô hình **tuyệt đối không** dự báo thời điểm mắc bệnh trong tương lai, **không** suy luận quan hệ nhân quả y học và **không** thay thế chẩn đoán lâm sàng.
 
 ---
 
@@ -28,7 +28,7 @@ UET.CS2046_7_Nhom5/
 2. **Vị trí lưu:** Đặt file CSV vào thư mục `data/` ở thư mục gốc dự án.
 3. **Mã kiểm chứng (Checksum):**
    * **Tên file:** `diabetes_binary_health_indicators_BRFSS2015.csv`
-   * **SHA-256:** `SHA-256`
+   * **SHA-256:** `19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0`
 
 ---
 
