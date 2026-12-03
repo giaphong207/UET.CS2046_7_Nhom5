@@ -1,0 +1,541 @@
+{
+  "summary": {
+    "PASS": 76,
+    "WARN": 2,
+    "FAIL": 0,
+    "INFO": 28,
+    "SKIP": 0
+  },
+  "checks": [
+    {
+      "status": "PASS",
+      "check": "Du 23 file theo hop dong artifact",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Khong co file ngoai hop dong",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Khong co file/ten lien quan test hay held-out",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Pham vi = DEV_TRAIN_VALIDATION_ONLY",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Manifest khang dinh khong cham test/held-out",
+      "detail": "held_out_prediction_performed=False, held_out_evaluation_performed=False, test_derived_selection_performed=False, official_a4_a5_test_complete=False"
+    },
+    {
+      "status": "PASS",
+      "check": "manifest.artifact_sha256 == artifact_inventory.json",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Inventory liet ke dung tap file (tru manifest, inventory)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "SHA-256 tung file khop inventory",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "SHA inventory == manifest.artifact_inventory_sha256",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "SHA selection_lock == manifest.selection_lock_sha256",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "selection_lock.artifacts khop inventory",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "selection_lock.selection == selection.json",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Subject trong lock khop source_identity trong manifest",
+      "detail": ""
+    },
+    {
+      "status": "INFO",
+      "check": "manifest.json SHA-256 (DANG DOC LAP VAO NHOM ngay khi chay xong)",
+      "detail": "9d38e3564886013479bc2ba6cf5578a564b95af3485ec5325f91ccaf72ab19c4"
+    },
+    {
+      "status": "PASS",
+      "check": "manifest SHA khop gia tri da dang doc lap",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "SHA CSV == manifest.dataset_sha256",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "CSV la ban chuan (19f367e3...)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "SHA split_indices.npz == manifest.split_sha256",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Archive split la ban chuan (26f95eee...)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Kich thuoc 177.576/38.052/38.052",
+      "detail": "(177576, 38052, 38052)"
+    },
+    {
+      "status": "PASS",
+      "check": "Ba tap roi nhau va phu du 0..N-1",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "So dong CSV == tong split",
+      "detail": "253680 vs 253680"
+    },
+    {
+      "status": "PASS",
+      "check": "Split trung tung phan tu voi kho tham chieu",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "dataset_audit.rows / positive_count khop CSV",
+      "detail": "rows=253680 pos=35346"
+    },
+    {
+      "status": "PASS",
+      "check": "cv_results co 32 cau hinh (10+10+12)",
+      "detail": "co 32"
+    },
+    {
+      "status": "PASS",
+      "check": "Tham so tung cau hinh dung gia tri va thu tu da khoa",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "mean/std AP tinh lai tu 3 fold khop file",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Cau hinh thang (mean CV-AP lon nhat, hoa -> cau hinh dau) khop selection.json",
+      "detail": ""
+    },
+    {
+      "status": "INFO",
+      "check": "Cau hinh thang B1",
+      "detail": "B1-00 {\"C\": 0.001}"
+    },
+    {
+      "status": "INFO",
+      "check": "Cau hinh thang B2",
+      "detail": "B2-06 {\"n_estimators\": 300, \"max_depth\": 12}"
+    },
+    {
+      "status": "INFO",
+      "check": "Cau hinh thang B3",
+      "detail": "B3-02 {\"n_estimators\": 150, \"learning_rate\": 0.1, \"max_depth\": 4}"
+    },
+    {
+      "status": "PASS",
+      "check": "Fold: moi fold train+val = tap train, 3 val roi nhau va phu du",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Fold == StratifiedKFold(3, shuffle, seed 42) tinh lai tu nhan train",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Hash fold trong manifest khop tinh lai",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "validation_predictions co row_index, y_true va 10 vector xac suat",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "row_index == tap validation cua split (dung thu tu)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "y_true == nhan trong CSV tai row_index",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Validation co du hai lop",
+      "detail": "duong=5302/38052"
+    },
+    {
+      "status": "PASS",
+      "check": "Moi vector xac suat: dung do dai, huu han, trong [0,1]",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "A2 dung chung diem so voi A1 (alias)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "B0 Dummy: diem so hang so",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "AP validation tinh lai khop selection.json va manifest",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "AP cua Dummy = ty le duong",
+      "detail": "0.139336 vs 0.139336"
+    },
+    {
+      "status": "INFO",
+      "check": "AP validation B0",
+      "detail": "0.139336"
+    },
+    {
+      "status": "INFO",
+      "check": "AP validation B1",
+      "detail": "0.404169"
+    },
+    {
+      "status": "INFO",
+      "check": "AP validation B2",
+      "detail": "0.423056"
+    },
+    {
+      "status": "INFO",
+      "check": "AP validation B3",
+      "detail": "0.425754"
+    },
+    {
+      "status": "INFO",
+      "check": "AP validation A1",
+      "detail": "0.424755"
+    },
+    {
+      "status": "INFO",
+      "check": "AP validation A2",
+      "detail": "0.424755"
+    },
+    {
+      "status": "INFO",
+      "check": "AP validation A3-21",
+      "detail": "0.424755"
+    },
+    {
+      "status": "INFO",
+      "check": "AP validation A3-15",
+      "detail": "0.424146"
+    },
+    {
+      "status": "INFO",
+      "check": "AP validation A3-10",
+      "detail": "0.422151"
+    },
+    {
+      "status": "INFO",
+      "check": "AP validation A3-5",
+      "detail": "0.358293"
+    },
+    {
+      "status": "PASS",
+      "check": "Nguong F2 tinh lai (luoi 199, hoa -> nho nhat) khop threshold_search/selection/manifest",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "A1 va A2 cung nguong F2 (cung diem so)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "validation_metrics.csv tinh lai tu xac suat khop (nguong A1=0.5, con lai=F2)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "validation_reference_metrics.csv tinh lai tu xac suat khop (nguong 0.5)",
+      "detail": ""
+    },
+    {
+      "status": "INFO",
+      "check": "F2 / recall / precision B1",
+      "detail": "0.5983 / 0.8406 / 0.2779"
+    },
+    {
+      "status": "INFO",
+      "check": "F2 / recall / precision B2",
+      "detail": "0.5978 / 0.8050 / 0.2946"
+    },
+    {
+      "status": "INFO",
+      "check": "F2 / recall / precision B3",
+      "detail": "0.6033 / 0.8399 / 0.2837"
+    },
+    {
+      "status": "INFO",
+      "check": "F2 / recall / precision A1",
+      "detail": "0.5987 / 0.7920 / 0.3030"
+    },
+    {
+      "status": "INFO",
+      "check": "F2 / recall / precision A2",
+      "detail": "0.6032 / 0.8308 / 0.2878"
+    },
+    {
+      "status": "PASS",
+      "check": "Mo hinh khong chon dac trung dung ca 21 bien",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "A3-k co dung k bien, thuoc 21 bien goc",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Tap A3 long nhau (5 < 10 < 15 < 21)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "feature_rankings.selected == feature_sets",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Tap chon = top-k theo diem xep hang",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "So bien cac ung vien FINAL khop quy dinh",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "feature_selection_cv: 4 k x 3 fold, AP huu han",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Hash val-fold trong feature_selection_folds khop cv_fold_indices",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "AP theo fold khop giua csv va json",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "FINAL = AP validation cao nhat, hoa -> it bien hon -> thu tu B1,B2,B3,A2,A3-15,A3-10,A3-5",
+      "detail": "tinh lai=B3, ghi=B3"
+    },
+    {
+      "status": "PASS",
+      "check": "Thu tu ung vien FINAL dung quy dinh",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "REDUCED = k nho nhat co AP(A2) - AP(k) <= 0.01 + 1e-12, khong co -> A2",
+      "detail": "tinh lai=A3-10, ghi=A3-10"
+    },
+    {
+      "status": "INFO",
+      "check": "Dung sai 1e-12 khong anh huong REDUCED",
+      "detail": "REDUCED=A3-10"
+    },
+    {
+      "status": "INFO",
+      "check": "Chenh AP(A2) - AP(A3-k) (nguong 0.01)",
+      "detail": "k15: 0.000609, k10: 0.002604, k5: 0.066463"
+    },
+    {
+      "status": "PASS",
+      "check": "final_threshold == nguong F2 cua FINAL",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "5 cap bootstrap du kien dung ten va thu tu",
+      "detail": "B2_minus_B1, B3_minus_B1, A1_minus_B3, REDUCED_minus_A2, FINAL_minus_B3"
+    },
+    {
+      "status": "WARN",
+      "check": "FINAL = B3: cap FINAL_minus_B3 se bang 0 (tu so sanh); can ghi ro trong bao cao",
+      "detail": ""
+    },
+    {
+      "status": "INFO",
+      "check": "Do rong AP giua cac ung vien (tru B1)",
+      "detail": "0.0675 -> neu nho, CI bootstrap se chua 0; khong khang dinh cai tien"
+    },
+    {
+      "status": "PASS",
+      "check": "environment.json co 48 goi",
+      "detail": "co 48"
+    },
+    {
+      "status": "PASS",
+      "check": "Python = 3.13.18",
+      "detail": "3.13.18"
+    },
+    {
+      "status": "PASS",
+      "check": "versions.txt == environment.json.packages",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "manifest.environment == environment.json",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "SHA requirements-lock.txt == lock da kiem toan",
+      "detail": "6864913e08a8"
+    },
+    {
+      "status": "PASS",
+      "check": "Goi da cai khop tung phien ban trong requirements-lock.txt",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "requirements-lock.txt trong ket qua == --lock cua nhom",
+      "detail": ""
+    },
+    {
+      "status": "INFO",
+      "check": "Phien ban numpy",
+      "detail": "2.4.6"
+    },
+    {
+      "status": "INFO",
+      "check": "Phien ban scikit-learn",
+      "detail": "1.9.1"
+    },
+    {
+      "status": "INFO",
+      "check": "Phien ban xgboost",
+      "detail": "3.2.0"
+    },
+    {
+      "status": "INFO",
+      "check": "Phien ban scipy",
+      "detail": "1.17.1"
+    },
+    {
+      "status": "INFO",
+      "check": "Phien ban pandas",
+      "detail": "2.3.3"
+    },
+    {
+      "status": "PASS",
+      "check": "Manifest ghi day du approver, approved_at, reference, authorization_sha256",
+      "detail": "H / H"
+    },
+    {
+      "status": "PASS",
+      "check": "approved_at co mui gio",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Phe duyet truoc luc bat dau chay; chay xong sau luc bat dau",
+      "detail": "2026-11-29T19:14:26+07:00 -> 2026-11-30T16:59:44.512958+00:00 -> 2026-11-30T17:10:22.421435+00:00"
+    },
+    {
+      "status": "INFO",
+      "check": "Thoi gian chay",
+      "detail": "0.18 gio; max_rss=1644340"
+    },
+    {
+      "status": "PASS",
+      "check": "Nguoi duyet khac tac gia code",
+      "detail": "H vs Hưng"
+    },
+    {
+      "status": "PASS",
+      "check": "SHA file approval == manifest.authorization_sha256",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Approval: APPROVED va decisions_approved",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Subject trong approval khop source/du lieu/split/lock da chay",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "runtime_config: seed 42, 3-fold, dung sai REDUCED, thu tu FINAL",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "A1 dung scale_pos_weight = N0/N1 theo tung lan fit",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "runtime_config == protocol_v4.json cua nhom",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "SHA protocol trong lock == --protocol",
+      "detail": ""
+    },
+    {
+      "status": "WARN",
+      "check": "Dung sai REDUCED 1e-12 dang cho nhom xac nhan ro rang",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "execution.log: ket thuc, khong cham held-out",
+      "detail": ""
+    }
+  ]
+}
