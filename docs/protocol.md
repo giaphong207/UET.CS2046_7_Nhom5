@@ -100,7 +100,7 @@ Lưu ý khi so sánh với B: A1 của B dùng trọng số mẫu (`sample_weigh
 
 - Chấm test cho: B0, B1, B2, B3, A1, A2, REDUCED (A3-10), FINAL.
 - **Bootstrap ghép cặp** 1.000 lần, cùng các dòng test, seed 42, khoảng 95% theo percentile, bỏ và ghi log các lần lấy mẫu chỉ có một lớp. Năm cặp AP: **B2 − B1, B3 − B1, A1 − B3, REDUCED − A2, FINAL − B3**; ba cặp F2: **A1 − B3 (ngưỡng 0,5), A2 − A1, REDUCED − A2**. Hai alias cùng mô hình phải cho hiệu đúng bằng 0.
-- Giải thích: **permutation SHAP** trên 500 dòng với 100 dòng nền (không phải TreeSHAP), LIME 1.000 mẫu; xếp hạng gain chỉ là liên hệ mô hình, không phải nhân quả.
+- Giải thích: **permutation SHAP** trên 500 dòng test (mẫu cố định seed 42) với 100 dòng nền lấy từ train (không phải TreeSHAP), 4 hoán vị mỗi dòng, thang xác suất lớp dương; **LIME 5.000 nhiễu loạn mỗi ca** (hợp đồng chạy `1000_attempts_5_AP_3_F2_SHAP4_LIME5000`, đã bỏ giá trị 1.000 cũ); 8 ca cục bộ mỗi mô hình; xếp hạng gain chỉ là liên hệ mô hình, không phải nhân quả.
 - Phân tích lỗi: ca FN/FP cực trị, kết quả theo nhóm tuổi và giới (kèm số mẫu).
 - Trạng thái: lượt exploratory 6/12 của A đã có metrics, bootstrap, SHAP, LIME (kết quả trong gói A, chưa được reviewer độc lập ký). Lượt FINAL chính thức vẫn **PENDING**. **[CHỜ CHỐT]** người viết, người duyệt và hạn (mục 12).
 
