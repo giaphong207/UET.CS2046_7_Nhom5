@@ -1,0 +1,15 @@
+/Users/humanormal/.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /var/folders/h0/t1650q_x3y1b0bmw2b4dx2yr0000gn/T/matplotlib-8s2t1z1i because there was an issue with the default path (/Users/humanormal/.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+Fontconfig error: No writable cache directories
+	/usr/local/var/cache/fontconfig
+	/Users/humanormal/.cache/fontconfig
+	/Users/humanormal/.fontconfig
+
+Fontconfig error: No writable cache directories
+	/usr/local/var/cache/fontconfig
+	/Users/humanormal/.cache/fontconfig
+	/Users/humanormal/.fontconfig
+Matplotlib is building the font cache; this may take a moment.
+PASS archive, 21 inventory entries plus inventory/manifest, authorization subject, source, split, CV, 32 configurations, 16 feature records, 10 x 199 threshold values and 20 metric rows
+RESULT B3 A3-10 validation n 38052 positive 5302

@@ -1,0 +1,22 @@
+{
+  "schema": "A5_V4_V6_CAPACITY_EVIDENCE_BINDING_2",
+  "scope": "SYNTHETIC_ONLY",
+  "run_id": "m5_20261205T165104614478Z_eada3dcbc716",
+  "archive_sha256": "c8a00a347d9f2174b770d5c02da58fd623e7b6fc750c27a243ebc8d247aca893",
+  "archive_path": "/Users/humanormal/Downloads/A5_V4_V6_CAPACITY_EVIDENCE_20261205.zip",
+  "sidecar_verified": true,
+  "archive_members": 89,
+  "inventory_entries": 88,
+  "inventory_sha256": "846aea01d4fcbe9635106bbb1ab85d94f4d53db2f27000447cf50a7827bc9a4f",
+  "safe_unique_crc_and_archive_extracted_inventory": "PASS",
+  "reported_probe_sha256": "f273341947bc11e8d0c3cf1f9fee4a18700eedf15c3da863b745224b164d1a1e",
+  "local_original_probe_sha256_match": true,
+  "mounted_probe_bytes_in_export": false,
+  "probe_identity_limit": "The report records a hash equal to the local script; mounted script bytes and executed notebook history are not exported, so provider execution is not independently reconstructed.",
+  "source_member_hashes_match_frozen_manifest": true,
+  "report_matches_log": true,
+  "source_and_mount_scope": "Script generates synthetic arrays and takes no data or model inputs; setup mount record lists only M5, source, and probe. Not an exhaustive provider access trace.",
+  "environment_replay": "PASS",
+  "run_type": "Interactive; version/session/image identifiers not supplied",
+  "production_capacity_approval": "PENDING"
+}

@@ -1,0 +1,21 @@
+{
+  "command": [
+    "/kaggle/working/m5_20261205T124609930791Z_5add4d15c04c/venv_resolution.9fdbd669/bin/python",
+    "-I",
+    "-B",
+    "-c",
+    "\nimport hashlib, runpy, sys\nfrom pathlib import Path\nwheel, expected_sha, requirement, wheelhouse = sys.argv[1:]\nif hashlib.sha256(Path(wheel).read_bytes()).hexdigest() != expected_sha:\n    raise RuntimeError('Pinned bootstrap pip wheel changed')\nsys.path.insert(0, wheel)\nsys.argv = ['pip', 'install', '--isolated', '--disable-pip-version-check',\n            '--no-index', '--no-deps', '--no-cache-dir', '--ignore-installed',\n            '--require-hashes', '--find-links', wheelhouse, '-r', requirement]\nrunpy.run_module('pip', run_name='__main__', alter_sys=True)\n",
+    "/kaggle/working/m5_20261205T124609930791Z_5add4d15c04c/environment/wheelhouse/pip-26.3-py3-none-any.whl",
+    "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+    "/kaggle/working/m5_20261205T124609930791Z_5add4d15c04c/evidence/pip_bootstrap_venv_resolution.001.lock",
+    "/kaggle/working/m5_20261205T124609930791Z_5add4d15c04c/environment/wheelhouse"
+  ],
+  "returncode": 0,
+  "stdout": "Looking in links: /kaggle/working/m5_20261205T124609930791Z_5add4d15c04c/environment/wheelhouse\nProcessing ./m5_20261205T124609930791Z_5add4d15c04c/environment/wheelhouse/pip-26.3-py3-none-any.whl (from -r /kaggle/working/m5_20261205T124609930791Z_5add4d15c04c/evidence/pip_bootstrap_venv_resolution.001.lock (line 1))\nInstalling collected packages: pip\nSuccessfully installed pip-26.3\n",
+  "stderr": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'\n",
+  "started_at_utc": "2026-12-05T12:46:29.716824+00:00",
+  "completed_at_utc": "2026-12-05T12:46:33.139496+00:00",
+  "elapsed_seconds": 3.422704436999993,
+  "working_directory": "/kaggle/working/m5_20261205T124609930791Z_5add4d15c04c",
+  "evidence_path": "evidence/bootstrap_venv_resolution.001.command.json"
+}

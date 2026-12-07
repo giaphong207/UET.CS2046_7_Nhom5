@@ -1,0 +1,22 @@
+{
+  "command": [
+    "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/venv_frozen.268dff42/bin/python",
+    "-B",
+    "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/preparation/m5_native_preflight.py",
+    "dataset",
+    "--repo",
+    "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5",
+    "--output",
+    "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/evidence/native_dataset.001.json",
+    "--data",
+    "/kaggle/input/datasets/alexteboul/diabetes-health-indicators-dataset/diabetes_binary_health_indicators_BRFSS2015.csv"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"status\": \"PASS\",\n  \"scope\": \"DATASET_AND_SPLIT_VERIFICATION_ONLY\",\n  \"dataset_path\": \"/kaggle/input/datasets/alexteboul/diabetes-health-indicators-dataset/diabetes_binary_health_indicators_BRFSS2015.csv\",\n  \"split_counts\": {\n    \"train\": 177576,\n    \"validation\": 38052,\n    \"test\": 38052\n  },\n  \"verification\": {\n    \"status\": \"VERIFIED_EXACT_CSV_AND_RECIPE\",\n    \"mode\": \"shared_b_v9_original_rows\",\n    \"csv_sha256\": \"19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0\",\n    \"shape\": [\n      253680,\n      22\n    ],\n    \"archive_sha256\": \"26f95eee418ae5510ce7e2f27369f02cf3385104dadb0b327715ef924c11bae3\",\n    \"input_manifest_sha256\": \"34f958e9975a8df8af5bf021f4c230478bdf30fce08e3e85f3c063bb95c36996\",\n    \"archive_path\": \"/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5/shared_splits/shared_split_indices.npz\",\n    \"input_manifest_path\": \"/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5/shared_splits/shared_split_manifest.json\",\n    \"normalized_array_sha256\": {\n      \"train\": \"5ea5ac1de34615247c9e124d4a2fddf258ead135cd24bbebcf590ecf515d1b80\",\n      \"validation\": \"56cb4605bdf7b9bf478978472c1f2328430094e5deeeeba7a2eb29a3df887431\",\n      \"test\": \"d9f140366835500bb3cf1b73776ea0a2d5d0851300209d4a1d5926ca3e97f08c\"\n    },\n    \"source_npy_sha256\": {\n      \"train\": \"a38179b95ad36c91e9f854fb04f5b5363ee0a1a914d6aecddad7927d0e06980c\",\n      \"validation\": \"79f88fe005e85637edf0e9025e577016ce87cfe6cd77afe99d84e85f3b7baedd\",\n      \"test\": \"3fec435659e49612f6e30653c519188d7dc8218cbd398bcdae2f7509ab1d3c87\"\n    },\n    \"recipe\": \"train_test_split(test_size=0.30), then temporary test_size=0.50; stratify=y; random_state=42; preserve returned order\",\n    \"seed\": 42,\n    \"index_space\": \"original_csv_positions\",\n    \"verified_B_v9_recipe_and_order\": true,\n    \"full_coverage\": true,\n    \"cross_split_overlap\": 0,\n    \"class_counts\": {\n      \"train\": {\n        \"rows\": 177576,\n        \"positive_count\": 24742,\n        \"negative_count\": 152834,\n        \"positive_fraction\": 0.1393318916970762\n      },\n      \"validation\": {\n        \"rows\": 38052,\n        \"positive_count\": 5302,\n        \"negative_count\": 32750,\n        \"positive_fraction\": 0.1393356459581625\n      },\n      \"test\": {\n        \"rows\": 38052,\n        \"positive_count\": 5302,\n        \"negative_count\": 32750,\n        \"positive_fraction\": 0.1393356459581625\n      }\n    },\n    \"split_ratios\": [\n      0.7,\n      0.15,\n      0.15\n    ],\n    \"interpretation\": \"Primary original-row split; identical X does not identify a respondent\"\n  },\n  \"official_training_or_heldout_scoring\": false,\n  \"action\": \"dataset\",\n  \"started_at_utc\": \"2026-11-25T09:14:12.783125+00:00\",\n  \"completed_at_utc\": \"2026-11-25T09:14:16.031721+00:00\"\n}\n",
+  "stderr": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'\n",
+  "started_at_utc": "2026-11-25T09:14:12.696323+00:00",
+  "completed_at_utc": "2026-11-25T09:14:16.259765+00:00",
+  "elapsed_seconds": 3.563441981999972,
+  "working_directory": "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5",
+  "evidence_path": "evidence/native_dataset_verification.001.command.json"
+}

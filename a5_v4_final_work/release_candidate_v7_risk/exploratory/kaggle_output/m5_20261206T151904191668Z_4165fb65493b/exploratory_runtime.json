@@ -1,0 +1,10 @@
+{
+  "m0_input": "/kaggle/input/datasets/humanormalife/uet-diabetes-a5-v4-m0-byte-preserved/A5_V4_M0_Kaggle_Input_Bundle.zip.base64.txt",
+  "data": "/kaggle/input/datasets/alexteboul/diabetes-health-indicators-dataset/diabetes_binary_health_indicators_BRFSS2015.csv",
+  "candidate_source": "/kaggle/input/datasets/humanormalife/a5-v4-v7-source/A5_V4_Candidate_v7_Source.zip.base64.txt",
+  "candidate_source_sha256": "b7fd54f0a87ba6363a566ba1f370c800ca37db8952ebc119c57092bd12b547d0",
+  "release_notebook": "/kaggle/input/datasets/humanormalife/a5-v4-exploratory-runner/A5_V4_Exploratory_Run_Kaggle.ipynb",
+  "notebook_version": "EXPLORATORY_OPERATOR_SESSION",
+  "run_identity": "m5_20261206T151904191668Z_4165fb65493b",
+  "team_permission": "/kaggle/input/datasets/humanormalife/a5-v4-exploratory-permission/team_permission.json"
+}

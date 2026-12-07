@@ -1,0 +1,67 @@
+{
+  "status": "PENDING",
+  "run_id_lime": "m5_20261204T104843544317Z_8d5f832adc45",
+  "run_id_shap": "m5_20261203T163948499955Z_f4ad7460e75c",
+  "workload": {
+    "models": [
+      "B3",
+      "A3-10"
+    ],
+    "shap_global_rows_per_model": 500,
+    "shap_local_rows_max_per_model": 8,
+    "training_background_rows": 100,
+    "candidate_shap_permutations": 4,
+    "lime_cases_max_per_model": 8,
+    "lime_samples_per_case": 5000
+  },
+  "shap": {
+    "measurement_scope": "20 validation rows per model per budget/seed; 3 seeds",
+    "four_permutation_estimate_seconds": 28.28118610960623,
+    "method": "sum of per-model worst seed elapsed / 20 * 508",
+    "strict_global_rank_rule": "PASS",
+    "capacity_and_authentic_selection": "PENDING",
+    "local_attribution_stability": "not established"
+  },
+  "lime": {
+    "observed_worker_wall_seconds": 21.339182485000038,
+    "observed_init_and_explanation_seconds": 10.82717160699849,
+    "reported_process_peak_rss_bytes": {
+      "B3": 608952320,
+      "A3-10": 576380928
+    },
+    "complete_output_bytes": 4248855,
+    "scope": "16 validation cases; two sequential worker measurements"
+  },
+  "illustrative_combination": {
+    "shap_extrapolation_plus_lime_worker_seconds": 49.62036859460627,
+    "qualification": "not full-runtime estimate or bound; mixed runs, worker startup counted for LIME; SHAP startup excluded; not guaranteed additive or representative"
+  },
+  "unmeasured_or_unbounded": [
+    "full production setup and environment replay",
+    "model loading in production",
+    "metrics",
+    "paired bootstrap",
+    "plotting",
+    "output I/O",
+    "independent verification",
+    "runtime variability",
+    "session peak memory",
+    "production storage and output quota",
+    "provider session wall and memory quotas",
+    "retry window and retry authorization"
+  ],
+  "required_reserve_fraction_of_each_verified_limit": 0.2,
+  "checks": {
+    "session_wall_time": "UNKNOWN",
+    "peak_process_memory": "UNKNOWN",
+    "peak_session_memory": "UNKNOWN",
+    "available_storage": "UNKNOWN",
+    "provider_output_quota": "UNKNOWN",
+    "full_production_runtime": "UNKNOWN",
+    "infrastructure_retry_feasibility": "UNKNOWN"
+  },
+  "decision": "CAPACITY_NOT_APPROVED",
+  "standalone_lime_smoke_status": "NOT_EXECUTED — WAIVER_REQUESTED",
+  "consolidated_v4_rehearsal": "NOT_EXECUTED",
+  "waiver_note": "Operator requests waiver; independent reviewer decision pending. Existing real benchmark does not prove every negative regression."
+}

@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/venv_resolution_retry/bin/python",
+    "-c",
+    "\nimport hashlib, json, platform, sys\nfrom pathlib import Path\nfrom packaging.utils import canonicalize_name, parse_wheel_filename\nwheels, requirements, lock_path, manifest_path = map(Path, sys.argv[1:])\nexpected = dict(line.strip().split('==', 1) for line in requirements.read_text().splitlines() if line.strip())\nfound = {}\nfor path in sorted(wheels.iterdir()):\n    if path.suffix != '.whl':\n        raise RuntimeError('Only wheels may enter the offline replay.')\n    name, version, build, tags = parse_wheel_filename(path.name)\n    name = canonicalize_name(name)\n    if name in found or expected.get(name) != str(version):\n        raise RuntimeError('Wheel distribution/version differs from the resolved environment: ' + path.name)\n    value = hashlib.sha256(path.read_bytes()).hexdigest()\n    found[name] = {'version': str(version), 'filename': path.name, 'sha256': value,\n                   'tags': sorted(str(tag) for tag in tags)}\nif set(found) != set(expected):\n    raise RuntimeError('Offline wheelhouse is incomplete.')\nwith lock_path.open('x') as handle:\n    for name, item in sorted(found.items()):\n        handle.write(name + '==' + item['version'] + ' --hash=sha256:' + item['sha256'] + '\\n')\nwith manifest_path.open('x') as handle:\n    json.dump({'status': 'SEALED_PENDING_REPLAY', 'python': sys.version,\n               'python_version': platform.python_version(), 'platform': platform.platform(),\n               'architecture': platform.machine(), 'wheels': found}, handle, indent=2)\n    handle.write('\\n')\n",
+    "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/environment/wheelhouse",
+    "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/environment/requirements-resolved.txt",
+    "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/environment/requirements-kaggle.lock",
+    "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/environment/wheelhouse_manifest.json"
+  ],
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'\n"
+}

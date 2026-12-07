@@ -1,0 +1,14 @@
+{
+  "mode": "SUBJECT_ONLY",
+  "m0_input": "/kaggle/input/datasets/humanormalife/uet-diabetes-a5-v4-m0-byte-preserved/A5_V4_M0_Kaggle_Input_Bundle.zip.base64.txt",
+  "data": "/kaggle/input/datasets/alexteboul/diabetes-health-indicators-dataset/diabetes_binary_health_indicators_BRFSS2015.csv",
+  "candidate_source": "/kaggle/input/datasets/humanormalife/a5-v4-v7-source/A5_V4_Candidate_v7_Source.zip.base64.txt",
+  "candidate_source_sha256": "b7fd54f0a87ba6363a566ba1f370c800ca37db8952ebc119c57092bd12b547d0",
+  "release_notebook": "/kaggle/input/datasets/humanormalife/a5-v4-v7-source/A5_V4_Official_FINAL_Kaggle.ipynb",
+  "notebook_version": "https://www.kaggle.com/code/humanormalife/a5-v4-official-final-v7-risk?scriptVersionId=378614234",
+  "run_identity": "A5-V4-V7-FINAL-20261206-001",
+  "authorization": "/kaggle/input/datasets/humanormalife/a5-v4-v7-runtime/authorization.json",
+  "register_evidence": "/kaggle/input/datasets/humanormalife/a5-v4-v7-runtime/register.json",
+  "qa_evidence": "/kaggle/input/datasets/humanormalife/a5-v4-v7-runtime/reviewed_qa_evidence.zip",
+  "capacity_evidence": "/kaggle/input/datasets/humanormalife/a5-v4-v7-runtime/reviewed_capacity_evidence.json"
+}

@@ -1,0 +1,13 @@
+{
+  "cgroup_memory_current": "8655417344",
+  "cgroup_memory_max": "32212254720",
+  "cgroup_memory_peak": "8665726976",
+  "environment_setup": "M5 evidence separately",
+  "output_bytes": 1528534,
+  "peak_rss_platform_units": 306220,
+  "provider_limits": "UNKNOWN",
+  "scope": "SYNTHETIC_ONLY",
+  "storage_free_bytes": 17838268416,
+  "synthetic_inference_seconds": 0.003527591000022312,
+  "wall_seconds": 31.491026536999982
+}

@@ -1,0 +1,7 @@
+test_duplicate_and_unsafe_inventory_rejected (test_independent_output_rejection.OutputRejection.test_duplicate_and_unsafe_inventory_rejected) ... ok
+test_tampered_inventoried_file_rejected (test_independent_output_rejection.OutputRejection.test_tampered_inventoried_file_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.010s
+
+OK

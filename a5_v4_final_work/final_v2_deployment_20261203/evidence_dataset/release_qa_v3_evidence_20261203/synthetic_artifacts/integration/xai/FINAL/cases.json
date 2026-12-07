@@ -1,0 +1,22 @@
+{
+  "FN": {
+    "candidate_count": 2,
+    "row_id": 1001,
+    "status": "SELECTED"
+  },
+  "FP": {
+    "candidate_count": 4,
+    "row_id": 1006,
+    "status": "SELECTED"
+  },
+  "TN": {
+    "candidate_count": 4,
+    "row_id": 1014,
+    "status": "SELECTED"
+  },
+  "TP": {
+    "candidate_count": 6,
+    "row_id": 1003,
+    "status": "SELECTED"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "A5_V4_SHAP_BENCHMARK_APPROVAL_2",
+  "status": "PENDING",
+  "protocol_sha256": "ff00a079b335a3f95d0c4483eea9b192834f958dea30f06c03b926781bb163a6",
+  "approved_models": [
+    "B3",
+    "A3-10"
+  ],
+  "data_scope": "TRAIN_BACKGROUND_AND_VALIDATION_FEATURES_ONLY",
+  "evaluation_rows": 20,
+  "background_rows": 100,
+  "budgets": [
+    1,
+    4,
+    16
+  ],
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "selection_rule_approved": false,
+  "capacity_limits": {
+    "provider_time_limit_seconds": null,
+    "provider_memory_limit_bytes": null,
+    "provider_output_quota_bytes": null
+  },
+  "reviewer": "",
+  "approved_at_utc": "",
+  "reference": "",
+  "output_custody": "",
+  "access_restrictions": ""
+}

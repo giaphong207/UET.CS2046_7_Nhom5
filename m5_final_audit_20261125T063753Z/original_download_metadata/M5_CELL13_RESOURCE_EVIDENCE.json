@@ -1,0 +1,27 @@
+{
+  "run_id": "m5_20261125T060904805353Z_a50cfefb4a22",
+  "recorded_at_utc": "2026-11-25T06:34:05.246627+00:00",
+  "scope": "SUPPLEMENTARY_EVIDENCE_ONLY",
+  "kaggle_context": {
+    "notebook_version_url": null,
+    "session_identifier": null,
+    "image_identifier": null,
+    "session_time_limit_seconds": null,
+    "output_quota_bytes": null
+  },
+  "runtime_identity": {
+    "KAGGLE_KERNEL_RUN_TYPE": "Interactive",
+    "KAGGLE_KERNEL_DOCKER_IMAGE": null,
+    "KAGGLE_KERNEL_SESSION_ID": null,
+    "KAGGLE_SESSION_ID": null,
+    "KAGGLE_KERNEL_ID": null,
+    "KAGGLE_KERNEL_VERSION_ID": null
+  },
+  "cpu_count": 4,
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "memory_info": "MemTotal:       32869296 kB\nMemFree:        21598432 kB\nMemAvailable:   31388092 kB\nBuffers:         1001400 kB\nCached:          8727824 kB\nSwapCached:            0 kB\nActive:          3146484 kB\nInactive:        7311896 kB\nActive(anon):        864 kB\nInactive(anon):   729568 kB\nActive(file):    3145620 kB\nInactive(file):  6582328 kB\nUnevictable:           0 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:               184 kB\nWriteback:             0 kB\nAnonPages:        729348 kB\nMapped:           363516 kB\nShmem:              1284 kB\nKReclaimable:     527808 kB\nSlab:             615552 kB\nSReclaimable:     527808 kB\nSUnreclaim:        87744 kB\nKernelStack:        5680 kB\nPageTables:         8340 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:    16434648 kB\nCommitted_AS:    3568696 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       14096 kB\nVmallocChunk:          0 kB\nPercpu:             2032 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:    585728 kB\nFilePmdMapped:         0 kB\nCmaTotal:              0 kB\nCmaFree:               0 kB\nUnaccepted:            0 kB\nBalloon:               0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:      117532 kB\nDirectMap2M:     9316352 kB\nDirectMap1G:    26214400 kB\n",
+  "disk_total_bytes": 20957446144,
+  "disk_free_bytes": 15225008128,
+  "official_execution_authorized": false,
+  "scientific_release_status": "PENDING"
+}

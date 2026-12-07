@@ -1,0 +1,51 @@
+{
+  "schema": "M5_ADDITIVE_FINAL_CLOSURE_INTEGRITY_REPORT_V1",
+  "status": "PASS",
+  "scope": "INDEPENDENT_BYTE_AND_SEMANTIC_INTEGRITY_ONLY",
+  "recorded_at_utc": "2026-11-25T09:51:16.508589+00:00",
+  "run_id": "m5_20261125T091211064585Z_6f36eed2d1a9",
+  "byte_audit": {
+    "path": "REVISED_ARTIFACT_INTEGRITY_REPORT.json",
+    "SHA256": "4ad0ef1e899dd947af88c2bb15bb82cd50af6e93cb723fa88f9ba711c1edc31b",
+    "archive_bytes": 600845168,
+    "archive_SHA256": "e2614cbddcca9a3d4ff51fed5baa1e2acdbda9b77b3982a36ea6aa6b085040a7",
+    "inventory_SHA256": "ad795db39bcd9d9fb75992ca8cbd6ca09a87b947f42fcafeb706977c74a42973",
+    "ZIP_members": 138,
+    "indexed_artifacts": 137,
+    "source_files": 62,
+    "wheels": 48
+  },
+  "semantic_audit": {
+    "path": "REVISED_ARTIFACT_SEMANTIC_REPORT_VERIFIED.json",
+    "SHA256": "8e3e453ea2b4d6833fcbb9846d9ca847bb6cc3c77903fd3b524c1c62e55e0f34",
+    "checks_passed": 130,
+    "checks_failed": 0,
+    "regression": {
+      "tests": 295,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "actual_testcases": 295,
+      "suite_seconds": 83.574,
+      "command_seconds": 84.54112951299999
+    }
+  },
+  "original_evidence": {
+    "audit_path": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/m5_final_audit_20261125T063753Z",
+    "report_SHA256": "5ee7fc3d88d1b2ac10f5d82db1e11e5513abd2da99b16d5f9efdada4d74fef36",
+    "status_recorded_in_original_report": "PASS",
+    "supplementary_JSON_bytes": 2518,
+    "supplementary_JSON_SHA256": "0f88ef9d6fa06ff7ef5be74aa053fc46b41778dc6b5eb36a8d36960aa049cb8c",
+    "original_report_and_artifacts_modified": false
+  },
+  "superseded_local_summary": "AUDIT_SUMMARY_CORRECTION.json",
+  "native_readiness_status": "BLOCKED — PREFLIGHT INCOMPLETE",
+  "remaining_native_checks": [
+    "kaggle_session_identity_recorded",
+    "kaggle_session_quotas_recorded"
+  ],
+  "scientific_release_status": "PENDING",
+  "READY_FOR_OFFICIAL_RELEASE_REVIEW": false,
+  "official_execution_authorized": false,
+  "official_execution_performed": false
+}

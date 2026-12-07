@@ -1,0 +1,228 @@
+[
+  {
+    "id": "B1-00",
+    "parameters": {
+      "C": 0.001
+    }
+  },
+  {
+    "id": "B1-01",
+    "parameters": {
+      "C": 0.003
+    }
+  },
+  {
+    "id": "B1-02",
+    "parameters": {
+      "C": 0.01
+    }
+  },
+  {
+    "id": "B1-03",
+    "parameters": {
+      "C": 0.03
+    }
+  },
+  {
+    "id": "B1-04",
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "id": "B1-05",
+    "parameters": {
+      "C": 0.3
+    }
+  },
+  {
+    "id": "B1-06",
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "id": "B1-07",
+    "parameters": {
+      "C": 3.0
+    }
+  },
+  {
+    "id": "B1-08",
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "id": "B1-09",
+    "parameters": {
+      "C": 30.0
+    }
+  },
+  {
+    "id": "B2-00",
+    "parameters": {
+      "n_estimators": 200,
+      "max_depth": 8
+    }
+  },
+  {
+    "id": "B2-01",
+    "parameters": {
+      "n_estimators": 200,
+      "max_depth": 12
+    }
+  },
+  {
+    "id": "B2-02",
+    "parameters": {
+      "n_estimators": 200,
+      "max_depth": 16
+    }
+  },
+  {
+    "id": "B2-03",
+    "parameters": {
+      "n_estimators": 200,
+      "max_depth": 20
+    }
+  },
+  {
+    "id": "B2-04",
+    "parameters": {
+      "n_estimators": 200,
+      "max_depth": null
+    }
+  },
+  {
+    "id": "B2-05",
+    "parameters": {
+      "n_estimators": 300,
+      "max_depth": 8
+    }
+  },
+  {
+    "id": "B2-06",
+    "parameters": {
+      "n_estimators": 300,
+      "max_depth": 12
+    }
+  },
+  {
+    "id": "B2-07",
+    "parameters": {
+      "n_estimators": 300,
+      "max_depth": 16
+    }
+  },
+  {
+    "id": "B2-08",
+    "parameters": {
+      "n_estimators": 300,
+      "max_depth": 20
+    }
+  },
+  {
+    "id": "B2-09",
+    "parameters": {
+      "n_estimators": 300,
+      "max_depth": null
+    }
+  },
+  {
+    "id": "B3-00",
+    "parameters": {
+      "n_estimators": 150,
+      "learning_rate": 0.05,
+      "max_depth": 4
+    }
+  },
+  {
+    "id": "B3-01",
+    "parameters": {
+      "n_estimators": 150,
+      "learning_rate": 0.05,
+      "max_depth": 6
+    }
+  },
+  {
+    "id": "B3-02",
+    "parameters": {
+      "n_estimators": 150,
+      "learning_rate": 0.1,
+      "max_depth": 4
+    }
+  },
+  {
+    "id": "B3-03",
+    "parameters": {
+      "n_estimators": 150,
+      "learning_rate": 0.1,
+      "max_depth": 6
+    }
+  },
+  {
+    "id": "B3-04",
+    "parameters": {
+      "n_estimators": 150,
+      "learning_rate": 0.2,
+      "max_depth": 4
+    }
+  },
+  {
+    "id": "B3-05",
+    "parameters": {
+      "n_estimators": 150,
+      "learning_rate": 0.2,
+      "max_depth": 6
+    }
+  },
+  {
+    "id": "B3-06",
+    "parameters": {
+      "n_estimators": 300,
+      "learning_rate": 0.05,
+      "max_depth": 4
+    }
+  },
+  {
+    "id": "B3-07",
+    "parameters": {
+      "n_estimators": 300,
+      "learning_rate": 0.05,
+      "max_depth": 6
+    }
+  },
+  {
+    "id": "B3-08",
+    "parameters": {
+      "n_estimators": 300,
+      "learning_rate": 0.1,
+      "max_depth": 4
+    }
+  },
+  {
+    "id": "B3-09",
+    "parameters": {
+      "n_estimators": 300,
+      "learning_rate": 0.1,
+      "max_depth": 6
+    }
+  },
+  {
+    "id": "B3-10",
+    "parameters": {
+      "n_estimators": 300,
+      "learning_rate": 0.2,
+      "max_depth": 4
+    }
+  },
+  {
+    "id": "B3-11",
+    "parameters": {
+      "n_estimators": 300,
+      "learning_rate": 0.2,
+      "max_depth": 6
+    }
+  }
+]

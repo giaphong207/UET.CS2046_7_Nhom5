@@ -1,0 +1,21 @@
+{
+  "command": [
+    "/usr/local/Cellar/python@3.11/3.11.15_4/Frameworks/Python.framework/Versions/3.11/bin/python3.11",
+    "-B",
+    "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/m5_final_audit_20261125T063753Z/approved_source_root/shared_splits/verify_shared_split.py",
+    "--csv",
+    "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/data/diabetes_binary_health_indicators_BRFSS2015.csv",
+    "--indices",
+    "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/m5_final_audit_20261125T063753Z/approved_source_root/shared_splits/shared_split_indices.npz",
+    "--manifest",
+    "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/m5_final_audit_20261125T063753Z/approved_source_root/shared_splits/shared_split_manifest.json"
+  ],
+  "started_at_utc": "2026-11-25T08:04:29.988093+00:00",
+  "completed_at_utc": "2026-11-25T08:04:30.189533+00:00",
+  "elapsed_seconds": 0.20148525900003733,
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"/Users/humanormal/Projects/UET.CS2046_7_Nhom5/m5_final_audit_20261125T063753Z/approved_source_root/shared_splits/verify_shared_split.py\", line 6, in <module>\n    from diabetes_research.shared_splits import main\n  File \"/Users/humanormal/Projects/UET.CS2046_7_Nhom5/m5_final_audit_20261125T063753Z/approved_source_root/src/diabetes_research/shared_splits.py\", line 10, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\n",
+  "scope": "READ_ONLY_CSV_AND_SHARED_SPLIT_VERIFICATION",
+  "official_training_or_heldout_scoring": false
+}

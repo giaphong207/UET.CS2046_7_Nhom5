@@ -1,0 +1,20 @@
+{
+  "schema": "A5_V4_FINAL_AUTHORIZATION_DRAFT_1",
+  "status": "PENDING",
+  "not_authorization": true,
+  "roles": {
+    "A_author_and_execution_operator": {"identity": null, "responsibilities": "Integrate and operate only an independently authorized exact subject; preserve attempt and outputs; never approve own authorization."},
+    "D_independent_qa_reviewer": {"identity": null, "responsibilities": "Independently inspect exact subject and evidence; authenticate decision; must be a person distinct from author."},
+    "team_approval_representative": {"identity": null, "responsibilities": "Confirm scientific policy, F2 contrasts, capacity and team decisions; record separate authentic decision."}
+  },
+  "required_review": ["integrated runner and exact subject", "scientific protocol and F2 contrasts", "dependency lock and execution environment", "dataset SHA256", "shared split SHA256", "selection lock SHA256", "original fitted registry SHA256 and model bindings", "subject-mode evidence", "independent release QA and provenance exceptions", "capacity reserve and retry policy"],
+  "subject_sha256": null,
+  "dataset_sha256": "19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0",
+  "split_sha256": "26f95eee418ae5510ce7e2f27369f02cf3385104dadb0b327715ef924c11bae3",
+  "selection_lock_sha256": "24e897514905fab09af9be29b81df355dce2397f15fafa807232a8ffeb95201d",
+  "registry_sha256": "d6a3bcb5fad6b67cb57414aa37f4a290018fd3084359721bc044d1ba61bbe2eb",
+  "team_approval": null,
+  "reviewer_authorization": null,
+  "authorization_timestamp_utc": null,
+  "reference": null
+}

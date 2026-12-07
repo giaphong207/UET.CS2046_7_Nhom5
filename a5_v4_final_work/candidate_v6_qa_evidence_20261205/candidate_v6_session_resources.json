@@ -1,0 +1,14 @@
+{
+  "scope": "SYNTHETIC_ONLY",
+  "session_wall_before_export_seconds": 271.214948642,
+  "environment_setup_seconds": 160.55094364300004,
+  "notebook_process_maxrss_platform_units": 202636,
+  "cgroup_memory_current": "8505933824",
+  "cgroup_memory_peak": "8665726976",
+  "cgroup_memory_max": "32212254720",
+  "disk_free_bytes": 17838256128,
+  "provider_session_time_limit": "UNKNOWN",
+  "provider_memory_limit": "UNKNOWN",
+  "provider_output_quota": "UNKNOWN",
+  "details": "Synthetic subprocess stage timings and process RSS in synthetic_output resources and run_manifest."
+}

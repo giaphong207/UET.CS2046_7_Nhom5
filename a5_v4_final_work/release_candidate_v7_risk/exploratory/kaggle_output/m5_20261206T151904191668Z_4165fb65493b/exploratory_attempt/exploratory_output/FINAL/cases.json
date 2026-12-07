@@ -1,0 +1,82 @@
+{
+  "FN": {
+    "candidate_count": 810,
+    "cases": [
+      {
+        "probability": 0.06612776964902878,
+        "roles": [
+          "median"
+        ],
+        "row_id": 72251
+      },
+      {
+        "probability": 0.0022814602125436068,
+        "roles": [
+          "lowest"
+        ],
+        "row_id": 128207
+      }
+    ],
+    "status": "SELECTED"
+  },
+  "FP": {
+    "candidate_count": 11096,
+    "cases": [
+      {
+        "probability": 0.22053661942481995,
+        "roles": [
+          "median"
+        ],
+        "row_id": 21431
+      },
+      {
+        "probability": 0.889742910861969,
+        "roles": [
+          "highest"
+        ],
+        "row_id": 45395
+      }
+    ],
+    "status": "SELECTED"
+  },
+  "TN": {
+    "candidate_count": 21654,
+    "cases": [
+      {
+        "probability": 0.02580602467060089,
+        "roles": [
+          "median"
+        ],
+        "row_id": 43869
+      },
+      {
+        "probability": 0.00040130980778485537,
+        "roles": [
+          "lowest"
+        ],
+        "row_id": 107549
+      }
+    ],
+    "status": "SELECTED"
+  },
+  "TP": {
+    "candidate_count": 4492,
+    "cases": [
+      {
+        "probability": 0.32595786452293396,
+        "roles": [
+          "median"
+        ],
+        "row_id": 54672
+      },
+      {
+        "probability": 0.8515288233757019,
+        "roles": [
+          "highest"
+        ],
+        "row_id": 210076
+      }
+    ],
+    "status": "SELECTED"
+  }
+}

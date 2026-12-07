@@ -1,0 +1,21 @@
+{
+  "scope": "USER_SUPPLIED_CONTEXT_AND_OPERATOR_ATTESTATION_ONLY",
+  "date_local": "2026-11-25",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "revised_run_id": "m5_20261125T091211064585Z_6f36eed2d1a9",
+  "notebook_url": "https://www.kaggle.com/code/humanormalife/uet-diabetes-m5-clean-session-validation",
+  "saved_version_url": "https://www.kaggle.com/code/humanormalife/uet-diabetes-m5-clean-session-validation?scriptVersionId=373881939",
+  "saved_version_global_id": 373881939,
+  "operator_reports_all_14_cells_completed_without_manual_portability_patches": true,
+  "operator_fresh_session_attestation": "I confirm that the revised notebook was executed in a newly started Kaggle session, without reusing the previous notebook's runtime environment.",
+  "fresh_session_independently_verified": false,
+  "provider_metadata": {
+    "session_time_limit_seconds": null,
+    "output_quota_bytes": null,
+    "session_identifier": null,
+    "image_identifier": null
+  },
+  "preserve_original_readiness_status": "BLOCKED — PREFLIGHT INCOMPLETE",
+  "scientific_release_status": "PENDING",
+  "official_execution_authorized": false
+}

@@ -1,0 +1,13 @@
+{
+  "analysis_scope": "TRAINING_ONLY_SENSITIVITY_ANALYSIS",
+  "date_local": "2026-11-25",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "authorization": "Explicit user request to execute and verify real-data training-only GroupSplit AP sensitivity; no official A4/A5 or held-out evaluation authorized",
+  "official_evaluation_release": "PENDING",
+  "entrypoint": "group_sensitivity.compare_train_only_cv_ap",
+  "reason_for_direct_helper": "Convenience runner also builds full-corpus outer diagnostics; direct helper preserves approved CV and restricts new fold construction/measurement to primary train",
+  "no_tuning": true,
+  "no_model_selection": true,
+  "no_threshold_selection": true,
+  "no_feature_selection": true
+}

@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/kaggle/working/m5_20261205T104330749437Z_a6d38073cb96/venv_frozen.9a277779/bin/python",
+    "-B",
+    "-m",
+    "compileall",
+    "-q",
+    "src"
+  ],
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'\n",
+  "started_at_utc": "2026-12-05T10:46:04.228770+00:00",
+  "completed_at_utc": "2026-12-05T10:46:04.315766+00:00",
+  "elapsed_seconds": 0.08700645300001497,
+  "working_directory": "/kaggle/working/m5_20261205T104330749437Z_a6d38073cb96/UET.CS2046_7_Nhom5",
+  "evidence_path": "evidence/source_compileall.001.command.json"
+}

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/venv_frozen.268dff42/bin/python",
+    "-I",
+    "-B",
+    "-c",
+    "\nimport hashlib, importlib.util, importlib.metadata as md, json, os, platform, sys, traceback\nfrom pathlib import Path\nresult = {'python':platform.python_version(), 'executable':sys.executable, 'isolated':sys.flags.isolated,\n          'sys_path':sys.path, 'environment_paths':{k:os.environ.get(k) for k in ['PYTHONPATH','PYTHONHOME','MPLBACKEND']}}\ntry:\n    spec = importlib.util.find_spec('sitecustomize')\n    result['sitecustomize_origin'] = spec.origin if spec else None\n    if spec and spec.origin and Path(spec.origin).is_file():\n        result['sitecustomize_source_sha256'] = hashlib.sha256(Path(spec.origin).read_bytes()).hexdigest()\n    if spec:\n        try:\n            import sitecustomize\n            result['explicit_sitecustomize_import'] = 'PASS'\n        except Exception:\n            result['explicit_sitecustomize_import'] = 'FAIL'\n            result['traceback'] = traceback.format_exc()\nexcept Exception:\n    result['diagnostic_traceback'] = traceback.format_exc()\ntry: result['wrapt_version'] = md.version('wrapt')\nexcept md.PackageNotFoundError: result['wrapt_version'] = None\nresult['official_a4_or_a5_executed'] = False\nprint(json.dumps(result, indent=2))\n"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"python\": \"3.13.18\",\n  \"executable\": \"/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/venv_frozen.268dff42/bin/python\",\n  \"isolated\": 1,\n  \"sys_path\": [\n    \"/usr/lib/python313.zip\",\n    \"/usr/lib/python3.13\",\n    \"/usr/lib/python3.13/lib-dynload\",\n    \"/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/venv_frozen.268dff42/lib/python3.13/site-packages\",\n    \"/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5/src\"\n  ],\n  \"environment_paths\": {\n    \"PYTHONPATH\": null,\n    \"PYTHONHOME\": null,\n    \"MPLBACKEND\": \"Agg\"\n  },\n  \"sitecustomize_origin\": \"/usr/lib/python3.13/sitecustomize.py\",\n  \"sitecustomize_source_sha256\": \"17dae20c1ae86840ecf56e9dbffd691ed3501d49e693e2846b2bb298fac32b7b\",\n  \"explicit_sitecustomize_import\": \"FAIL\",\n  \"traceback\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 13, in <module>\\n    import sitecustomize\\n  File \\\"/usr/lib/python3.13/sitecustomize.py\\\", line 9, in <module>\\n    import wrapt\\nModuleNotFoundError: No module named 'wrapt'\\n\",\n  \"wrapt_version\": null,\n  \"official_a4_or_a5_executed\": false\n}\n",
+  "stderr": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'\n",
+  "started_at_utc": "2026-11-25T09:15:51.801328+00:00",
+  "completed_at_utc": "2026-11-25T09:15:51.886467+00:00",
+  "elapsed_seconds": 0.08515133700007027,
+  "working_directory": "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9",
+  "evidence_path": "evidence/frozen_isolated_startup_diagnostic.001.command.json"
+}

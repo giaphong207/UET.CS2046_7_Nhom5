@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/venv_frozen/bin/python",
+    "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/preparation/m5_preflight.py",
+    "compatibility",
+    "--repo",
+    "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/UET.CS2046_7_Nhom5",
+    "--output",
+    "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/evidence/compatibility.json",
+    "--work-root",
+    "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/SYNTHETIC_ONLY_compatibility"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"status\": \"PASS\",\n  \"scope\": \"SYNTHETIC_COMPATIBILITY_ONLY\",\n  \"checks\": [\n    {\n      \"check\": \"synthetic_xgboost_sklearn_joblib\",\n      \"status\": \"PASS\",\n      \"details\": {\n        \"synthetic_training_rows\": 96,\n        \"synthetic_explanation_rows\": 8,\n        \"synthetic_cv_folds\": 3,\n        \"toy_trees\": 8,\n        \"native_xgboost\": true,\n        \"clone_cv_selector_serialization\": \"PASS\"\n      }\n    },\n    {\n      \"check\": \"synthetic_SHAP_native_V3_callback\",\n      \"status\": \"PASS\",\n      \"details\": {\n        \"version\": \"0.54.1\",\n        \"algorithm\": \"permutation\",\n        \"plots_and_additivity\": \"PASS\",\n        \"budgets_scope\": \"synthetic compatibility only\"\n      }\n    },\n    {\n      \"check\": \"synthetic_LIME_native_V3_callback\",\n      \"status\": \"PASS\",\n      \"details\": {\n        \"version\": \"0.2.0.1\",\n        \"num_samples\": 1000,\n        \"synthetic_cases\": [\n          \"TP\",\n          \"FP\",\n          \"FN\"\n        ],\n        \"html_and_png\": \"PASS\"\n      }\n    }\n  ],\n  \"canonical_dataset_read_or_fitted\": false,\n  \"official_a4_or_a5_executed\": false,\n  \"official_SHAP_500_100_execution_established\": false,\n  \"action\": \"compatibility\",\n  \"started_at_utc\": \"2026-11-25T06:17:40.884016+00:00\",\n  \"completed_at_utc\": \"2026-11-25T06:17:44.666936+00:00\"\n}\n",
+  "stderr": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'\n"
+}

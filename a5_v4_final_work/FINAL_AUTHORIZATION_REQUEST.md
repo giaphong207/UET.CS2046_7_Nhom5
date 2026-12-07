@@ -1,0 +1,5 @@
+# FINAL authorization preparation — no approval exists
+
+Audited synthetic QA and validation-only adapter checks have been independently verified, but the v2 deployment notebook still requires an audited subject-mode rehearsal and actual provenance review. Review the candidate XAI policy and capacity/stability findings, BRFSS/LIME semantics, numerical tolerance, A4/M0/XAI/QA/validation provenance, unified contract, operator/custody, and single-execution/retry policy in `A5_V4_TEAM_DECISIONS_REQUIRED.md`. Record authentic team and execution acceptances; pending templates are not approvals.
+
+Only after these prerequisites, generate and independently review the exact current subject using `release_runner.py subject` or the immutable v2 notebook in subject mode. A designated human may then issue a separate authorization with `status: APPROVED`, scope `UNIFIED_A5_V4_FINAL`, nonempty approver, approved_at and reference, `decisions_approved: true`, and that exact emitted subject. `FINAL_AUTHORIZATION_SUBJECT_PENDING.json` is a tracking template and cannot authorize execution. Run mode remains unauthorized.

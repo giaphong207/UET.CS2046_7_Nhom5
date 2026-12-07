@@ -1,0 +1,17 @@
+{
+  "schema": "A5_V4_OFFICIAL_RELEASE_MANIFEST_CANDIDATE_4",
+  "status": "INCOMPLETE_FINAL_PENDING",
+  "qualification": "Synthetic engineering candidate; actual real inputs and full production subject not verified",
+  "source_zip_sha256": "8fece362c12bf11b143eab5511f557ae0d278ce0185abca357574641578fc300",
+  "source_manifest_sha256": "f083abf2cb30be93709cc24daf5c8c4fdd7c44f8ab0b02f619bc4835a49b75c7",
+  "protocol_sha256": "fd8cf5734b8b3deb8ef1bef41c496b40b963933fb8b6506f8eb68168f314276a",
+  "subject_notebook_sha256": "4e0803d410dbb209c9ba7e918f1c3b5866668885bd500510e81336cd014825eb",
+  "synthetic_notebook_sha256": "283c94a1c1a60571628073271afc01631c290c694da2614cc447ffc00f7b836b",
+  "candidate_inventory_sha256": "a74af850b5c1777d3093a4b24b5187096258cde8690fac30f2b1abc2e6f554dd",
+  "candidate_files": 61,
+  "standalone_smoke": "NOT_EXECUTED — WAIVER_REQUESTED",
+  "consolidated_M5_QA": "NOT_EXECUTED",
+  "independent_authorization": "PENDING",
+  "final_execution_enabled": false,
+  "provider_limits": "UNKNOWN"
+}

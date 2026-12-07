@@ -1,0 +1,6 @@
+test_original_fails_and_proposed_succeeds (test_manifest_extraction.ManifestExtraction.test_original_fails_and_proposed_succeeds) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.525s
+
+OK

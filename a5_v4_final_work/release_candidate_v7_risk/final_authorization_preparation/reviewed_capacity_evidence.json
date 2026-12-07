@@ -1,0 +1,50 @@
+{
+  "status": "OPERATOR_REPORTED_AGREEMENT_AUTHENTICATION_PENDING",
+  "subject_sha256": "ffda0da9fb1a252442e05456ed8be65c7ef8e1c95115875e16fcf807ac6157e9",
+  "run_identity": "A5-V4-V7-FINAL-20261206-001",
+  "provider_documentation": {
+    "reference": "https://www.kaggle.com/docs/notebooks",
+    "accessed_date": "2026-12-06",
+    "description": "Kaggle describes CPU notebook editing sessions as 12 hours, 4 CPU cores, 30 GB RAM and 20 GB auto-saved /kaggle/working disk; it also describes up to 20 GB notebook output saved there. This is general documentation, not a guarantee for this specific session. Disk and output are overlapping resources, not additive allocations."
+  },
+  "observed_diagnostic_session": {
+    "cpu_cores": 4,
+    "cgroup_memory_max_bytes": 32212254720,
+    "working_filesystem_total_bytes": 20957446144,
+    "working_filesystem_available_bytes": 20940554240,
+    "five_expected_dataset_mounts_present": true,
+    "time_limit": "not exposed",
+    "output_limit": "not exposed",
+    "applicability": "Observed diagnostic session only; not an attestation of the actual FINAL session."
+  },
+  "operator_report": {
+    "reviewer": "Ngan",
+    "designated_operator": "Hung; subject to authentic confirmation",
+    "decision": "operator reports agreement to seven approval items and proposed limits; not authenticated",
+    "reviewer_decision_reference": null
+  },
+  "reviewer_reported_accepted_limits": {
+    "time_seconds": 43200,
+    "memory_bytes": 30000000000,
+    "storage_bytes": 20000000000,
+    "output_bytes": 20000000000
+  },
+  "decision_mode": "ACCEPTED_RESIDUAL_RISK",
+  "upper_estimates": {
+    "time_seconds": null,
+    "memory_bytes": null,
+    "storage_bytes": null,
+    "output_bytes": null
+  },
+  "planning_scenario_not_upper_bounds": {
+    "time_seconds": 3600,
+    "memory_bytes": 22500000000,
+    "storage_bytes": 10000000000,
+    "output_bytes": 10000000000,
+    "mixed_session_reference_seconds": 563.11
+  },
+  "uncertainty": "No proven worst-case upper bounds or 20% reserve. Session limits, timeout, output quota, elapsed setup time, usage fluctuations and provider termination can differ from documentation and diagnostic. Units and disk/output overlap must not be inferred as additional capacity.",
+  "monitoring_and_stop_rules": "Before cell 8 independently check applicable session limits, elapsed time, memory and available working space, mounted paths and identities; stop if limits cannot support reviewer-accepted operation, if identity, privacy, offline setting, exclusive control or clearance is missing, or resource exhaustion or provider termination is imminent. Monitor elapsed time, cgroup memory and working disk/output use while running if provider access permits; stop on accepted-limit breach, inadequate remaining capacity, errors or loss of control. The code does not enforce these rules.",
+  "failure_handling": "Preserve partial outputs, logs, resource observations and register evidence under private custody; reviewer records and classifies failure. No automatic retry; any infrastructure-only retry requires independent explicit authorization.",
+  "authentic_reviewer_record": "Pending. Approval must reference the authentic decision and bind the exact SHA256 of this file and QA bundle; do not alter this reviewed file afterward."
+}

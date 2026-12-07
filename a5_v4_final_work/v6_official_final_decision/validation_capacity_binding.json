@@ -1,0 +1,136 @@
+{
+  "status": "INVENTORY_AND_RECORDED_SCOPE_VERIFIED_PROVIDER_AND_CAPACITY_REVIEW_PENDING",
+  "archive_sha256": "0c06bd6094a58e27ad35bb868274bd5d328d6c01c3da7780559fc24e71a5c823",
+  "inventory_sha256": "cbcccca1d3ec171d0f5773587bad73b09f7a21d3441c4918a1904a6ee632baae",
+  "inventory_entries": 43,
+  "script_sha256": "9ed2cd03db6cbe4070e487fd2c53e558c7dab79e0d355371691702703f11b971",
+  "report": {
+    "scope": "VALIDATION_FEATURES_ONLY_SYNTHETIC_LABELS_NO_FIT",
+    "validation_count": 38052,
+    "model_count": 9,
+    "input_identity": {
+      "status": "INPUT_INTEGRITY_PASSED",
+      "archive_sha256": "a336e8c2760ab46b4beeae38b3a3beeb326190fa8aa42f02035b0e6202bc596d",
+      "manifest_sha256": "9d38e3564886013479bc2ba6cf5578a564b95af3485ec5325f91ccaf72ab19c4",
+      "authorization_sha256": "d9418da9548d2a82e1b15a3acc3676e8185552d8cef7e53ef3771e1cb7441b93",
+      "source_sha256": "2d60a11aa100ca2075227148675d1aff5de34e5e77e8a936e3208b96a605c067",
+      "dataset_sha256": "19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0",
+      "split_sha256": "26f95eee418ae5510ce7e2f27369f02cf3385104dadb0b327715ef924c11bae3",
+      "selection_lock_sha256": "24e897514905fab09af9be29b81df355dce2397f15fafa807232a8ffeb95201d",
+      "registry_sha256": "d6a3bcb5fad6b67cb57414aa37f4a290018fd3084359721bc044d1ba61bbe2eb",
+      "artifact_count": 21,
+      "registry_deserialized": false,
+      "held_out_accessed": false
+    },
+    "stages": {
+      "identity_model_load": {
+        "seconds": 2.366071209999973,
+        "resources": {
+          "ru_maxrss_platform_units": 484968,
+          "cgroup_current": "8908451840",
+          "cgroup_peak": "8941596672",
+          "cgroup_max": "32212254720",
+          "disk_free": 17800548352,
+          "disk_total": 20957446144
+        }
+      },
+      "validation_feature_read": {
+        "seconds": 0.17559224400002904,
+        "resources": {
+          "ru_maxrss_platform_units": 487388,
+          "cgroup_current": "8920502272",
+          "cgroup_peak": "8942788608",
+          "cgroup_max": "32212254720",
+          "disk_free": 17800548352,
+          "disk_total": 20957446144
+        }
+      },
+      "all_model_inference": {
+        "seconds": 0.8732045969999831,
+        "resources": {
+          "ru_maxrss_platform_units": 487388,
+          "cgroup_current": "8922472448",
+          "cgroup_peak": "8942788608",
+          "cgroup_max": "32212254720",
+          "disk_free": 17800548352,
+          "disk_total": 20957446144
+        }
+      },
+      "synthetic_label_metrics": {
+        "seconds": 0.9944281330000422,
+        "resources": {
+          "ru_maxrss_platform_units": 487388,
+          "cgroup_current": "8922472448",
+          "cgroup_peak": "8942788608",
+          "cgroup_max": "32212254720",
+          "disk_free": 17800548352,
+          "disk_total": 20957446144
+        }
+      },
+      "serialization_and_synthetic_payload": {
+        "seconds": 1.0405697610000288,
+        "resources": {
+          "ru_maxrss_platform_units": 487388,
+          "cgroup_current": "9237032960",
+          "cgroup_peak": "9237032960",
+          "cgroup_max": "32212254720",
+          "disk_free": 17494335488,
+          "disk_total": 20957446144
+        }
+      },
+      "synthetic_plot_generation": {
+        "seconds": 3.6989000979999673,
+        "resources": {
+          "ru_maxrss_platform_units": 508152,
+          "cgroup_current": "9270235136",
+          "cgroup_peak": "9270235136",
+          "cgroup_max": "32212254720",
+          "disk_free": 17493798912,
+          "disk_total": 20957446144
+        }
+      },
+      "independent_nonbootstrap_checks": {
+        "seconds": 1.2319808739999871,
+        "resources": {
+          "ru_maxrss_platform_units": 805368,
+          "cgroup_current": "9287528448",
+          "cgroup_peak": "9575108608",
+          "cgroup_max": "32212254720",
+          "disk_free": 17493798912,
+          "disk_total": 20957446144
+        }
+      },
+      "archive_export_and_crc_inventory_check": {
+        "seconds": 7.880046029000027,
+        "resources": {
+          "ru_maxrss_platform_units": 805368,
+          "cgroup_current": "9780334592",
+          "cgroup_peak": "9780334592",
+          "cgroup_max": "32212254720",
+          "disk_free": 17187115008,
+          "disk_total": 20957446144
+        }
+      }
+    },
+    "temporary_output_bytes_before_plots": 306204725,
+    "temporary_output_bytes_total": 306679203,
+    "archive_bytes": 306682972,
+    "end_to_end_seconds": 18.264261031000046,
+    "resources": {
+      "ru_maxrss_platform_units": 805368,
+      "cgroup_current": "9780334592",
+      "cgroup_peak": "9780334592",
+      "cgroup_max": "32212254720",
+      "disk_free": 17187115008,
+      "disk_total": 20957446144
+    },
+    "limitations": "Validation observations; bootstrap and XAI not repeated. 304416000 random bytes substitute worst-case raw draw payload; synthetic plots and labels. Remaining verification covers metrics/prediction roundtrip/inventory, not full production verifier. No capacity upper bound."
+  },
+  "session": {
+    "scope": "VALIDATION_FEATURES_ONLY_SYNTHETIC_LABELS_NO_FIT",
+    "session_seconds_before_export": 198.87931203000002,
+    "probe_sha256": "9ed2cd03db6cbe4070e487fd2c53e558c7dab79e0d355371691702703f11b971",
+    "provider_limits": "UNKNOWN; capture separately"
+  },
+  "warning": "Hashes and recorded output do not authenticate provider execution identity or prove a production upper bound."
+}

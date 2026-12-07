@@ -1,0 +1,17 @@
+# Reviewer decision handover — exact subject 12ad7711…96e576
+
+Subject canonical SHA256 `12ad7711870e277488246386c15fdda4ba2483a96490bc796d2ca9f1ce96e576`, run identity `A5-V4-V6-FINAL-20261205-001`, user-supplied notebook URL ending `scriptVersionId=378489141`. Provider correspondence and input-version procedure are unresolved; see `SUBJECT_AUDIT_AND_READINESS.md` and `DEPLOYMENT_AND_VERSION_BINDING.md`. Authenticated decisions and FINAL authorization remain PENDING.
+
+Independently decide and record named reviewer, authority, UTC, evidence and ACCEPT / REJECT / DEFER for each:
+
+1. Subject provenance, exact notebook version and executed cells, actual dataset versions, run identity, private custody and subject archive; no provider version is independently proven here.
+2. Consolidated M5 synthetic QA run `m5_20261205T104330749437Z_a6d38073cb96`, archive SHA256 `8436204df36926a3e844f010d4bfea6b758af55f6e2837f63c66b71b6558bb3c`, 20/20 regression and 9/9 integration, content verified; real dependency and mock scopes as in `A5_V4_V6_QA_TECHNICAL_CLOSURE.md`. Historical standalone LIME smoke remains NOT_EXECUTED — WAIVER_REQUESTED; decide waiver based on the unique checks exercised.
+3. Full-workflow capacity and >=20% reserve, including provider limits, upper estimates, custody and retry feasibility. Current evidence cannot justify acceptance; see `CAPACITY_AND_REQUIRED_EVIDENCE.md`.
+4. Proposed manual governance amendment: designated independent reviewer and operator, external append-only register, sole operation, chronology, custody and independently reviewed retry; the snapshot is not cryptographically authenticated or a distributed lock. Review `release_candidate_v6/GOVERNANCE_AMENDMENT_PROPOSAL.md`. No TEST_STARTED exists in this package.
+5. LIME v2 interactive recovery, source/path/config/manifest extraction history, provenance and custody exception; user-reported recovery steps lack full independent trace and prior gate strings are not identity authentication. Accept or reject disclosure with `A5_V4_LIME_V2_DEPLOYMENT_EXCEPTION_REPORT.md`.
+6. Frozen scientific protocol: five AP comparisons and three secondary F2 (A1−B3 at 0.5/0.5; A2−A1 at 0.45545454545454545/0.5 with shared probabilities; REDUCED−A2 at 0.4307070707070707/0.45545454545454545, joint model/threshold comparison), shared seed-42 1,000 attempted paired draws, 95% percentile intervals, single-class exclusion and multiplicity caveat. User-reported selection is not authenticated.
+7. Four-permutation SHAP, 500 global rows, 100 training background, <=8 local cases per model; rank-rule evidence does not establish local convergence. Deterministic confusion-group median-nearest and extreme case selection, tie by canonical ID, deduplication and shared SHAP/LIME cases; LIME 5,000 samples and retain nonfinite, negative severe, [0,0.5) low, >=0.5 no warning under internal rule. LIME validation fidelity warning is not a universal threshold.
+8. Historical team-level held-out exposure and all prior provenance exceptions; no untouched-team-test claim. No prior user-reported acceptance is automatically independent authorization.
+9. Only after all requirements, exact-subject FINAL authorization, real external reservation, operator exclusivity and custody. Confirm actual provider execution version and final runtime files; any subject change requires new authorization.
+
+The templates in `runtime/` are deliberately PENDING and structurally rejected. Technical evidence or this document is not reviewer acceptance.

@@ -1,0 +1,14 @@
+I authorize the A5 exploratory held-out analysis in my capacity as the authorized team data-access decision maker.
+
+- Authorizing person: Hung.
+- Execution operator: Hung.
+- Approval timestamp: Use the actual timestamp of this authorization message.
+- Evidence reference: Preserve this original authorization message and its available conversation metadata.
+- Scope: Held-out evaluation, model performance metrics, paired bootstrap, SHAP, LIME and error analysis.
+- Execution status: EXPLORATORY_NOT_INDEPENDENTLY_APPROVED.
+
+This is operator-issued data-access permission, not independent reviewer approval.
+
+Preserve the frozen scientific configuration and Official FINAL authorization gate. If my authority is established, complete the exploratory permission record and proceed directly with deployment and execution.
+
+Do not repeat benchmarks, retrain models or request independent Official FINAL approval. Report any remaining technical blockers explicitly.

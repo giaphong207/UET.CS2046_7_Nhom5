@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "m5_final_audit_20261125T063753Z/revised/test_m5_portability.py"
+  ],
+  "started_at_utc": "2026-11-25T08:06:36.596773+00:00",
+  "completed_at_utc": "2026-11-25T08:06:52.391692+00:00",
+  "elapsed_seconds": 15.795404431999486,
+  "returncode": 0,
+  "stdout": "attempt BLOCKED 0.072s\nattempt PASS 0.079s\nSOFTWARE_BOOTSTRAP resolution pip 26.3 from /private/var/folders/h0/t1650q_x3y1b0bmw2b4dx2yr0000gn/T/m5-pip-software-check-i92jzhun/resolution/lib/python3.14/site-packages/pip (python 3.14)\nSOFTWARE_BOOTSTRAP frozen pip 26.3 from /private/var/folders/h0/t1650q_x3y1b0bmw2b4dx2yr0000gn/T/m5-pip-software-check-i92jzhun/frozen/lib/python3.14/site-packages/pip (python 3.14)\n",
+  "stderr": "test_command_guard_and_failed_attempt_preservation (__main__.PortabilityTests.test_command_guard_and_failed_attempt_preservation) ... ok\ntest_missing_metadata_stays_blocked (__main__.PortabilityTests.test_missing_metadata_stays_blocked) ... ok\ntest_notebook_cells_compile_and_stay_unexecuted (__main__.PortabilityTests.test_notebook_cells_compile_and_stay_unexecuted) ... ok\ntest_payload_rejects_tampering (__main__.PortabilityTests.test_payload_rejects_tampering) ... ok\ntest_payload_roundtrip_streaming (__main__.PortabilityTests.test_payload_roundtrip_streaming) ... ok\ntest_pinned_pip_bootstrap_two_empty_venvs (__main__.PortabilityTests.test_pinned_pip_bootstrap_two_empty_venvs) ... ok\ntest_ref_mismatch_and_failed_native_gate_stay_blocked (__main__.PortabilityTests.test_ref_mismatch_and_failed_native_gate_stay_blocked) ... ok\ntest_rejects_noncanonical_paths (__main__.PortabilityTests.test_rejects_noncanonical_paths) ... ok\ntest_source_archive_bytes_and_assets (__main__.PortabilityTests.test_source_archive_bytes_and_assets) ... ok\ntest_tar_rejects_links_and_unlisted_files (__main__.PortabilityTests.test_tar_rejects_links_and_unlisted_files) ... ok\ntest_zip_rejects_links_and_extra_members (__main__.PortabilityTests.test_zip_rejects_links_and_extra_members) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 15.297s\n\nOK\n",
+  "scope": "SOFTWARE_ONLY_TRANSPORT_BOOTSTRAP_AND_FAIL_CLOSED_CHECKS",
+  "official_training_or_heldout_scoring": false
+}

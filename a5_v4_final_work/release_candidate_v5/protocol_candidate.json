@@ -1,0 +1,87 @@
+{
+  "schema": "A5_V4_PROTOCOL_CANDIDATE_5",
+  "status": "PROPOSED_PENDING_INDEPENDENT_ACCEPTANCE",
+  "models": {
+    "FINAL": "B3",
+    "REDUCED": "A3-10",
+    "A2": "A1"
+  },
+  "primary_ap": [
+    "B2_minus_B1",
+    "B3_minus_B1",
+    "A1_minus_B3",
+    "REDUCED_minus_A2",
+    "FINAL_minus_B3"
+  ],
+  "secondary_f2": [
+    {
+      "name": "F2_A1_minus_B3_at_reference_threshold",
+      "thresholds": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "name": "F2_A2_minus_A1",
+      "thresholds": [
+        0.45545454545454545,
+        0.5
+      ]
+    },
+    {
+      "name": "F2_REDUCED_minus_A2",
+      "thresholds": [
+        0.4307070707070707,
+        0.45545454545454545
+      ],
+      "interpretation": "joint model and threshold, not causal"
+    }
+  ],
+  "bootstrap": {
+    "attempts": 1000,
+    "seed": 42,
+    "shared_draws": true,
+    "exclude": "single_class_without_replacement",
+    "interval": "95_percentile_linear",
+    "multiplicity": "unadjusted; explicit multiple-comparison caveat"
+  },
+  "shap": {
+    "role": "proposed_primary",
+    "permutations": 4,
+    "global_rows": 500,
+    "local_cases_max": 8,
+    "training_background": 100,
+    "seed": 42,
+    "positive_class": 1,
+    "additivity_atol": 1e-05,
+    "masker": "Independent training reference; max_samples=100",
+    "local_convergence": "not established",
+    "varying_features": "4*(2*varying_features+1) max_evals per row"
+  },
+  "lime": {
+    "role": "complementary_local",
+    "local_cases_max": 8,
+    "perturbations": 5000,
+    "full_training_reference": true,
+    "seed": 42,
+    "retain_low_fidelity": true,
+    "r2_warnings": "nonfinite; negative severe; [0,0.5) low; >=0.5 none under internal rule",
+    "discretizer": "quartile",
+    "discretize_continuous": true,
+    "binary_and_ordinal": "categorical",
+    "distance": "euclidean",
+    "kernel_width": "LIME default",
+    "surrogate": "LIME default weighted Ridge",
+    "num_features_max": 10,
+    "feature_selection": "auto",
+    "class_index": 1,
+    "fresh_explainer_per_case": true
+  },
+  "authorization": "PENDING",
+  "final_execution_enabled": false,
+  "local_cases": {
+    "selection": "per TP/TN/FP/FN median-nearest and highest for TP/FP or lowest for TN/FN, smallest canonical ID tie break, deduplicate, record empty groups",
+    "shared_shap_lime": true
+  },
+  "historical_provenance": "Prior team-level held-out exposure reported; untouched-team-test claim unsupported"
+}

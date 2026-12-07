@@ -1,0 +1,40 @@
+## integration/a4-a5-v3...origin/Hưng
+ M research/lead_modeling/a4_a5/README.md
+ M research/lead_modeling/a4_a5/data/README.md
+ M research/lead_modeling/a4_a5/docs/A5_Results_Discussion_Template.md
+ M research/lead_modeling/a4_a5/docs/CoReach_A4_A5_tasks.md
+ M research/lead_modeling/a4_a5/docs/GitHub_Commit_Guide.md
+ M research/lead_modeling/a4_a5/docs/METHODOLOGY_NOTES.md
+ M research/lead_modeling/a4_a5/docs/PR_DESCRIPTION.md
+ M research/lead_modeling/a4_a5/notebooks/A4_Training_Protocol_v2.ipynb
+ M research/lead_modeling/a4_a5/notebooks/A5_Evaluation_XAI_v2.ipynb
+ M research/lead_modeling/a4_a5/scripts/run_a4.py
+ M research/lead_modeling/a4_a5/scripts/run_a5.py
+ M research/lead_modeling/a4_a5/tests/test_audit_regressions.py
+ M research/lead_modeling/a4_a5/tests/test_protocol.py
+RM research/lead_modeling/a4_a5/src/diabetes_research/__init__.py -> src/diabetes_research/__init__.py
+RM research/lead_modeling/a4_a5/src/diabetes_research/analysis.py -> src/diabetes_research/analysis.py
+RM research/lead_modeling/a4_a5/src/diabetes_research/artifact_validation.py -> src/diabetes_research/artifact_validation.py
+RM research/lead_modeling/a4_a5/src/diabetes_research/core.py -> src/diabetes_research/core.py
+RM research/lead_modeling/a4_a5/src/diabetes_research/modeling.py -> src/diabetes_research/modeling.py
+RM research/lead_modeling/a4_a5/src/diabetes_research/provenance.py -> src/diabetes_research/provenance.py
+?? .gitignore
+?? README.md
+?? pyproject.toml
+?? requirements-dev.txt
+?? requirements-explain.txt
+?? requirements.txt
+?? research/lead_modeling/a4_a5/config/A2_protocol_v3.yaml
+?? research/lead_modeling/a4_a5/config/PROTOCOL_AMENDMENTS_V3.json
+?? research/lead_modeling/a4_a5/docs/CROSS_BRANCH_PROTOCOL_AUDIT.md
+?? research/lead_modeling/a4_a5/docs/PRIMARY_SELECTOR_IMPLEMENTATION_REPORT.md
+?? research/lead_modeling/a4_a5/docs/PROTOCOL_FREEZE_PROPOSAL.md
+?? research/lead_modeling/a4_a5/docs/V3_INTEGRATION_REPORT.md
+?? research/lead_modeling/a4_a5/scripts/run_group_sensitivity.py
+?? research/lead_modeling/a4_a5/tests/conftest.py
+?? research/lead_modeling/a4_a5/tests/test_primary_selector.py
+?? research/lead_modeling/a4_a5/tests/test_v3_integration.py
+?? shared_splits/
+?? src/diabetes_research/group_sensitivity.py
+?? src/diabetes_research/paths.py
+?? src/diabetes_research/shared_splits.py

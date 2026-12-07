@@ -1,0 +1,21 @@
+{
+  "schema": "A5_V4_MANUAL_REGISTER_ENTRY_6",
+  "state": "PENDING",
+  "subject_sha256": null,
+  "operator": null,
+  "reviewer": null,
+  "approval_reference": null,
+  "attempt_id": null,
+  "notebook_version": null,
+  "run_identity": null,
+  "reservation_reference": null,
+  "external_register_reference": null,
+  "reserved_at_utc": null,
+  "test_started_at_utc": null,
+  "test_completed": false,
+  "failure_classification": null,
+  "output_custody": null,
+  "single_operator_confirmed": false,
+  "no_concurrent_attempt_confirmed": false,
+  "prior_attempts": []
+}

@@ -1,0 +1,103 @@
+{
+  "scope": "READ_ONLY_CACHED_SOURCE_REVIEW; NOT_B_V16_VERIFICATION",
+  "cached_source_files": [
+    {
+      "ref": "origin/Thành",
+      "commit": "3e72683caf5cefcd4c05becacd152b2cff7afb9b",
+      "git_path": "README.md",
+      "local_path": "group_review_sources/Thành/README.md",
+      "sha256": "20ed3c47003fa659f7767ea1ee7319253ec19fb9037e7ae9bfa3e05be55b0416"
+    },
+    {
+      "ref": "origin/Thành",
+      "commit": "3e72683caf5cefcd4c05becacd152b2cff7afb9b",
+      "git_path": "code/b2_b3_pipeline.py",
+      "local_path": "group_review_sources/Thành/code/b2_b3_pipeline.py",
+      "sha256": "383fb1ed7a62e19bca987c9797bc9f9b9d4110032374b5de52f657e40379e6a5"
+    },
+    {
+      "ref": "origin/Thành",
+      "commit": "3e72683caf5cefcd4c05becacd152b2cff7afb9b",
+      "git_path": "code/b4_feature_selection.py",
+      "local_path": "group_review_sources/Thành/code/b4_feature_selection.py",
+      "sha256": "4807bd51b3057fc04f67a47ef38105d02d8e56afb2c51d43cd0a50ee54eec4f1"
+    },
+    {
+      "ref": "origin/Thành",
+      "commit": "3e72683caf5cefcd4c05becacd152b2cff7afb9b",
+      "git_path": "requirements.txt",
+      "local_path": "group_review_sources/Thành/requirements.txt",
+      "sha256": "2d50cb19ff380b17a64756386f4ef3073efe09ab4ed4e9b685bc6539920eaf3c"
+    },
+    {
+      "ref": "origin/Phong",
+      "commit": "9951cf99e57bf75cbe4569992995ccda20a26d25",
+      "git_path": "code/c_baseline.py",
+      "local_path": "group_review_sources/Phong/code/c_baseline.py",
+      "sha256": "21d13d4d61a0697f79486e56ccf3ea68bfa4e7c503bef42d81b2b964fb6deb0a"
+    },
+    {
+      "ref": "origin/Phong",
+      "commit": "9951cf99e57bf75cbe4569992995ccda20a26d25",
+      "git_path": "code/c_xie_reimpl.py",
+      "local_path": "group_review_sources/Phong/code/c_xie_reimpl.py",
+      "sha256": "d760d46c6b2de1d9b2e3430e10fd6f22e6212c823916b04bc9736aff17008797"
+    },
+    {
+      "ref": "origin/Phong",
+      "commit": "9951cf99e57bf75cbe4569992995ccda20a26d25",
+      "git_path": "code/c_run_guard.py",
+      "local_path": "group_review_sources/Phong/code/c_run_guard.py",
+      "sha256": "56a659e25848a7f25e6cc67e702cd77f12900eb570d1fe798021c0a0b0292461"
+    },
+    {
+      "ref": "origin/Phong",
+      "commit": "9951cf99e57bf75cbe4569992995ccda20a26d25",
+      "git_path": "report/QA/C_S4/S4_QA_REPORT.json",
+      "local_path": "group_review_sources/Phong/report/QA/C_S4/S4_QA_REPORT.json",
+      "sha256": "19950e19d0ee3767b8e38088f991120d4943e03aa49e9e2620dc6b3c9da512f7"
+    },
+    {
+      "ref": "origin/Phong",
+      "commit": "9951cf99e57bf75cbe4569992995ccda20a26d25",
+      "git_path": "report/QA/C_S4/source_hashes.json",
+      "local_path": "group_review_sources/Phong/report/QA/C_S4/source_hashes.json",
+      "sha256": "f32dbf72dfd9c0c2691c3ea679d2660f730fd1a5c15d1c4d240c151f5bf67943"
+    },
+    {
+      "ref": "origin/QA",
+      "commit": "1eb4b9279426f1a2b619377ba2862c7dd5756106",
+      "git_path": "README.md",
+      "local_path": "group_review_sources/QA/README.md",
+      "sha256": "52880900af9554a561d900d82d66948160985fb5e5c1df4f0ec0197e10ba422c"
+    }
+  ],
+  "C_S4_current_cached_code_hash_matches": {
+    "code/c_baseline.py": {
+      "sha256": "21d13d4d61a0697f79486e56ccf3ea68bfa4e7c503bef42d81b2b964fb6deb0a",
+      "matches_C_S4_export": true
+    },
+    "code/c_xie_reimpl.py": {
+      "sha256": "d760d46c6b2de1d9b2e3430e10fd6f22e6212c823916b04bc9736aff17008797",
+      "matches_C_S4_export": true
+    },
+    "code/c_run_guard.py": {
+      "sha256": "56a659e25848a7f25e6cc67e702cd77f12900eb570d1fe798021c0a0b0292461",
+      "matches_C_S4_export": true
+    }
+  },
+  "C_S4_B_version": "v15",
+  "B_v16_identity": "NOT_ESTABLISHED",
+  "cached_B_split_rows": {
+    "train": 159535,
+    "validation": 34186,
+    "test": 34187
+  },
+  "canonical_split_rows": {
+    "train": 177576,
+    "validation": 38052,
+    "test": 38052
+  },
+  "scientific_protocol_alignment": "PENDING_GROUP_REVIEW",
+  "official_execution_performed": false
+}

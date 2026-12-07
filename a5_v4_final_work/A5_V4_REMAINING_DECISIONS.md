@@ -1,0 +1,7 @@
+# Remaining decisions and release boundary
+
+- Explicitly accept A4's Interactive-run provenance and its incomplete Kaggle metadata, and the M0 numerical comparison tolerance. M0 technical verification is not human acceptance.
+- Review and accept the unified A/B/C contract, the fixed five bootstrap contrasts, operator, output storage and provenance. C's earlier acknowledgment does not grant FINAL approval.
+- Review the exact candidate XAI policy and implementation, including target models, 500/100 sample budgets, SHAP one-permutation budget and additivity tolerance, feature semantics and ordinal treatment, LIME perturbations, local-case selection, fidelity and interpretation. Record actual acceptance separately with the exact policy digest. Do not mark the proposed policy itself approved.
+- Run the prepared synthetic-only Kaggle XAI QA and prior pytest suite in the exact audited environment. Resolve failures and review resource use before claiming explainers or plots work there. Perform real FINAL end-to-end integration and transport review in that environment only after the appropriate authorization; current local tests do not prove it.
+- After independent review, bind the accepted policy, source, environment, inputs, evidence, team acceptance and unified contract to a real human FINAL authorization. No authorization has been created. No real held-out scoring, bootstrap or explanations may run before it.

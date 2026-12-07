@@ -1,0 +1,23 @@
+{
+  "scope": "PREFLIGHT_ONLY",
+  "run_id": "m5_20261205T165104614478Z_eada3dcbc716",
+  "recorded_at_utc": "2026-12-05T16:51:04.983190+00:00",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "python_executable": "/usr/bin/python3",
+  "python_executable_sha256": "dc9c6efba6e3583b8a2570140928b5278d8d39858dfcfe3792ca39daba7e045f",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "kaggle_context": {
+    "notebook_version_url": null,
+    "session_identifier": null,
+    "image_identifier": null,
+    "session_time_limit_seconds": null,
+    "output_quota_bytes": null,
+    "provider_memory_limit_bytes": null
+  },
+  "inherited_environment_paths": {
+    "PYTHONPATH": "/kaggle/lib/kagglegym:/kaggle/lib",
+    "PYTHONHOME": null
+  },
+  "transport_manifest_sha256": "83be7208f2f45e8066d11eeb9880873d39c2b404a57dba0c229412932c87e6c1",
+  "official_a4_or_a5_executed": false
+}

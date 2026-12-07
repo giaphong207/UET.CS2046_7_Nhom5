@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/venv_frozen/bin/python",
+    "-m",
+    "compileall",
+    "-q",
+    "src"
+  ],
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'\n"
+}

@@ -1,0 +1,16 @@
+test_cases_and_empty (test_xai.TestXAI.test_cases_and_empty) ... ok
+test_class_and_probability (test_xai.TestXAI.test_class_and_probability) ... ok
+test_feature_types (test_xai.TestXAI.test_feature_types) ... ok
+test_final_adapter (test_xai.TestXAI.test_final_adapter) ... ok
+test_lime_real_synthetic_reproducibility_and_plots (test_xai.TestXAI.test_lime_real_synthetic_reproducibility_and_plots) ... skipped 'LIME/matplotlib unavailable locally; run audited Kaggle QA'
+test_policy_gate_and_loader_block (test_xai.TestXAI.test_policy_gate_and_loader_block) ... ok
+test_reduced_adapter_and_pipeline (test_xai.TestXAI.test_reduced_adapter_and_pipeline) ... ok
+test_samples (test_xai.TestXAI.test_samples) ... ok
+test_shap_real_synthetic_plots (test_xai.TestXAI.test_shap_real_synthetic_plots) ... skipped 'SHAP/matplotlib unavailable locally; run audited Kaggle QA'
+test_shap_shapes_additivity (test_xai.TestXAI.test_shap_shapes_additivity) ... ok
+test_xai_failure_no_complete_manifest (test_xai.TestXAI.test_xai_failure_no_complete_manifest) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.936s
+
+OK (skipped=2)

@@ -1,0 +1,84 @@
+{
+  "scope": "LOCAL_PREFLIGHT_ONLY",
+  "candidate_commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+  "helper_sha256": "e0a20df7abcea979397cc95161318c850ab09a1b82542ab3f3805df205eeb108",
+  "source_manifest_sha256": "20f561f998d2374e2d01d1316244752ca357e635c4f27b843e7615d08e40ecae",
+  "summaries": [
+    {
+      "action": "source",
+      "returncode": 0,
+      "status": "PASS",
+      "path": "/private/tmp/uet-m5-final-preflight-jltuck_f/source.json"
+    },
+    {
+      "action": "environment",
+      "returncode": 2,
+      "status": "BLOCKED",
+      "path": "/private/tmp/uet-m5-final-preflight-jltuck_f/environment.json",
+      "checks": [
+        {
+          "check": "import:shap",
+          "status": "FAIL",
+          "error": "No module named 'shap'"
+        },
+        {
+          "check": "import:lime",
+          "status": "FAIL",
+          "error": "No module named 'lime'"
+        },
+        {
+          "check": "merged_requirement:shap",
+          "status": "FAIL",
+          "error": "No package metadata was found for shap"
+        },
+        {
+          "check": "merged_requirement:lime",
+          "status": "FAIL",
+          "error": "No package metadata was found for lime"
+        }
+      ]
+    },
+    {
+      "action": "dataset",
+      "returncode": 0,
+      "status": "PASS",
+      "path": "/private/tmp/uet-m5-final-preflight-jltuck_f/dataset.json"
+    },
+    {
+      "action": "gate",
+      "returncode": 0,
+      "status": "PASS",
+      "path": "/private/tmp/uet-m5-final-preflight-jltuck_f/gate.json"
+    },
+    {
+      "action": "compatibility",
+      "returncode": 2,
+      "status": "BLOCKED",
+      "path": "/private/tmp/uet-m5-final-preflight-jltuck_f/compatibility.json",
+      "checks": [
+        {
+          "check": "synthetic_xgboost_sklearn_joblib",
+          "status": "PASS"
+        },
+        {
+          "check": "synthetic_SHAP_native_V3_callback",
+          "status": "FAIL",
+          "error": "SHAP is optional; from the A4/A5 component install requirements-explain.txt"
+        },
+        {
+          "check": "synthetic_LIME_native_V3_callback",
+          "status": "FAIL",
+          "error": "LIME is optional; from the A4/A5 component install requirements-explain.txt"
+        }
+      ]
+    },
+    {
+      "action": "plan",
+      "returncode": 0,
+      "status": "PREPARED_NOT_EXECUTED",
+      "path": "/private/tmp/uet-m5-final-preflight-jltuck_f/plan.json"
+    }
+  ],
+  "evidence_root": "/private/tmp/uet-m5-final-preflight-jltuck_f",
+  "official_a4_or_a5_executed": false
+}

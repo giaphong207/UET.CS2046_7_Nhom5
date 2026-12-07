@@ -1,0 +1,9 @@
+test_dynamo_transaction_expresses_conditional_claim (test_production_boundaries.ProductionBoundary.test_dynamo_transaction_expresses_conditional_claim) ... ok
+test_invalid_kaggle_input (test_production_boundaries.ProductionBoundary.test_invalid_kaggle_input) ... ok
+test_loader_denies_before_registry_access (test_production_boundaries.ProductionBoundary.test_loader_denies_before_registry_access) ... ok
+test_partial_output_is_not_complete (test_production_boundaries.ProductionBoundary.test_partial_output_is_not_complete) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.020s
+
+OK

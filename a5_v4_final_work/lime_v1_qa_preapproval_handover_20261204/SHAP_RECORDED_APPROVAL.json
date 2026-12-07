@@ -1,0 +1,33 @@
+{
+  "schema": "A5_V4_SHAP_BENCHMARK_APPROVAL_2",
+  "status": "APPROVED",
+  "protocol_sha256": "ff00a079b335a3f95d0c4483eea9b192834f958dea30f06c03b926781bb163a6",
+  "approved_models": [
+    "B3",
+    "A3-10"
+  ],
+  "data_scope": "TRAIN_BACKGROUND_AND_VALIDATION_FEATURES_ONLY",
+  "evaluation_rows": 20,
+  "background_rows": 100,
+  "budgets": [
+    1,
+    4,
+    16
+  ],
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "selection_rule_approved": true,
+  "capacity_limits": {
+    "provider_time_limit_seconds": null,
+    "provider_memory_limit_bytes": null,
+    "provider_output_quota_bytes": null
+  },
+  "reviewer": "Ngan",
+  "approved_at_utc": "2026-12-02T03:00:00+00:00",
+  "reference": "y",
+  "output_custody": "Hung is the benchmark operator and original output custodian. Ngan independently verifies hashes, manifests and QA evidence. Thanh integrates verified artifacts into the shared repository. Phong uses verified results for SP2 synthesis. Original outputs must never be overwritten.",
+  "access_restrictions": "Private Kaggle storage and access-controlled workspaces only. Access restricted to authorized team members. No public release of row-level artifacts. No target access, held-out processing, predictive model fitting or FINAL execution."
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "A5_V4_MANUAL_REGISTER_ENTRY_6",
+  "state": "PENDING",
+  "subject_sha256": "12ad7711870e277488246386c15fdda4ba2483a96490bc796d2ca9f1ce96e576",
+  "operator": null,
+  "reviewer": null,
+  "approval_reference": null,
+  "attempt_id": null,
+  "notebook_version": "https://www.kaggle.com/code/humanormalife/a5-v4-official-final-v6?scriptVersionId=378489141",
+  "run_identity": "A5-V4-V6-FINAL-20261205-001",
+  "reservation_reference": null,
+  "external_register_reference": null,
+  "reserved_at_utc": null,
+  "test_started_at_utc": null,
+  "test_completed": false,
+  "failure_classification": null,
+  "output_custody": null,
+  "single_operator_confirmed": false,
+  "no_concurrent_attempt_confirmed": false,
+  "prior_attempts": null
+}

@@ -1,0 +1,14 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "m5_final_audit_20261125T063753Z/audit_semantics.py"
+  ],
+  "started_at_utc": "2026-11-25T08:03:19.751183+00:00",
+  "completed_at_utc": "2026-11-25T08:03:22.056374+00:00",
+  "elapsed_seconds": 2.305310384999757,
+  "returncode": 0,
+  "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": 87,\n  \"failures\": [],\n  \"supplementary_resource\": {\n    \"status\": \"PASS\",\n    \"original_path\": \"/Users/humanormal/Downloads/M5_CELL13_RESOURCE_EVIDENCE.json\",\n    \"sha256\": \"0f88ef9d6fa06ff7ef5be74aa053fc46b41778dc6b5eb36a8d36960aa049cb8c\",\n    \"bytes\": 2518,\n    \"recorded_at_utc\": \"2026-11-25T06:34:05.246627+00:00\",\n    \"run_id\": \"m5_20261125T060904805353Z_a50cfefb4a22\",\n    \"scope\": \"SUPPLEMENTARY_EVIDENCE_ONLY\",\n    \"checks\": {\n      \"bytes_match_user_report\": true,\n      \"run_id_matches_original_inventory_and_readiness\": true,\n      \"platform_matches_original_environment\": true,\n      \"host_cpu_count_matches\": true,\n      \"host_MemTotal_matches\": true,\n      \"dynamic_memory_values_sane\": true,\n      \"disk_values_sane\": true,\n      \"release_still_pending\": true,\n      \"recorded_after_original_verification\": true,\n      \"context_remains_null\": true\n    },\n    \"host_cpu_count\": 4,\n    \"host_memory_kB\": {\n      \"MemTotal\": 32869296,\n      \"MemFree\": 21598432,\n      \"MemAvailable\": 31388092,\n      \"SwapTotal\": 0\n    },\n    \"disk_total_bytes\": 20957446144,\n    \"disk_free_bytes\": 15225008128,\n    \"runtime_type\": \"Interactive\",\n    \"kaggle_context\": {\n      \"notebook_version_url\": null,\n      \"session_identifier\": null,\n      \"image_identifier\": null,\n      \"session_time_limit_seconds\": null,\n      \"output_quota_bytes\": null\n    },\n    \"cgroup_limits\": \"NOT_RECORDED\",\n    \"cpu_quota\": \"NOT_RECORDED\",\n    \"output_quota\": \"NOT_RECORDED\",\n    \"previous_user_reported_MemAvailable_kB\": 31403428,\n    \"verified_MemAvailable_kB\": 31388092,\n    \"provenance_limit\": \"Run ID, static host fields and timing corroborate the earlier export. This standalone JSON was not indexed by its immutable ZIP and does not establish a Kaggle session/version identity.\"\n  },\n  \"warning_commands\": 25\n}\n",
+  "stderr": "",
+  "scope": "READ_ONLY_ARTIFACT_SEMANTIC_AUDIT"
+}

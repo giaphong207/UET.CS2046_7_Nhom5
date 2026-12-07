@@ -1,0 +1,5 @@
+# Synthetic-only Kaggle QA
+
+Attach the existing `m5_kaggle_preparation_revised_bundle.zip` (SHA256 `b0073a91de0f841b43679aedcf98d0c8b7ce097eb855b594f756536789f90ada`) and `A5_V4_XAI_Synthetic_QA_Source.zip`; both ZIP and Kaggle-unpacked inputs are supported. Do not attach the canonical CSV, DEV archive or held-out inputs. The notebook uses the previously audited M5 helper, Python 3.13.18 and offline 48-distribution replay without changing the lock. If auto-discovery is ambiguous, set `PREPARATION_INPUT` in the first code cell and `QA_INPUT` in the QA source cell to the exact read-only `/kaggle/input/...` paths. Use Save & Run All and retain the logs, JUnit XML, output inventory and actual available notebook provenance. No QA execution has yet occurred.
+
+The command executed by the notebook is `FROZEN_PYTHON -B -m pytest tests/test_core.py tests/test_xai.py -v --junitxml=...`; all model inputs in these tests are synthetic. Inspect failures, skipped counts, plots and the complete evidence before asserting a pass.

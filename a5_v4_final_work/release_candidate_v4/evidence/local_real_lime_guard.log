@@ -1,0 +1,11 @@
+test_exception_restores_all_methods (test_guard_real_lime.RealLimeGuard.test_exception_restores_all_methods) ... ok
+test_real_explanation_and_predictive_state (test_guard_real_lime.RealLimeGuard.test_real_explanation_and_predictive_state) ... /Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but LogisticRegression was fitted with feature names
+  warnings.warn(
+ok
+test_v1_conflict_is_reproduced (test_guard_real_lime.RealLimeGuard.test_v1_conflict_is_reproduced) ... ok
+test_wrong_reference_rejected (test_guard_real_lime.RealLimeGuard.test_wrong_reference_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.245s
+
+OK

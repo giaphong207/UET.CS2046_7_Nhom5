@@ -1,0 +1,10 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+{
+  "status": "EXPLORATORY_NOT_INDEPENDENTLY_APPROVED",
+  "verification": {
+    "status": "EXPLORATORY_CONTENT_VERIFIED",
+    "inventory_sha256": "94439914f61ff5ec57ba6f8903b2f2a2092abc5fc8ad46e99931f9fa3bd3b98e"
+  },
+  "export": "/kaggle/working/m5_20261206T151904191668Z_4165fb65493b/exploratory_attempt/exploratory_export.zip"
+}

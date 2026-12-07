@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/usr/bin/python3",
+    "-I",
+    "-B",
+    "-m",
+    "venv",
+    "--without-pip",
+    "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/venv_frozen.268dff42"
+  ],
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "",
+  "started_at_utc": "2026-11-25T09:13:14.372281+00:00",
+  "completed_at_utc": "2026-11-25T09:13:14.511575+00:00",
+  "elapsed_seconds": 0.1393076709999832,
+  "working_directory": "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9",
+  "evidence_path": "evidence/create_venv_frozen.001.command.json"
+}

@@ -1,0 +1,106 @@
+{
+  "observed_at_utc": "2026-11-25 07:00:02 UTC",
+  "retrievals": [
+    {
+      "source": {
+        "file": "kaggle_kernels_documentation.md",
+        "url": "https://raw.githubusercontent.com/Kaggle/kaggle-api/main/docs/kernels.md"
+      },
+      "result": {
+        "chunk_id": "3dd63e",
+        "wall_time_seconds": 0.349049799,
+        "exit_code": 0,
+        "original_token_count": 0,
+        "output": ""
+      }
+    },
+    {
+      "source": {
+        "file": "kaggle_api_extended_source.py",
+        "url": "https://raw.githubusercontent.com/Kaggle/kaggle-api/main/src/kaggle/api/kaggle_api_extended.py"
+      },
+      "result": {
+        "chunk_id": "1e0445",
+        "wall_time_seconds": 0.623906952,
+        "exit_code": 0,
+        "original_token_count": 0,
+        "output": ""
+      }
+    },
+    {
+      "source": {
+        "file": "kaggle_notebook_version_373826547.html",
+        "url": "https://www.kaggle.com/code/humanormalife/uet-diabetes?scriptVersionId=373826547"
+      },
+      "result": {
+        "chunk_id": "44cf02",
+        "wall_time_seconds": 0.237823178,
+        "exit_code": 56,
+        "original_token_count": 13,
+        "output": "curl: (56) The requested URL returned error: 404\n"
+      }
+    },
+    {
+      "source": {
+        "file": "kaggle_notebooks_documentation.html",
+        "url": "https://www.kaggle.com/docs/notebooks"
+      },
+      "result": {
+        "chunk_id": "77d20c",
+        "wall_time_seconds": 0.2269375,
+        "exit_code": 0,
+        "original_token_count": 0,
+        "output": ""
+      }
+    }
+  ],
+  "saved_version_requests": [
+    {
+      "request": {
+        "name": "saved_version_page",
+        "url": "https://www.kaggle.com/code/humanormalife/uet-diabetes?scriptVersionId=373826547",
+        "file": "research_sources/saved_version_page_response.html"
+      },
+      "result": {
+        "chunk_id": "9198f4",
+        "wall_time_seconds": 0.000018105,
+        "exit_code": 6,
+        "original_token_count": 13,
+        "output": "curl: (6) Could not resolve host: www.kaggle.com\n000"
+      }
+    },
+    {
+      "request": {
+        "name": "notebook_page",
+        "url": "https://www.kaggle.com/code/humanormalife/uet-diabetes",
+        "file": "research_sources/notebook_page_response.html"
+      },
+      "result": {
+        "chunk_id": "b260d9",
+        "wall_time_seconds": 0.000020663,
+        "exit_code": 6,
+        "original_token_count": 13,
+        "output": "curl: (6) Could not resolve host: www.kaggle.com\n000"
+      }
+    },
+    {
+      "request": {
+        "name": "public_pull_candidate",
+        "url": "https://www.kaggle.com/api/v1/kernels/pull/humanormalife/uet-diabetes?scriptVersionId=373826547",
+        "file": "research_sources/public_pull_candidate_response.json"
+      },
+      "result": {
+        "chunk_id": "0c67fa",
+        "wall_time_seconds": 0.000013062,
+        "exit_code": 6,
+        "original_token_count": 13,
+        "output": "curl: (6) Could not resolve host: www.kaggle.com\n000"
+      }
+    }
+  ],
+  "supplied_notebook_url": "https://www.kaggle.com/code/humanormalife/uet-diabetes",
+  "supplied_saved_version_url": "https://www.kaggle.com/code/humanormalife/uet-diabetes?scriptVersionId=373826547",
+  "supplied_script_version_id": 373826547,
+  "version_run_relationship": "NOT_INDEPENDENTLY_VERIFIED",
+  "note": "CLI v<N> denotes a per-notebook version label. Do not substitute global scriptVersionId 373826547 for that ordinal. RUN_ID is a local audit namespace, not a Kaggle session ID."
+}

@@ -1,0 +1,6 @@
+# Build tools observed locally; Kaggle must install and verify these exact versions.
+pip==26.3
+setuptools==84.2.1
+wheel==0.48.0
+packaging==26.3
+

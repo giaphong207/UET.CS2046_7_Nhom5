@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "M5_PREPARATION_SAFETY_AND_INTEGRITY_ONLY",
+  "tests": 9,
+  "failures": 0,
+  "errors": 0,
+  "candidate_commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+  "preparation_file_sha256": {
+    "M5_Kaggle_Preparation.ipynb": "c12e889a882b934d0851f0ece13a409b2e95eabeb19731a6f2527dd42664674d",
+    "m5_preflight.py": "1f44bea5d57f9087ba34b5f9327b0e6b1ab3dfa131e972c4fb68bfec3974407a",
+    "build_m5_bundle.py": "12bfcc430d01df9d95c0f3acccf3e2738494ff51b44da7f2341bc5ae4c17d184",
+    "validate_m5_preparation.py": "cc7fd1ec93048c8aac815a4303c1a6d11347da32d1d1d91dc6f6a957956fbc45",
+    "source_snapshot_manifest.json": "20f561f998d2374e2d01d1316244752ca357e635c4f27b843e7615d08e40ecae",
+    "requirements-kaggle-core.constraints.txt": "cf1ff1d711e8b5c46c5f43b9a5c66242617593440a53c697f4e921b3f4ed6bfb",
+    "requirements-kaggle-tools.constraints.txt": "fff5ca4c41a1f0bd9704cd5feb41a87e45d659c5bf878eebb8c2fa27a54e2afe"
+  },
+  "official_a4_or_a5_executed": false,
+  "actual_Kaggle_or_official_XAI_success_established": false
+}

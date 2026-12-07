@@ -1,0 +1,177 @@
+{
+  "status": "BLOCKED — NOT READY FOR OFFICIAL RELEASE REVIEW",
+  "scope": "LOCAL_M5_PREPARATION_ONLY",
+  "created_at_utc": "2026-11-25T04:47:44.501693+00:00",
+  "candidate_commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+  "candidate_tree": "e5517d9bba83479174f7921e6cc84044a4e6d43f",
+  "approved_source_tree_matches_tested_PR5_reference": true,
+  "source_archive_sha256": "1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd",
+  "source_manifest_sha256": "20f561f998d2374e2d01d1316244752ca357e635c4f27b843e7615d08e40ecae",
+  "native_source_files_sha256": "993961640a66d4eafc7d5c3a34d6ef72c81cc295426e99091e0d8d40e69fa7a1",
+  "preparation_file_sha256": {
+    "M5_Kaggle_Preparation.ipynb": "c12e889a882b934d0851f0ece13a409b2e95eabeb19731a6f2527dd42664674d",
+    "m5_preflight.py": "1f44bea5d57f9087ba34b5f9327b0e6b1ab3dfa131e972c4fb68bfec3974407a",
+    "build_m5_bundle.py": "12bfcc430d01df9d95c0f3acccf3e2738494ff51b44da7f2341bc5ae4c17d184",
+    "validate_m5_preparation.py": "cc7fd1ec93048c8aac815a4303c1a6d11347da32d1d1d91dc6f6a957956fbc45",
+    "source_snapshot_manifest.json": "20f561f998d2374e2d01d1316244752ca357e635c4f27b843e7615d08e40ecae",
+    "requirements-kaggle-core.constraints.txt": "cf1ff1d711e8b5c46c5f43b9a5c66242617593440a53c697f4e921b3f4ed6bfb",
+    "requirements-kaggle-tools.constraints.txt": "fff5ca4c41a1f0bd9704cd5feb41a87e45d659c5bf878eebb8c2fa27a54e2afe"
+  },
+  "regressions": {
+    "status": "PASS",
+    "counts": {
+      "tests": 295,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "reported_elapsed_seconds": 458.94,
+    "evidence": "regression.xml",
+    "scope": "Identical 62-file tracked V3 tree on local Mac"
+  },
+  "preparation_safety": {
+    "status": "PASS",
+    "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "evidence": "preparation_safety_validation_final.json"
+  },
+  "export_fixtures": {
+    "status": "PASS",
+    "checks": {
+      "normal_export_zip_and_member_hashes": "PASS",
+      "blocked_preflight_stays_blocked": "PASS",
+      "synthetic_outputs_exported": "PASS",
+      "corrupt_zip_prevents_final_readiness_report": "PASS"
+    },
+    "evidence": "export_integrity_validation.json"
+  },
+  "source_verification": {
+    "status": "PASS",
+    "tracked_files": 62,
+    "evidence": "source.json"
+  },
+  "dataset_verification": {
+    "status": "PASS",
+    "split_counts": {
+      "train": 177576,
+      "validation": 38052,
+      "test": 38052
+    },
+    "evidence": "dataset.json"
+  },
+  "gate": {
+    "status": "PASS",
+    "scientific_release": "PENDING",
+    "gate_enforced": true,
+    "evidence": "gate.json"
+  },
+  "final_local_environment": {
+    "status": "BLOCKED",
+    "evidence": "environment_final.json",
+    "helper_sha256": "1f44bea5d57f9087ba34b5f9327b0e6b1ab3dfa131e972c4fb68bfec3974407a",
+    "failed_checks": [
+      {
+        "check": "import:shap",
+        "status": "FAIL",
+        "error_type": "ModuleNotFoundError",
+        "error": "No module named 'shap'"
+      },
+      {
+        "check": "import:lime",
+        "status": "FAIL",
+        "error_type": "ModuleNotFoundError",
+        "error": "No module named 'lime'"
+      },
+      {
+        "check": "merged_requirement:shap",
+        "status": "FAIL",
+        "error_type": "PackageNotFoundError",
+        "error": "No package metadata was found for shap"
+      },
+      {
+        "check": "merged_requirement:lime",
+        "status": "FAIL",
+        "error_type": "PackageNotFoundError",
+        "error": "No package metadata was found for lime"
+      }
+    ]
+  },
+  "prior_synthetic_compatibility": {
+    "status": "BLOCKED",
+    "checks": [
+      {
+        "check": "synthetic_xgboost_sklearn_joblib",
+        "status": "PASS",
+        "details": {
+          "synthetic_training_rows": 96,
+          "synthetic_explanation_rows": 8,
+          "synthetic_cv_folds": 3,
+          "toy_trees": 8,
+          "native_xgboost": true,
+          "clone_cv_selector_serialization": "PASS"
+        }
+      },
+      {
+        "check": "synthetic_SHAP_native_V3_callback",
+        "status": "FAIL",
+        "error_type": "RuntimeError",
+        "error": "SHAP is optional; from the A4/A5 component install requirements-explain.txt"
+      },
+      {
+        "check": "synthetic_LIME_native_V3_callback",
+        "status": "FAIL",
+        "error_type": "RuntimeError",
+        "error": "LIME is optional; from the A4/A5 component install requirements-explain.txt"
+      }
+    ],
+    "evidence": "compatibility.json",
+    "run_helper_sha256": "e0a20df7abcea979397cc95161318c850ab09a1b82542ab3f3805df205eeb108",
+    "scope": "Constructed data only; unchanged synthetic fits were not rerun"
+  },
+  "workspace_preservation": {
+    "status": "PASS",
+    "protected_files": 38,
+    "evidence": "workspace_preservation.json"
+  },
+  "plan": {
+    "status": "PREPARED_NOT_EXECUTED",
+    "evidence": "local_unexecuted_plan.json"
+  },
+  "preflight_blockers": [
+    "Live origin/main and source-ref lookup unverified; network/automatic approval-review service failed",
+    "Actual Kaggle core and SHAP/LIME installation, imports and synthetic native-callback compatibility unverified",
+    "Hashed Linux dependency wheelhouse/offline replay and target regressions unexecuted",
+    "Actual Kaggle notebook/session/image identity, resources and time/output quota evidence pending"
+  ],
+  "official_execution_blockers": [
+    "Native scientific release PENDING; separate authorization for A4 training/held-out scoring and fixed A5 analysis required",
+    "Review full unchanged protocol against actual resources/session quotas before official execution"
+  ],
+  "official_a4_or_a5_executed": false,
+  "official_experiment_success_established": false,
+  "actual_Kaggle_or_official_XAI_success_established": false,
+  "commit_push_or_merge_performed": false,
+  "evidence_file_sha256": {
+    "git_observation.json": "0ff139fac14f0497b876a0cd39f378c5e70a6791658ecb18adaf51f0719269f7",
+    "workspace_preservation.json": "24b217649c8c27a98eff2ae2ea73749cd8c1bf43f92af0d3cb8081b7c25e1078",
+    "preexisting_file_hashes.json": "8c463f88c0aaa346af990b609067584b2acb4788b82296a1c78aa2a24573494a",
+    "source_protocol_gate_inspection.json": "7f03c8a34e6c29656cf2cf588405feae69478a7c4d097a42092d3a9f03470f33",
+    "source.json": "29c0e1d2387da04c34049f7dc37c817f820c9006cdf4e80387c5f2cc93733c7c",
+    "dataset.json": "46afda7e18d93eed4e348e14deab2dd0ca32ed06960fa2eb2477853e24ac31f6",
+    "gate.json": "69c12ae2de66be2921b3490d18bf7089ad261bb65d2a1e5517d9a66eab0fa240",
+    "environment_final.json": "8995292614d2c23fbe0aa047d307546c8b8c2d34dce19d1f33fc62dbae8547d4",
+    "environment_final.log": "8995292614d2c23fbe0aa047d307546c8b8c2d34dce19d1f33fc62dbae8547d4",
+    "environment_final_summary.json": "8e298a23a84580758de3f9ee92f8a61fa7fd66dcf51ad2daf4752359697fe168",
+    "compatibility.json": "7001722cc2af98ae102f78af2e4a3994cfdc38a17412615a2b40a0acc2250e8b",
+    "compatibility.log": "dae5c26bdd164b7b508c70f991a78298a2285ca0aa4d278b1c3936b29c2b8353",
+    "local_unexecuted_plan.json": "ddb7728a34e2aac7e7b05e681bed34ac8170551a114792ea52c9c94512eabe08",
+    "prior_preflight_run_metadata.json": "fbe7a33b404c96db69507477a3407ad26d199aa5405cd1289a3c2a6c933656e5",
+    "regression.xml": "957e305aeb780e6818651322a4c951fea6a69e6d405d9a405504638e0e488da8",
+    "build_validation.json": "cca3c6dc8acb37c0ecb941acefc7ced702cc8107228fb8d8e9b888d96e262411",
+    "preparation_safety_validation_initial.json": "c962b3e0e04bef26d6cb6c7b97a0ce2dfaa57036d459ade05713785fe1c7e142",
+    "preparation_safety_validation_final.json": "f864b91361d1545467f3945f2abc35aaa8f21894da515bf779991ce4caac8c20",
+    "preparation_safety_validation_final.log": "5766759ee5e58e96d23754ced90ddb658588f1418e5bbe8da9ceaf322e6efa3f",
+    "export_integrity_validation.json": "5773ef7b657a726b0c2a90ad48be105fc8dc26d73604f6ccd3cd5bb621ea6879"
+  }
+}

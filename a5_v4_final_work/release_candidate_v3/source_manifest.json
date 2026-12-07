@@ -1,0 +1,20 @@
+{
+  "files": {
+    "environment_kaggle.lock": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+    "execution_contract.md": "24db6c2fb57404a4c10a27a62251babc73282439b9d692b7b4eb96fbf3e68298",
+    "integration_tests/test_real_lime_component.py": "d1753dd76f9e8f660d966913ef52aa7f2fbefcec69cb0629584fcfd414e4720a",
+    "protocol_candidate.json": "f88439be3fc53616fe860a462c595a82b859651becac6b8a968dc4b231440686",
+    "src/a5_core.py": "1ffb7c914003d5227b16b5721144592d13ba2c247cbff74854e2a740960fb3ef",
+    "src/bootstrap_candidate.py": "82d2f4936c6cf955cde972d680998577c85ebeed0abde7e8b5031df686687dc3",
+    "src/case_selection.py": "449bda534739c800955ab8299d962b98ff54c02c4e30f0e16f219d54b144daea",
+    "src/explanation_candidate.py": "908abd8335fd6a670b2c50befaa786879c7e2d98c5b231f722304c54d3d63c9d",
+    "src/explanation_interfaces.py": "1ed9b9bb8f9ad0c0d13bc773211d0877aa2f8ccedfeebda84bcceb82c86e90e4",
+    "src/scope_and_subject.py": "d5f390d43b7f630539d6e6504b5398fdd7090fe06cb74d1e794093dd401d5c14",
+    "src/scoped_fit_guard.py": "ce3aec61a2354bdb7545526bffe7034d6d3d1a90cb3603d5d42af38849033bc1",
+    "src/synthetic_rehearsal.py": "757431110be371e9b63ba71a9169b428f1e45839cdfd8ce67039dcce80b6e4dd",
+    "src/verify_synthetic.py": "d37a209fb17957c313e48207616bcc1ad51feb3c22ebc148ca317ad2f5c37ffe",
+    "tests/test_candidate.py": "577fa09fa7e2b1d6965df76a781d7024625b3feb543fc6c438fbe5ef753e9df0",
+    "tests/test_failure_preservation.py": "2789702f98ef37e1b6e98e25297f6a0a2d02ab882f33aa3444b8294cf984fd15"
+  },
+  "schema": "A5_V4_CANDIDATE_SOURCE_3"
+}

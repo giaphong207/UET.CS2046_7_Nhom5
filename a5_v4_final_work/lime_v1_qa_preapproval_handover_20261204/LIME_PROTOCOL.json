@@ -1,0 +1,62 @@
+{
+  "schema": "A5_V4_LIME_CAPACITY_PROTOCOL_1",
+  "status": "PENDING_HUMAN_APPROVAL",
+  "scope": "TRAIN_REFERENCE_AND_VALIDATION_FEATURES_ONLY",
+  "models": [
+    "B3",
+    "A3-10"
+  ],
+  "validation_rows": 8,
+  "sampling_seed": 42,
+  "training_reference": "all canonical training features",
+  "num_samples": 5000,
+  "max_features": 10,
+  "lime_seed": 42,
+  "feature_selection": "auto",
+  "discretize_continuous": true,
+  "discretizer": "quartile",
+  "distance_metric": "euclidean",
+  "class_index": 1,
+  "per_case": "fresh explainer, seeded 42",
+  "no_target": true,
+  "no_held_out_records": true,
+  "no_predictive_fit": true,
+  "capacity_probes_only": true,
+  "feature_types": {
+    "binary": [
+      "HighBP",
+      "HighChol",
+      "CholCheck",
+      "Smoker",
+      "Stroke",
+      "HeartDiseaseorAttack",
+      "PhysActivity",
+      "Fruits",
+      "Veggies",
+      "HvyAlcoholConsump",
+      "AnyHealthcare",
+      "NoDocbcCost",
+      "DiffWalk",
+      "Sex"
+    ],
+    "ordinal_as_categorical": [
+      "GenHlth",
+      "Age",
+      "Education",
+      "Income"
+    ],
+    "continuous_or_day_counts_discretized": [
+      "BMI",
+      "MentHlth",
+      "PhysHlth"
+    ]
+  },
+  "class_names": [
+    "0",
+    "1"
+  ],
+  "kernel_width": "0.75 * sqrt(feature_count), LIME default",
+  "surrogate": "LIME default weighted Ridge, fitting local surrogate is permitted",
+  "prediction_output": "two-class probability using ordered fitted model adapter",
+  "sampling": "numpy default_rng(42), choose 8 sorted canonical validation IDs without replacement, sorted output; same IDs for both models"
+}

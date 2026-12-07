@@ -1,0 +1,64 @@
+{
+  "schema": "A5_V4_XAI_POLICY_AMENDED_CANDIDATE_2",
+  "status": "PROPOSED_NOT_APPROVED",
+  "targets": {
+    "FINAL": "B3",
+    "REDUCED": "A3-10"
+  },
+  "global_rows_per_model": 500,
+  "background_train_rows": 100,
+  "seed": 42,
+  "shap": {
+    "method": "permutation",
+    "permutations": 4,
+    "status": "PENDING_TEAM_ACCEPTANCE_AND_CAPACITY",
+    "positive_class": 1,
+    "reference": "16 seed-mean is not ground truth"
+  },
+  "local_cases": {
+    "TP": "median and highest",
+    "FP": "median and highest",
+    "TN": "median and lowest",
+    "FN": "median and lowest",
+    "median": "closest to numeric median; ties lowest canonical ID",
+    "extreme_ties": "lowest canonical ID",
+    "deduplicate": true,
+    "max_per_model": 8,
+    "same_cases_for_shap_and_lime": true
+  },
+  "lime": {
+    "samples_per_case": 5000,
+    "max_features": 10,
+    "weighted_r2_warning": {
+      "gte_0.5": "none under internal criterion",
+      "gte_0_lt_0.5": "low",
+      "lt_0": "severe",
+      "nonfinite": "flag"
+    },
+    "retain_all": true
+  },
+  "limitations": [
+    "ordinal-as-categorical matching is not ordinal distance",
+    "marginal perturbations can create implausible combinations",
+    "preprocessing lineage remains unauthenticated",
+    "no causal or monotonic dose-response conclusions from SHAP or LIME"
+  ],
+  "bootstrap": {
+    "AP": [
+      "B2_minus_B1",
+      "B3_minus_B1",
+      "A1_minus_B3",
+      "REDUCED_minus_A2",
+      "FINAL_minus_B3 identity sanity check"
+    ],
+    "F2": [
+      "A1_minus_B3 at both 0.5",
+      "A2 applied threshold minus A1 0.5"
+    ],
+    "attempts": 1000,
+    "seed": 42,
+    "interval": "95% percentile linear",
+    "single_class": "exclude without replacement"
+  },
+  "dev_cv_folds": 3
+}

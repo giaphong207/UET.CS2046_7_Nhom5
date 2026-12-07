@@ -1,0 +1,18 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "m5_final_audit_20261125T063753Z/revised/build_m5_bundle.py",
+    "--audit-root",
+    "m5_final_audit_20261125T063753Z",
+    "--output",
+    "m5_final_audit_20261125T063753Z/revised/package"
+  ],
+  "started_at_utc": "2026-11-25T08:10:47.253787+00:00",
+  "completed_at_utc": "2026-11-25T08:11:35.748577+00:00",
+  "elapsed_seconds": 48.49540363599954,
+  "returncode": 0,
+  "stdout": "{\n  \"schema\": \"M5_REVISED_TRANSPORT_CHECKSUMS_V2\",\n  \"bundle\": \"m5_kaggle_preparation_revised_bundle.zip\",\n  \"sha256\": \"86914459e1751ba9919a066d939c3415fadc3c5587062206fc89091add53f810\",\n  \"bytes\": 597095031,\n  \"transport_manifest_sha256\": \"f7c1287a9a36e428e956f579e97e10f7b4a10609c4d5c7ab53a93e7634c6f68c\",\n  \"members\": 61,\n  \"source_archive_sha256\": \"1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd\",\n  \"lock_sha256\": \"6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d\",\n  \"clean_kaggle_replay_established\": false,\n  \"official_execution_performed\": false\n}\n",
+  "stderr": "",
+  "scope": "BUILD_ONLY_NO_INSTALLATION_OR_RESEARCH_EXECUTION"
+}

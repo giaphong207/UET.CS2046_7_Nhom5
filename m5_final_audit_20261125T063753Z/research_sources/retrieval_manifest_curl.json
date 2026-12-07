@@ -1,0 +1,29 @@
+{
+  "retrieved_at_utc": "2026-11-25T06:48:08.387970+00:00",
+  "sources": [
+    {
+      "file": "curl_kaggle_api_README.md",
+      "url": "https://raw.githubusercontent.com/Kaggle/kaggle-api/main/README.md",
+      "returncode": 6,
+      "stderr": "curl: (6) Could not resolve host: raw.githubusercontent.com\n"
+    },
+    {
+      "file": "curl_kaggle_docker_python_README.md",
+      "url": "https://raw.githubusercontent.com/Kaggle/docker-python/main/README.md",
+      "returncode": 6,
+      "stderr": "curl: (6) Could not resolve host: raw.githubusercontent.com\n"
+    },
+    {
+      "file": "curl_python_venv_documentation.html",
+      "url": "https://docs.python.org/3.13/library/venv.html",
+      "returncode": 6,
+      "stderr": "curl: (6) Could not resolve host: docs.python.org\n"
+    },
+    {
+      "file": "curl_kaggle_notebooks_documentation.html",
+      "url": "https://www.kaggle.com/docs/notebooks",
+      "returncode": 6,
+      "stderr": "curl: (6) Could not resolve host: www.kaggle.com\n"
+    }
+  ]
+}

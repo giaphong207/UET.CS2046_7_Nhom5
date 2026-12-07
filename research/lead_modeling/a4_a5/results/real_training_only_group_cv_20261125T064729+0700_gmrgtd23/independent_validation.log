@@ -1,0 +1,8 @@
+Independent training-only artifact, fold, model and AP validation: PASSED
+    method  fold       ap  n_train  n_valid  train_positive_prevalence  valid_positive_prevalence  train_groups  valid_groups  groups_cross_train_valid
+stratified     0 0.441151   118384    59192                   0.139335                   0.139326        110068         56509                      4277
+stratified     1 0.434766   118384    59192                   0.139335                   0.139326        110224         56430                      4354
+stratified     2 0.432905   118384    59192                   0.139326                   0.139343        110168         56379                      4247
+     group     0 0.434207   118383    59193                   0.139327                   0.139341        108188         54112                         0
+     group     1 0.436433   118385    59191                   0.139334                   0.139329        108196         54104                         0
+     group     2 0.436789   118384    59192                   0.139335                   0.139326        108216         54084                         0

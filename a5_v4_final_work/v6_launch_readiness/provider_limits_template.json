@@ -1,0 +1,16 @@
+{
+  "status": "PENDING",
+  "provider_source_url": "https://www.kaggle.com/docs/notebooks",
+  "notebook_id": null,
+  "provider_notebook_version": null,
+  "session_id": null,
+  "runtime_type": "CPU interactive, internet disabled; to be verified",
+  "captured_at_utc": null,
+  "time_seconds": {"verified_limit": null, "evidence_reference": null},
+  "memory_bytes": {"verified_limit": null, "evidence_reference": null, "parent_cgroup_review": null},
+  "storage_bytes": {"verified_limit": null, "evidence_reference": null, "actual_free_bytes": null},
+  "output_bytes": {"verified_limit": null, "evidence_reference": null, "shared_with_working_storage": null},
+  "idle_timeout_seconds": null,
+  "retry_window_seconds": null,
+  "collector": null
+}

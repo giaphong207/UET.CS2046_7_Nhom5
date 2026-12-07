@@ -1,0 +1,7 @@
+# XAI artifact contract
+
+After full FINAL and policy approval, a single successful run adds `xai/sampling.json` with shared global and background source row IDs and policy hash. Under each of `xai/FINAL/` and `xai/REDUCED/`, `cases.json` records each category's candidate count and selected row or NOT_AVAILABLE; `adapter_verification.json` records tested rows, model feature order and pipeline comparison maximum difference.
+
+`shap/shap_values.npz` stores values, bases, explained inputs, canonical row IDs, global row IDs, background IDs, feature names and per-row additivity residuals. `shap/shap_global_importance.csv` contains feature, mean absolute and mean signed contributions. `shap_metadata.json` records budgets, model, feature names, output, additivity, timing and max RSS. PNG/PDF beeswarm, bar and available-case waterfall plots accompany it.
+
+`lime/lime_metadata.json` contains training-reference scope and row-ID digest, feature types, perturbation and surrogate settings, case identities and category, truth, predicted class, model probability, threshold, intercept, local surrogate prediction and weighted R². `lime_contributions.csv` maps case, feature, condition and signed weight. PNG/PDF contribution plots exist for each available case. Empty categories are not replaced. The output inventory recursively covers XAI and core artifacts. A failed or missing explanation prevents creation of the final manifest and inventory. The metadata contains no causal or clinical claims.

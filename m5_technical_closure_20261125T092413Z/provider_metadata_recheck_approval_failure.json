@@ -1,0 +1,16 @@
+{
+  "scope": "READ_ONLY_EXTERNAL_SAVED_VERSION_RETRIEVAL_ATTEMPT",
+  "run_id": "m5_20261125T091211064585Z_6f36eed2d1a9",
+  "saved_version_global_id": 373881939,
+  "requested_action": "Retry independent saved-version retrieval with network-enabled execution",
+  "execution_performed": false,
+  "automatic_approval_review_completed": false,
+  "review_service_status": 503,
+  "record_basis": "Exact earlier tool-result text retained in the continuing audit context",
+  "tool_error": "Automatic approval review failed: unexpected status 503 Service Unavailable: 当前分组 default 下对于模型 gpt-5.6-luna 无可用渠道 (request id: 20261125173152827473558p29wzwbcrWdk2), url: https://agentrouter.org/v1/responses",
+  "interpretation": "The approval service was unavailable. This was not an unsafe-action finding or a scientific authorization decision. The external request did not execute.",
+  "approval_bypassed": false,
+  "saved_version_run_association": "PENDING_INDEPENDENT_EVIDENCE_REVIEW",
+  "scientific_release_status": "PENDING",
+  "official_execution_performed": false
+}

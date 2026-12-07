@@ -1,0 +1,7 @@
+--- original notebook cell 8
++++ proposed notebook cell 8
+@@ -11,3 +11,4 @@
+  CODE=RUN_ROOT/'lime_source';CODE.mkdir()
+  for n in files:
+   path=CODE/n;path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(z.read(n))
++ (CODE/'source_manifest.json').write_bytes(z.read('source_manifest.json'))

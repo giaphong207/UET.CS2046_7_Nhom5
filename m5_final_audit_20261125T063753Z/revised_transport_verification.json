@@ -1,0 +1,314 @@
+{
+  "status": "PASS",
+  "scope": "LOCAL_TRANSPORT_AND_SYNTAX_VERIFICATION_ONLY",
+  "verified_at_utc": "2026-11-25T08:14:54.149975+00:00",
+  "bundle": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/m5_final_audit_20261125T063753Z/revised/package/m5_kaggle_preparation_revised_bundle.zip",
+  "bundle_sha256": "86914459e1751ba9919a066d939c3415fadc3c5587062206fc89091add53f810",
+  "bundle_bytes": 597095031,
+  "members_verified": 61,
+  "decoded_payloads_verified": 49,
+  "decoded_payloads": [
+    {
+      "filename": "uet_diabetes_v3_614ff78e25af_root.tar.gz",
+      "bytes": 1495342,
+      "sha256": "1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd",
+      "status": "PASS"
+    },
+    {
+      "filename": "attrs-26.1.0-py3-none-any.whl",
+      "bytes": 67548,
+      "sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+      "status": "PASS"
+    },
+    {
+      "filename": "cloudpickle-3.1.3-py3-none-any.whl",
+      "bytes": 22399,
+      "sha256": "1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb",
+      "status": "PASS"
+    },
+    {
+      "filename": "contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 384707,
+      "sha256": "f1219a8898523cba821085f2da8a1b962cc696325763f09d7f93538ba43b2d70",
+      "status": "PASS"
+    },
+    {
+      "filename": "cycler-0.12.1-py3-none-any.whl",
+      "bytes": 8321,
+      "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+      "status": "PASS"
+    },
+    {
+      "filename": "fastjsonschema-2.22.3-py3-none-any.whl",
+      "bytes": 28442,
+      "sha256": "f670b443830b75aca3f00b75949efa20f4b2a80302ec7a21505c28dd54cffd43",
+      "status": "PASS"
+    },
+    {
+      "filename": "fonttools-4.68.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 5418193,
+      "sha256": "08851f7d2b983412f490b73a7c56f17cbda1d4d85d2ad3f857564bf15b5d9475",
+      "status": "PASS"
+    },
+    {
+      "filename": "imageio-2.38.2-py3-none-any.whl",
+      "bytes": 328689,
+      "sha256": "d71174e7af8369a4f73525c5b1c0d2621eb2827ed3cfd7327560be02ac1b4084",
+      "status": "PASS"
+    },
+    {
+      "filename": "iniconfig-2.3.1-py3-none-any.whl",
+      "bytes": 7552,
+      "sha256": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+      "status": "PASS"
+    },
+    {
+      "filename": "joblib-1.6.0-py3-none-any.whl",
+      "bytes": 306115,
+      "sha256": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba",
+      "status": "PASS"
+    },
+    {
+      "filename": "jsonschema-4.26.0-py3-none-any.whl",
+      "bytes": 90630,
+      "sha256": "d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce",
+      "status": "PASS"
+    },
+    {
+      "filename": "jsonschema_specifications-2025.9.1-py3-none-any.whl",
+      "bytes": 18437,
+      "sha256": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe",
+      "status": "PASS"
+    },
+    {
+      "filename": "jupyter_core-5.9.1-py3-none-any.whl",
+      "bytes": 29032,
+      "sha256": "ebf87fdc6073d142e114c72c9e29a9d7ca03fad818c5d300ce2adc1fb0743407",
+      "status": "PASS"
+    },
+    {
+      "filename": "kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 1477992,
+      "sha256": "74ad5c3dad54a4641b4c28cd15ded70899d04459c6c7aeacafea716be97cce6d",
+      "status": "PASS"
+    },
+    {
+      "filename": "lazy_loader-0.6-py3-none-any.whl",
+      "bytes": 8791,
+      "sha256": "77253be3391b06124a0e16105bd663b6c54470af1a9ca8e1cf026f38d58ed056",
+      "status": "PASS"
+    },
+    {
+      "filename": "lime-0.2.0.1-py3-none-any.whl",
+      "bytes": 283913,
+      "sha256": "2630d11ad829e593ec7b8fc0a896400b277bff516c910af0f8de8b0843b617b3",
+      "status": "PASS"
+    },
+    {
+      "filename": "matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 9861060,
+      "sha256": "1944895967f87c84c9b4bad29a707b31f5b36df4a3a2339ea1f8ea3ce5105539",
+      "status": "PASS"
+    },
+    {
+      "filename": "narwhals-2.29.0-py3-none-any.whl",
+      "bytes": 501718,
+      "sha256": "1c69b3dc30240f6e848c5a673cafc86affa44184ecce721e25b7194663ad10dc",
+      "status": "PASS"
+    },
+    {
+      "filename": "nbformat-5.11.1-py3-none-any.whl",
+      "bytes": 79849,
+      "sha256": "cc6698fa75f4fab8755ead786317815f13a6fee3b53311c0abb1a8b51d52f7ec",
+      "status": "PASS"
+    },
+    {
+      "filename": "networkx-3.7-py3-none-any.whl",
+      "bytes": 2142205,
+      "sha256": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0",
+      "status": "PASS"
+    },
+    {
+      "filename": "numpy-2.4.6-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 16633220,
+      "sha256": "a7830bab239b79cda9c08c2da014761cafb48da6150e1da17ac06283f43b6089",
+      "status": "PASS"
+    },
+    {
+      "filename": "nvidia_nccl_cu12-2.32.6-py3-none-manylinux_2_27_x86_64.whl",
+      "bytes": 336541086,
+      "sha256": "2a6e6d5ddfc08970eca872be3dfa2650b24fa10a2043974465a9cae9c64ed6d8",
+      "status": "PASS"
+    },
+    {
+      "filename": "packaging-26.3-py3-none-any.whl",
+      "bytes": 129956,
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+      "status": "PASS"
+    },
+    {
+      "filename": "pandas-2.3.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 12306371,
+      "sha256": "318d77e0e42a628c04dc56bcef4b40de67918f7041c2b061af1da41dcff670ac",
+      "status": "PASS"
+    },
+    {
+      "filename": "pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 7142544,
+      "sha256": "5f56499c1a74d2b862beb0c33b8016f99d095858455df9d21583bbbc1c15b582",
+      "status": "PASS"
+    },
+    {
+      "filename": "pip-26.3-py3-none-any.whl",
+      "bytes": 1950951,
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "status": "PASS"
+    },
+    {
+      "filename": "platformdirs-4.14.8-py3-none-any.whl",
+      "bytes": 94267,
+      "sha256": "1e34af590de4d978631b751eb2202f2fee4497537a17c1720b12fcf57b331392",
+      "status": "PASS"
+    },
+    {
+      "filename": "pluggy-1.7.0-py3-none-any.whl",
+      "bytes": 27082,
+      "sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+      "status": "PASS"
+    },
+    {
+      "filename": "pygments-2.21.0-py3-none-any.whl",
+      "bytes": 1250147,
+      "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+      "status": "PASS"
+    },
+    {
+      "filename": "pyparsing-3.3.3-py3-none-any.whl",
+      "bytes": 126420,
+      "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+      "status": "PASS"
+    },
+    {
+      "filename": "pytest-9.2.0-py3-none-any.whl",
+      "bytes": 411776,
+      "sha256": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588",
+      "status": "PASS"
+    },
+    {
+      "filename": "python_dateutil-4.0.0-py3-none-any.whl",
+      "bytes": 92853,
+      "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+      "status": "PASS"
+    },
+    {
+      "filename": "pytz-2026.6-py2.py3-none-any.whl",
+      "bytes": 506321,
+      "sha256": "7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3",
+      "status": "PASS"
+    },
+    {
+      "filename": "pyyaml-6.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 801626,
+      "sha256": "0f29edc409a6392443abf94b9cf89ce99889a1dd5376d94316ae5145dfedd5d6",
+      "status": "PASS"
+    },
+    {
+      "filename": "referencing-0.37.0-py3-none-any.whl",
+      "bytes": 26766,
+      "sha256": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231",
+      "status": "PASS"
+    },
+    {
+      "filename": "rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 370794,
+      "sha256": "7868b85224291c6cb6759f9b5adb9745f486d226f62b16a614dd5a2a5ab2b35b",
+      "status": "PASS"
+    },
+    {
+      "filename": "scikit_image-0.26.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 13660939,
+      "sha256": "b36ab5e778bf50af5ff386c3ac508027dc3aaeccf2161bdf96bde6848f44d21b",
+      "status": "PASS"
+    },
+    {
+      "filename": "scikit_learn-1.9.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 9121732,
+      "sha256": "55e79d6e9b0923f1a978179822bd43d7f5543f45e970a00fe861f43486380aba",
+      "status": "PASS"
+    },
+    {
+      "filename": "scipy-1.17.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 35203952,
+      "sha256": "581b2264fc0aa555f3f435a5944da7504ea3a065d7029ad60e7c3d1ae09c5464",
+      "status": "PASS"
+    },
+    {
+      "filename": "setuptools-84.2.1-py3-none-any.whl",
+      "bytes": 876263,
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "status": "PASS"
+    },
+    {
+      "filename": "shap-0.54.1-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 555883,
+      "sha256": "21ebf8eb8f9d407105ced63a2c60dadce23e21be35e1e8c167554a1c780c6782",
+      "status": "PASS"
+    },
+    {
+      "filename": "slicer-0.0.8-py3-none-any.whl",
+      "bytes": 15251,
+      "sha256": "6c206258543aecd010d497dc2eca9d2805860a0b3758673903456b7df7934dc3",
+      "status": "PASS"
+    },
+    {
+      "filename": "threadpoolctl-3.8.0-py3-none-any.whl",
+      "bytes": 32091,
+      "sha256": "f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da",
+      "status": "PASS"
+    },
+    {
+      "filename": "tifffile-2026.11.16-py3-none-any.whl",
+      "bytes": 279737,
+      "sha256": "d2103c2537f185868f0a880eceba590b316aa1981bd76d91028e5f2eb0e1a6e6",
+      "status": "PASS"
+    },
+    {
+      "filename": "tqdm-4.70.1-py3-none-any.whl",
+      "bytes": 80199,
+      "sha256": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+      "status": "PASS"
+    },
+    {
+      "filename": "traitlets-5.16.1-py3-none-any.whl",
+      "bytes": 86211,
+      "sha256": "f775618166caa0396c8e337099240f2bd3e5e917d203b2e6fbe21a58d3cb1f6b",
+      "status": "PASS"
+    },
+    {
+      "filename": "tzdata-2026.6-py2.py3-none-any.whl",
+      "bytes": 348210,
+      "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+      "status": "PASS"
+    },
+    {
+      "filename": "wheel-0.48.0-py3-none-any.whl",
+      "bytes": 33320,
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab",
+      "status": "PASS"
+    },
+    {
+      "filename": "xgboost-3.2.0-py3-none-manylinux_2_28_x86_64.whl",
+      "bytes": 131748579,
+      "sha256": "99b4a6bbcb47212fec5cf5fbe12347215f073c08967431b0122cfbd1ee70312c",
+      "status": "PASS"
+    }
+  ],
+  "tracked_source_files_verified": 62,
+  "source_commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+  "source_tree": "e5517d9bba83479174f7921e6cc84044a4e6d43f",
+  "source_archive_sha256": "1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd",
+  "lock_sha256": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+  "notebook_code_cells": 14,
+  "clean_kaggle_replay_established": false,
+  "official_training_or_heldout_scoring_performed": false
+}

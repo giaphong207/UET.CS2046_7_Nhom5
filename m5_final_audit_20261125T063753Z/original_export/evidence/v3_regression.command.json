@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/venv_frozen/bin/python",
+    "-m",
+    "pytest",
+    "research/lead_modeling/a4_a5/tests",
+    "-q",
+    "--junitxml=/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/evidence/regression.xml"
+  ],
+  "returncode": 0,
+  "stdout": "........................................................................ [ 24%]\n........................................................................ [ 48%]\n........................................................................ [ 73%]\n........................................................................ [ 97%]\n.......                                                                  [100%]\n295 passed in 65.95s (0:01:05)\n",
+  "stderr": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'\n"
+}

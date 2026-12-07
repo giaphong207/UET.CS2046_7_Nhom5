@@ -1,0 +1,15 @@
+{
+  "scope": "ADDITIVE_REPORT_CREATION_ONLY",
+  "command": [
+    "/usr/bin/python3",
+    "-B",
+    "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/m5_technical_closure_20261125T092413Z/write_closure_reports.py"
+  ],
+  "started_at_utc": "2026-11-25T09:51:15.464788+00:00",
+  "completed_at_utc": "2026-11-25T09:51:22.201868+00:00",
+  "elapsed_seconds": 6.735545218,
+  "returncode": 0,
+  "stdout": "{\n  \"status\": \"REVIEW_PACKAGE_CREATED\",\n  \"run_id\": \"m5_20261125T091211064585Z_6f36eed2d1a9\",\n  \"native_readiness_status\": \"BLOCKED \\u2014 PREFLIGHT INCOMPLETE\",\n  \"scientific_release_status\": \"PENDING\",\n  \"official_execution_performed\": false\n}\n",
+  "stderr": "",
+  "official_execution_performed": false
+}

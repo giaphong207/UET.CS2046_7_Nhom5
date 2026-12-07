@@ -1,0 +1,345 @@
+{
+  "status": "BLOCKED",
+  "scope": "PREFLIGHT_ONLY",
+  "checks": [
+    {
+      "check": "exact_version:numpy",
+      "status": "PASS",
+      "details": "2.4.6"
+    },
+    {
+      "check": "exact_version:pandas",
+      "status": "PASS",
+      "details": "2.3.3"
+    },
+    {
+      "check": "exact_version:scikit-learn",
+      "status": "PASS",
+      "details": "1.9.1"
+    },
+    {
+      "check": "exact_version:xgboost",
+      "status": "PASS",
+      "details": "3.2.0"
+    },
+    {
+      "check": "exact_version:scipy",
+      "status": "PASS",
+      "details": "1.17.1"
+    },
+    {
+      "check": "exact_version:matplotlib",
+      "status": "PASS",
+      "details": "3.11.2"
+    },
+    {
+      "check": "exact_version:joblib",
+      "status": "PASS",
+      "details": "1.6.0"
+    },
+    {
+      "check": "exact_version:PyYAML",
+      "status": "PASS",
+      "details": "6.0.3"
+    },
+    {
+      "check": "exact_version:nbformat",
+      "status": "PASS",
+      "details": "5.11.1"
+    },
+    {
+      "check": "exact_version:pytest",
+      "status": "PASS",
+      "details": "9.2.0"
+    },
+    {
+      "check": "import:numpy",
+      "status": "PASS",
+      "details": {
+        "version": "2.4.6",
+        "module_file": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/.venv-diabetes311/lib/python3.11/site-packages/numpy/__init__.py"
+      }
+    },
+    {
+      "check": "import:pandas",
+      "status": "PASS",
+      "details": {
+        "version": "2.3.3",
+        "module_file": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/.venv-diabetes311/lib/python3.11/site-packages/pandas/__init__.py"
+      }
+    },
+    {
+      "check": "import:scikit-learn",
+      "status": "PASS",
+      "details": {
+        "version": "1.9.1",
+        "module_file": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/.venv-diabetes311/lib/python3.11/site-packages/sklearn/__init__.py"
+      }
+    },
+    {
+      "check": "import:xgboost",
+      "status": "PASS",
+      "details": {
+        "version": "3.2.0",
+        "module_file": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/.venv-diabetes311/lib/python3.11/site-packages/xgboost/__init__.py"
+      }
+    },
+    {
+      "check": "import:scipy",
+      "status": "PASS",
+      "details": {
+        "version": "1.17.1",
+        "module_file": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/.venv-diabetes311/lib/python3.11/site-packages/scipy/__init__.py"
+      }
+    },
+    {
+      "check": "import:matplotlib",
+      "status": "PASS",
+      "details": {
+        "version": "3.11.2",
+        "module_file": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/.venv-diabetes311/lib/python3.11/site-packages/matplotlib/__init__.py"
+      }
+    },
+    {
+      "check": "import:joblib",
+      "status": "PASS",
+      "details": {
+        "version": "1.6.0",
+        "module_file": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/.venv-diabetes311/lib/python3.11/site-packages/joblib/__init__.py"
+      }
+    },
+    {
+      "check": "import:PyYAML",
+      "status": "PASS",
+      "details": {
+        "version": "6.0.3",
+        "module_file": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/.venv-diabetes311/lib/python3.11/site-packages/yaml/__init__.py"
+      }
+    },
+    {
+      "check": "import:nbformat",
+      "status": "PASS",
+      "details": {
+        "version": "5.11.1",
+        "module_file": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/.venv-diabetes311/lib/python3.11/site-packages/nbformat/__init__.py"
+      }
+    },
+    {
+      "check": "import:pytest",
+      "status": "PASS",
+      "details": {
+        "version": "9.2.0",
+        "module_file": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/.venv-diabetes311/lib/python3.11/site-packages/pytest/__init__.py"
+      }
+    },
+    {
+      "check": "import:shap",
+      "status": "FAIL",
+      "error_type": "ModuleNotFoundError",
+      "error": "No module named 'shap'"
+    },
+    {
+      "check": "import:lime",
+      "status": "FAIL",
+      "error_type": "ModuleNotFoundError",
+      "error": "No module named 'lime'"
+    },
+    {
+      "check": "merged_requirement:numpy",
+      "status": "PASS",
+      "details": "2.4.6"
+    },
+    {
+      "check": "merged_requirement:pandas",
+      "status": "PASS",
+      "details": "2.3.3"
+    },
+    {
+      "check": "merged_requirement:scikit-learn",
+      "status": "PASS",
+      "details": "1.9.1"
+    },
+    {
+      "check": "merged_requirement:scipy",
+      "status": "PASS",
+      "details": "1.17.1"
+    },
+    {
+      "check": "merged_requirement:xgboost",
+      "status": "PASS",
+      "details": "3.2.0"
+    },
+    {
+      "check": "merged_requirement:matplotlib",
+      "status": "PASS",
+      "details": "3.11.2"
+    },
+    {
+      "check": "merged_requirement:joblib",
+      "status": "PASS",
+      "details": "1.6.0"
+    },
+    {
+      "check": "merged_requirement:PyYAML",
+      "status": "PASS",
+      "details": "6.0.3"
+    },
+    {
+      "check": "merged_requirement:nbformat",
+      "status": "PASS",
+      "details": "5.11.1"
+    },
+    {
+      "check": "merged_requirement:pytest",
+      "status": "PASS",
+      "details": "9.2.0"
+    },
+    {
+      "check": "merged_requirement:shap",
+      "status": "FAIL",
+      "error_type": "PackageNotFoundError",
+      "error": "No package metadata was found for shap"
+    },
+    {
+      "check": "merged_requirement:lime",
+      "status": "FAIL",
+      "error_type": "PackageNotFoundError",
+      "error": "No package metadata was found for lime"
+    },
+    {
+      "check": "merged_python_requirement",
+      "status": "PASS",
+      "details": {
+        "installed": "3.11.15",
+        "required": ">=3.11"
+      }
+    },
+    {
+      "check": "target_platform",
+      "status": "PASS",
+      "details": {
+        "requested": "local",
+        "system": "Darwin",
+        "architecture": "x86_64"
+      }
+    },
+    {
+      "check": "pip_check",
+      "status": "PASS",
+      "details": {
+        "returncode": 0,
+        "stdout": "No broken requirements found.\n",
+        "stderr": "WARNING: The directory '/Users/humanormal/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.\n"
+      }
+    }
+  ],
+  "versions": {
+    "python": "3.11.15",
+    "platform": "macOS-15.1.1-x86_64-i386-64bit",
+    "architecture": "x86_64",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.2.0",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "PyYAML": "6.0.3",
+    "nbformat": "5.11.1",
+    "pytest": "9.2.0",
+    "shap": "not installed",
+    "lime": "not installed",
+    "optuna": "not installed"
+  },
+  "all_distributions": {
+    "markdown-it-py": "4.3.0",
+    "scikit-learn": "1.9.1",
+    "setuptools": "84.2.1",
+    "text-unidecode": "1.3",
+    "platformdirs": "4.14.5",
+    "cloudpickle": "3.1.2",
+    "kiwisolver": "1.5.1",
+    "packaging": "26.3",
+    "joblib": "1.6.0",
+    "protobuf": "7.36.2",
+    "nbformat": "5.11.1",
+    "Pygments": "2.21.0",
+    "jsonschema-specifications": "2025.9.1",
+    "requests": "2.34.2",
+    "pip": "26.3",
+    "certifi": "2026.10.23",
+    "jsonschema": "4.26.0",
+    "contourpy": "1.3.3",
+    "webencodings": "0.6.1",
+    "uet-diabetes-research": "0.3.0",
+    "traitlets": "5.16.1",
+    "jupytext": "1.19.6",
+    "numpy": "2.4.6",
+    "iniconfig": "2.3.1",
+    "wheel": "0.48.0",
+    "pillow": "13.0.0",
+    "pluggy": "1.7.0",
+    "tqdm": "4.70.1",
+    "urllib3": "2.8.0",
+    "mdurl": "0.1.2",
+    "fastjsonschema": "2.22.3",
+    "PyYAML": "6.0.3",
+    "mdit-py-plugins": "0.7.0",
+    "matplotlib": "3.11.2",
+    "python-dotenv": "1.2.4",
+    "narwhals": "2.29.0",
+    "bleach": "6.4.0",
+    "jupyter_core": "5.9.1",
+    "scipy": "1.17.1",
+    "pytest": "9.2.0",
+    "cycler": "0.12.1",
+    "referencing": "0.37.0",
+    "pandas": "2.3.3",
+    "fonttools": "4.68.0",
+    "tzdata": "2026.6",
+    "kaggle": "2.2.5",
+    "rpds-py": "2026.9.1",
+    "attrs": "26.1.0",
+    "typing_extensions": "4.16.0",
+    "python-dateutil": "4.0.0",
+    "threadpoolctl": "3.8.0",
+    "python-slugify": "9.2.0",
+    "kagglesdk": "0.1.38",
+    "charset-normalizer": "3.5.2",
+    "pyparsing": "3.3.3",
+    "six": "1.17.0",
+    "xgboost": "3.2.0",
+    "idna": "3.20",
+    "pytz": "2026.6"
+  },
+  "python_executable": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/.venv-diabetes311/bin/python",
+  "python_full_version": "3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "python_executable_sha256": "313c0e3b311af40c0d892cd025845c882c1791bd5e48751c177d2d576b716ac0",
+  "platform": "macOS-15.1.1-x86_64-i386-64bit",
+  "cpu_count": 8,
+  "memory_info": null,
+  "disk_free_bytes": 57820741632,
+  "xgboost_build_info": {
+    "BUILTIN_PREFETCH_PRESENT": true,
+    "CLANG_VERSION": [
+      17,
+      0,
+      0
+    ],
+    "DEBUG": false,
+    "MM_PREFETCH_PRESENT": true,
+    "USE_CUDA": false,
+    "USE_DLOPEN_NCCL": false,
+    "USE_FEDERATED": false,
+    "USE_NCCL": false,
+    "USE_OPENMP": true,
+    "USE_RMM": false,
+    "libxgboost": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/.venv-diabetes311/lib/python3.11/site-packages/xgboost/lib/libxgboost.dylib"
+  },
+  "sklearn_show_versions": "\nSystem:\n    python: 3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 17.0.0 (clang-1700.6.4.2)]\nexecutable: /Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/.venv-diabetes311/bin/python\n   machine: macOS-15.1.1-x86_64-i386-64bit\n\nPython dependencies:\n      sklearn: 1.9.1\n          pip: 26.3\n   setuptools: 84.2.1\n        numpy: 2.4.6\n        scipy: 1.17.1\n       Cython: None\n       pandas: 2.3.3\n   matplotlib: 3.11.2\n       joblib: 1.6.0\nthreadpoolctl: 3.8.0\n     narwhals: 2.29.0\n\nBuilt with OpenMP: True\n\nthreadpoolctl info:\n       user_api: openmp\n   internal_api: openmp\n    num_threads: 8\n         prefix: libomp\n       filepath: /Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/.venv-diabetes311/lib/python3.11/site-packages/sklearn/.dylibs/libomp.dylib\n        version: None\n\n       user_api: openmp\n   internal_api: openmp\n    num_threads: 8\n         prefix: libomp\n       filepath: /usr/local/Cellar/libomp/23.1.5/lib/libomp.dylib\n        version: None\n",
+  "core_constraints_sha256": "cf1ff1d711e8b5c46c5f43b9a5c66242617593440a53c697f4e921b3f4ed6bfb",
+  "official_a4_or_a5_executed": false,
+  "action": "environment",
+  "started_at_utc": "2026-11-25T04:37:04.897045+00:00",
+  "completed_at_utc": "2026-11-25T04:37:24.875645+00:00"
+}

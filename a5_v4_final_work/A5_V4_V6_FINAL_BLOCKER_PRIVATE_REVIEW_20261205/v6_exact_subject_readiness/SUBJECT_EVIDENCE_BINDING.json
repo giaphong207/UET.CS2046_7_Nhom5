@@ -1,0 +1,21 @@
+{
+  "schema": "A5_V4_V6_EXACT_SUBJECT_AUDIT_1",
+  "status": "TECHNICAL_SUBJECT_VERIFIED_PROVIDER_AND_REVIEW_PENDING",
+  "canonical_subject_sha256": "12ad7711870e277488246386c15fdda4ba2483a96490bc796d2ca9f1ce96e576",
+  "subject_raw_file_sha256": "58d1305e1c80ee31fc7202b74e939d4ea89baead45bace6902a70acd090d9404",
+  "subject_archive_sha256": "bc9561a9add0b8c71f77af695391a22d2dc4504eca563c75ddfffc6ce677d3c2",
+  "subject_archive_inventory_sha256": "c311f84abb25b6243ecda07db356bd38e24873962c78a4bacf87915d9659e3e5",
+  "subject_archive_inventoried_members": 40,
+  "archive_sidecar_crc_safe_unique_and_local_matches": true,
+  "run_directory": "m5_20261205T124609930791Z_5add4d15c04c",
+  "run_identity": "A5-V4-V6-FINAL-20261205-001",
+  "notebook_version_claim": "https://www.kaggle.com/code/humanormalife/a5-v4-official-final-v6?scriptVersionId=378489141",
+  "provider_version_independently_verified": false,
+  "executed_notebook_history_independently_verified": false,
+  "subject_scope": "SUBJECT_ONLY; supported by output and inspected control flow; no complete provider attestation",
+  "qa_archive_sha256": "8436204df36926a3e844f010d4bfea6b758af55f6e2837f63c66b71b6558bb3c",
+  "capacity_evidence_sha256": "6130701cc315b567666e67e467914772c59be7d33e914c698356dd6adf88553f",
+  "capacity_status": "NOT_APPROVED",
+  "standalone_lime_smoke": "NOT_EXECUTED — WAIVER_REQUESTED",
+  "final_status": "PENDING"
+}

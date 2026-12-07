@@ -1,0 +1,145 @@
+{
+  "protocol": "A4_V4_DEV_1",
+  "scope": "DEV_TRAIN_VALIDATION_ONLY",
+  "proposal_sha256": "450c7851ad6a24a36148aa8681a0fb5ed6a1f98c2feb0a4a98c61d26cd4f3428",
+  "b_source_sha256": "11121609a06012a0a6262099773687c5cc133a6f1fd9b956a6ebd48830b04b72",
+  "seed": 42,
+  "cv_folds": 3,
+  "grid_parameter_order": {
+    "B1": [
+      "C"
+    ],
+    "B2": [
+      "n_estimators",
+      "max_depth"
+    ],
+    "B3": [
+      "n_estimators",
+      "learning_rate",
+      "max_depth"
+    ]
+  },
+  "grid_tie": "first_in_locked_order",
+  "final_tie": [
+    "B1",
+    "B2",
+    "B3",
+    "A2",
+    "A3-15",
+    "A3-10",
+    "A3-5"
+  ],
+  "reduced_tolerance_ap": 0.01,
+  "reduced_numeric_tolerance": 1e-12,
+  "reduced_fallback": "A2",
+  "a3_21_role": "diagnostic_only",
+  "weighting": "per_fit_scale_pos_weight_N0_over_N1",
+  "bootstrap": {
+    "attempts": 1000,
+    "seed": 42,
+    "interval": "95_percentile_linear",
+    "single_class": "exclude_without_replacement",
+    "shared_indices": true,
+    "comparisons": [
+      "B2_minus_B1",
+      "B3_minus_B1",
+      "A1_minus_B3",
+      "REDUCED_minus_A2",
+      "FINAL_minus_B3"
+    ],
+    "sampling": "paired with replacement",
+    "identical_aliases": "exact zero",
+    "execution": "future held-out only; prohibited during DEV"
+  },
+  "fixed": {
+    "logistic_solver": "lbfgs",
+    "logistic_max_iter": 5000,
+    "class_weight": null,
+    "n_jobs": 2,
+    "xgb_tree_method": "hist",
+    "xgb_objective": "binary:logistic",
+    "xgb_importance_type": "gain",
+    "xgb_min_child_weight": 1,
+    "xgb_subsample": 1.0,
+    "xgb_colsample_bytree": 1.0,
+    "xgb_reg_lambda": 1.0
+  },
+  "grid_values": {
+    "B1": {
+      "C": [
+        0.001,
+        0.003,
+        0.01,
+        0.03,
+        0.1,
+        0.3,
+        1,
+        3,
+        10,
+        30
+      ]
+    },
+    "B2": {
+      "n_estimators": [
+        200,
+        300
+      ],
+      "max_depth": [
+        8,
+        12,
+        16,
+        20,
+        null
+      ]
+    },
+    "B3": {
+      "n_estimators": [
+        150,
+        300
+      ],
+      "learning_rate": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "max_depth": [
+        4,
+        6
+      ]
+    }
+  },
+  "grid_scoring": "unrounded mean 3-fold average precision; exact ties first configuration",
+  "b1_scaling": "fold-local StandardScaler inside pipeline",
+  "final_selection": [
+    "highest unrounded validation AP",
+    "fewest features",
+    "first in frozen candidate order"
+  ],
+  "reduced_selection": "smallest eligible k in 5, 10, 15 where A2 AP - candidate AP <= 0.01 + 1e-12; otherwise A2",
+  "reduced_numeric_tolerance_requires_explicit_team_confirmation": true,
+  "threshold_metrics": {
+    "grid": "np.linspace(0.01, 0.99, 199)",
+    "objective": "positive-class F2 on validation only",
+    "tie": "smallest threshold on exact ties",
+    "label": "probability >= threshold",
+    "reference_threshold": 0.5,
+    "reported": [
+      "average_precision",
+      "roc_auc",
+      "accuracy",
+      "precision",
+      "recall",
+      "specificity",
+      "f1",
+      "f2",
+      "f1_macro",
+      "mcc",
+      "balanced_accuracy",
+      "tp",
+      "tn",
+      "fp",
+      "fn"
+    ],
+    "zero_denominator": "precision, recall, F1, F2 and F1-macro use zero; MCC uses sklearn zero convention; specificity is NaN if no negatives; ROC AUC is NaN for single class; threshold optimization requires both classes"
+  }
+}

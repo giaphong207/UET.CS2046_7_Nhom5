@@ -1,0 +1,12 @@
+# Independent reviewer approval — all decisions PENDING
+
+Record identity/authority, timestamps, evidence, conditions and separate ACCEPT / REJECT / DEFER. Operator-reported agreement is not authenticated approval. Bind all decisions to canonical subject `12ad7711870e277488246386c15fdda4ba2483a96490bc796d2ca9f1ce96e576`, run identity `A5-V4-V6-FINAL-20261205-001`.
+
+- [ ] Exact subject, source/data/registry/split/selection, notebook code and historical subject provenance; actual Kaggle notebook/session, all five source and runtime dataset versions, private CPU/offline conditions and mounted file hashes independently attested before cell 8.
+- [ ] Explicit version-binding amendment and manual governance: legacy subject version reference, actual execution identity held in external attestation; sole operator, reviewer, external append-only register, TEST_STARTED definition and truthful chronology, no concurrency, custody, attempts and independently approved infrastructure-only retry.
+- [ ] Consolidated synthetic QA, actual/mock coverage and warning dispositions; standalone smoke remains NOT_EXECUTED — WAIVER_REQUESTED; explicit waiver decision.
+- [ ] Prior LIME v2 interactive recovery, incomplete identity/custody/provenance and historical team-level held-out exposure; no untouched-team-test claim.
+- [ ] Frozen five AP and three secondary F2 contrasts (A1−B3 .5/.5; A2−A1 .45545454545454545/.5; REDUCED−A2 .4307070707070707/.45545454545454545 joint model/threshold); 1,000 paired seed-42 draws, exclusion, 95% percentile intervals and multiplicity caveat.
+- [ ] Four-permutation SHAP, 500 global/100 background/<=8 local per model, ranking evidence and unestablished local convergence; deterministic confusion-group median-nearest/extreme cases, canonical ID ties and deduplication; LIME 5,000 perturbations, retained fidelity and nonfinite/negative severe/[0,.5) low warnings.
+- [ ] Full-scale synthetic probe and realistic uncertainty, genuinely verified provider limits and defensible complete-production upper estimates for time, memory, working storage and output, >=20% reserve for each, separate retry feasibility. Existing probe is not a full-production bound.
+- [ ] Exact-subject FINAL authorization, exact evidence hashes, genuine external reservation and state, operator/reviewer identity, attempt history, custody and actual provider execution attestation before cell 8. Do not approve on unknown values or infer authorization from a software gate.

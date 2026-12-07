@@ -1,0 +1,5 @@
+# Private independent review — FINAL PENDING
+
+This is an evidence handover, not approval, a register entry, or authorization. The eight reports identify measured facts, reported statements and unknowns. The historical ledger is incomplete: no authenticated read-only provider history was available in this review, and absence of local completion evidence cannot prove zero attempts. Resolve the decision form before any protected execution. Exact reviewed QA/capacity files are under `evidence/release_candidate_v7_risk/final_authorization_preparation/`; similarly named deployment copies differ and must not be substituted. No frozen files were edited. `SHA256SUMS` binds all files in this directory except itself; the ZIP sidecar binds the ZIP. The fitted model is a separate private attachment, never deserialize during evidence inspection. Evidence may contain research-sensitive identifiers; keep private.
+
+Start with 01, 05, 07, 08 and the decision form. The copied historical reviews are evidence of their authors' conclusions; they do not independently authenticate provider events or reviewer consent.

@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/usr/bin/python3",
+    "-m",
+    "venv",
+    "--without-pip",
+    "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/venv_frozen"
+  ],
+  "returncode": 0,
+  "stdout": "",
+  "stderr": ""
+}

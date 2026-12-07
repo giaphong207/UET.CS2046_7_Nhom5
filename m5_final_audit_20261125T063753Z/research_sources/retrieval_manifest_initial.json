@@ -1,0 +1,29 @@
+{
+  "retrieved_at_utc": "2026-11-25T06:45:39.662228+00:00",
+  "sources": [
+    {
+      "file": "kaggle_api_README.md",
+      "url": "https://raw.githubusercontent.com/Kaggle/kaggle-api/main/README.md",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "file": "kaggle_docker_python_README.md",
+      "url": "https://raw.githubusercontent.com/Kaggle/docker-python/main/README.md",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "file": "python_venv_documentation.html",
+      "url": "https://docs.python.org/3.13/library/venv.html",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "file": "kaggle_notebooks_documentation.html",
+      "url": "https://www.kaggle.com/docs/notebooks",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    }
+  ]
+}

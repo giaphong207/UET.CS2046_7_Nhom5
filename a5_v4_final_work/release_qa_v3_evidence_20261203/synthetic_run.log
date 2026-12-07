@@ -1,0 +1,3 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+Synthetic integration output: /kaggle/working/m5_20261203T100609578760Z_4a6a4d627cf0/synthetic_artifacts/integration

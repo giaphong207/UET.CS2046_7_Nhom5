@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/usr/bin/python3",
+    "-m",
+    "pip",
+    "--python",
+    "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/venv_resolution_retry/bin/python",
+    "install",
+    "-c",
+    "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/preparation/requirements-kaggle-tools.constraints.txt",
+    "pip==26.3",
+    "setuptools==84.2.1",
+    "wheel==0.48.0",
+    "packaging==26.3"
+  ],
+  "returncode": 0,
+  "stdout": "Collecting pip==26.3\n  Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)\nCollecting setuptools==84.2.1\n  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)\nCollecting wheel==0.48.0\n  Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)\nCollecting packaging==26.3\n  Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)\nDownloading pip-26.3-py3-none-any.whl (2.0 MB)\n   \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 2.0/2.0 MB 14.4 MB/s  0:00:00\nDownloading setuptools-84.2.1-py3-none-any.whl (876 kB)\n   \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 876.3/876.3 kB 30.4 MB/s  0:00:00\nDownloading wheel-0.48.0-py3-none-any.whl (33 kB)\nDownloading packaging-26.3-py3-none-any.whl (129 kB)\nInstalling collected packages: setuptools, pip, packaging, wheel\n\nSuccessfully installed packaging-26.3 pip-26.3 setuptools-84.2.1 wheel-0.48.0\n",
+  "stderr": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'\n"
+}

@@ -1,0 +1,1 @@
+{"time_utc": "2026-12-06T15:19:06.033291+00:00", "event": "PREPARATION_START_AFTER_TEAM_PERMISSION", "permission_sha256": "24e8a7f5c81f515188926ab32987a07e53b272e3d7c61f77c28bac557cfca21e", "note": "Preparation may read full input bytes; held-out observations are not claimed untouched. Preserve this log even if preparation fails."}

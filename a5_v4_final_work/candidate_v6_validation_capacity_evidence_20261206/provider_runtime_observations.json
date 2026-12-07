@@ -1,0 +1,12 @@
+{
+  "proc_self_cgroup": "0::/",
+  "cgroup_memory_max": "32212254720",
+  "cgroup_memory_high": "max",
+  "cgroup_memory_peak": "9780334592",
+  "working_filesystem_total_bytes": 20957446144,
+  "working_filesystem_available_bytes": 17839857664,
+  "session_time_limit": "UNKNOWN",
+  "provider_output_quota": "UNKNOWN",
+  "parent_visibility": "UNKNOWN; obtain provider evidence",
+  "note": "Observed session snapshots; not provider entitlement"
+}

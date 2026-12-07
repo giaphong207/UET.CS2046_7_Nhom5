@@ -1,0 +1,35 @@
+{
+  "schema": "A5_V4_SHAP_VALIDATION_BENCHMARK_PROTOCOL_1",
+  "status": "PROPOSED_PENDING_APPROVAL",
+  "scope": "TRAIN_BACKGROUND_AND_VALIDATION_FEATURES_ONLY",
+  "primary_model": "B3",
+  "optional_model": "A3-10",
+  "evaluation_rows": 20,
+  "background_rows": 100,
+  "sampling": "sort canonical IDs; numpy default_rng(42) choose validation then train without replacement; sort selections",
+  "sampling_seed": 42,
+  "budgets": [
+    1,
+    4,
+    16
+  ],
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "output": "positive_class_probability",
+  "class_index": 1,
+  "explainer": "shap.PermutationExplainer",
+  "shap_version": "0.54.1",
+  "max_evals": "per row: budget*(2*varying_features+1), validated against pinned SHAP 0.54.1 implementation; zero varying features stops",
+  "ranking": "mean absolute attribution over rows then arithmetic mean over seeds; descending with original feature order tie-break",
+  "reference": "16-permutation seed-mean attribution is a comparison reference, not ground truth",
+  "additivity_atol": 1e-05,
+  "local_case_scenarios": [
+    4,
+    8
+  ],
+  "capacity_limits": null,
+  "selection_rule": "proposed top-5 set and ordered top-10 equality of aggregated 4 versus 16; no automatic selection"
+}

@@ -1,0 +1,12 @@
+{
+  "scope": "LOCAL_AUDIT_SUMMARY_CORRECTION_ONLY",
+  "superseded_report": "REVISED_ARTIFACT_SEMANTIC_REPORT.json",
+  "corrected_report": "REVISED_ARTIFACT_SEMANTIC_REPORT_VERIFIED.json",
+  "affected_field": "regression.actual_testcases",
+  "cause": "The audit reused the variable cases for LIME after independently verifying the regression XML. Its final summary used len of the three LIME cases instead of the 295 XML testcases.",
+  "verified_XML_testcases": 295,
+  "unchanged_independent_regression_check": "PASS: 295 testcases, zero failures, errors and skipped cases",
+  "original_first_attempt_preserved": true,
+  "Kaggle_artifact_notebook_lock_source_or_download_modified": false,
+  "official_execution_performed": false
+}

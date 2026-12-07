@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "scope": "SYNTHETIC_EXPORT_FIXTURES_ONLY",
+  "notebook_sha256": "c12e889a882b934d0851f0ece13a409b2e95eabeb19731a6f2527dd42664674d",
+  "checks": {
+    "normal_export_zip_and_member_hashes": "PASS",
+    "blocked_preflight_stays_blocked": "PASS",
+    "synthetic_outputs_exported": "PASS",
+    "corrupt_zip_prevents_final_readiness_report": "PASS"
+  },
+  "actual_Kaggle_or_official_execution": false
+}

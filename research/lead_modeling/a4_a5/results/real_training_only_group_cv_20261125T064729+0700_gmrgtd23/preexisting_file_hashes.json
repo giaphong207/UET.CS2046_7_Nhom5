@@ -1,0 +1,21 @@
+{
+  "src/diabetes_research/__init__.py": "f1023acd7cb2c7b1e761f1f69d3e92918e84ffe070581dfc766c8ab2e332f3f0",
+  "src/diabetes_research/analysis.py": "d998cd1bb58b2a08a8c3dee94098e49fc4d5faf0733b124fcb4c7b953fee3940",
+  "src/diabetes_research/artifact_validation.py": "a692637fa48e62eab36e447f3c11e3cb8e7af96c45f170454e4238ed84382343",
+  "src/diabetes_research/core.py": "a6ea6549f69bf5806b1d2e776d59028cc06d84348b1138ac6ddb16b71d350a0a",
+  "src/diabetes_research/group_sensitivity.py": "8881f7212b6ed1048a82ca96dff638bab2141aea4baa450a48182312c030555b",
+  "src/diabetes_research/modeling.py": "f3ec9676b5f710298cd037668376a19563efcdfb3f29a349163ec8007c848b5d",
+  "src/diabetes_research/paths.py": "546e6b03e6561dbe0f80a0e69b99c5e64f4dcda271382b98abddef11bc7b8136",
+  "src/diabetes_research/provenance.py": "0f8cf07579e3395bce2cd8298b4fa9509905564e8a63db4b071dc336edab5cee",
+  "src/diabetes_research/shared_splits.py": "fbf931986f27728ebfcafa12e455609baa10d068ff06fd54d9f45ccb4c729fff",
+  "research/lead_modeling/a4_a5/config/A2_protocol_v2.yaml": "5328711de3652ca2c4da4a66b2429dbebd10941ed47765ba36e9de2ac4889bf1",
+  "research/lead_modeling/a4_a5/config/A2_protocol_v3.yaml": "77cc4f865fd74ab8a3704d54b69a471c613dffff4efd912017a4f4eb159b758c",
+  "research/lead_modeling/a4_a5/config/PROTOCOL_AMENDMENTS_V3.json": "92301e9ccb561cee06c7d94b3247295fe534a7c90133bb17ddb5c1763a7c6add",
+  "research/lead_modeling/a4_a5/tests/conftest.py": "7fe4cd59ef9dd68d54352ce2d4d41365d7baa0bfb7b4e05c5e441e8907318f55",
+  "research/lead_modeling/a4_a5/tests/test_audit_regressions.py": "2a90bc841bfe5a1f2a7bb9f9f1ad35c0d8c6b1fd63626b7eac69fcc6f7c600fb",
+  "research/lead_modeling/a4_a5/tests/test_primary_selector.py": "7d0cb6f04a3b605c66775fdfb33387dcf04dd70f616732702215bc495c02f91a",
+  "research/lead_modeling/a4_a5/tests/test_protocol.py": "3960db908250d0c76637589d588d4cf76a2dbd854109cd44e11580406455d347",
+  "research/lead_modeling/a4_a5/tests/test_v3_integration.py": "991652c92ba855b25f867fb0a5cbc04bf487de548aecf1233696b62398e25d57",
+  "research/lead_modeling/a4_a5/docs/CROSS_BRANCH_PROTOCOL_AUDIT.md": "617af031428f865366eb62f940920de5a4d23162ed4cfa512cf292baaf2420a1",
+  "research/lead_modeling/a4_a5/docs/PROTOCOL_FREEZE_PROPOSAL.md": "9075f4e9f8c5cd1acbf3dc6c29dfabf573c43ec04c6203a22ad75c7d982bfd1f"
+}

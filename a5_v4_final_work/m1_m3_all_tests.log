@@ -1,0 +1,41 @@
+test_core (unittest.loader._FailedTest.test_core) ... ERROR
+test_alias_and_threshold (test_final_m1_m3.Tests.test_alias_and_threshold) ... ok
+test_bootstrap_deterministic (test_final_m1_m3.Tests.test_bootstrap_deterministic) ... ok
+test_evidence_tamper (test_final_m1_m3.Tests.test_evidence_tamper) ... ok
+test_feature_order (test_final_m1_m3.Tests.test_feature_order) ... ok
+test_metrics_confusion (test_final_m1_m3.Tests.test_metrics_confusion) ... ok
+test_missing_authorization_no_loader (test_final_m1_m3.Tests.test_missing_authorization_no_loader) ... ok
+test_model_fitting_forbidden (test_final_m1_m3.Tests.test_model_fitting_forbidden) ... ok
+test_row_identity (test_final_m1_m3.Tests.test_row_identity) ... ok
+test_scope (test_final_m1_m3.Tests.test_scope) ... ok
+test_selection_lock_mismatch (test_final_m1_m3.Tests.test_selection_lock_mismatch) ... ok
+test_subject_tamper (test_final_m1_m3.Tests.test_subject_tamper) ... ok
+test_synthetic_authorized_end_to_end_and_export (test_final_m1_m3.Tests.test_synthetic_authorized_end_to_end_and_export) ... ok
+test_wrong_class_order (test_final_m1_m3.Tests.test_wrong_class_order) ... ok
+test_barrier (test_unittest.SyntheticTests.test_barrier) ... ok
+test_bootstrap (test_unittest.SyntheticTests.test_bootstrap) ... ok
+test_invalid (test_unittest.SyntheticTests.test_invalid) ... ok
+test_invalid_approval (test_unittest.SyntheticTests.test_invalid_approval) ... ok
+test_metrics (test_unittest.SyntheticTests.test_metrics) ... ok
+test_missing_approval (test_unittest.SyntheticTests.test_missing_approval) ... ok
+test_zero (test_unittest.SyntheticTests.test_zero) ... ok
+
+======================================================================
+ERROR: test_core (unittest.loader._FailedTest.test_core)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_core
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/unittest/loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/unittest/loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/a5_v4_final_work/tests/test_core.py", line 3, in <module>
+    import numpy as np,pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+----------------------------------------------------------------------
+Ran 21 tests in 8.308s
+
+FAILED (errors=1)

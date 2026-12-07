@@ -1,0 +1,25 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /kaggle/working/m5_20261203T100609578760Z_4a6a4d627cf0/venv_frozen.4563703b/bin/python
+cachedir: .pytest_cache
+rootdir: /kaggle/working/m5_20261203T100609578760Z_4a6a4d627cf0/qa_source
+plugins: platformdirs-4.14.8
+collecting ... collected 13 items
+
+kaggle_registry_revised/tests/test_m0.py::TestM0::test_archive_hash PASSED [  7%]
+kaggle_registry_revised/tests/test_m0.py::TestM0::test_authorization_binding PASSED [ 15%]
+kaggle_registry_revised/tests/test_m0.py::TestM0::test_bad_alias PASSED  [ 23%]
+kaggle_registry_revised/tests/test_m0.py::TestM0::test_changed_authorization_subject PASSED [ 30%]
+kaggle_registry_revised/tests/test_m0.py::TestM0::test_encoded_exact_bytes PASSED [ 38%]
+kaggle_registry_revised/tests/test_m0.py::TestM0::test_environment PASSED [ 46%]
+kaggle_registry_revised/tests/test_m0.py::TestM0::test_feature_order PASSED [ 53%]
+kaggle_registry_revised/tests/test_m0.py::TestM0::test_forbidden_fit PASSED [ 61%]
+kaggle_registry_revised/tests/test_m0.py::TestM0::test_held_out_access PASSED [ 69%]
+kaggle_registry_revised/tests/test_m0.py::TestM0::test_prediction PASSED [ 76%]
+kaggle_registry_revised/tests/test_m0.py::TestM0::test_registry_valid_and_wrong_entries PASSED [ 84%]
+kaggle_registry_revised/tests/test_m0.py::TestM0::test_synthetic_fitted_estimator PASSED [ 92%]
+kaggle_registry_revised/tests/test_m0.py::TestM0::test_transport_and_inventory PASSED [100%]
+
+- generated xml file: /kaggle/working/m5_20261203T100609578760Z_4a6a4d627cf0/registry_qa_junit.xml -
+============================== 13 passed in 1.59s ==============================

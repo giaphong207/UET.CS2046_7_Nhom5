@@ -1,0 +1,44 @@
+{
+  "aliases": {
+    "A2": "A1",
+    "FINAL": "B3",
+    "REDUCED": "A3-10"
+  },
+  "approval_reference": "fixture",
+  "authorization_sha256": "8af6b8d7d3f655be6cc4a7166383f2ba6054ab55bfa6fbc8a622b1cd188ec25a",
+  "created_at_utc": "2026-12-03T10:13:27.326183+00:00",
+  "evaluation_pre_export_seconds": 0.015947525000001406,
+  "export_computation_seconds": 27.99738853100007,
+  "max_rss_platform_units": 372056,
+  "primary_thresholds": {
+    "A1": 0.5,
+    "A2": 0.5,
+    "A3-10": 0.5,
+    "A3-15": 0.5,
+    "A3-21": 0.5,
+    "A3-5": 0.5,
+    "B0": 0.5,
+    "B1": 0.5,
+    "B2": 0.5,
+    "B3": 0.5,
+    "FINAL": 0.5,
+    "REDUCED": 0.5
+  },
+  "rows": 16,
+  "schema": "A5_V4_FINAL_MANIFEST_1",
+  "scope": "UNIFIED_A5_V4_FINAL",
+  "status": "COMPLETE",
+  "subject": {
+    "schema": "SYNTHETIC_ONLY_TEST_FIXTURE",
+    "scope": "UNIFIED_A5_V4_FINAL",
+    "xai_policy_sha256": "338d0bc400e3df477a85e3101eeaedf465f91b5cc79351e02bb96564b16b7886"
+  },
+  "xai": {
+    "policy_sha256": "338d0bc400e3df477a85e3101eeaedf465f91b5cc79351e02bb96564b16b7886",
+    "status": "COMPLETED",
+    "targets": [
+      "FINAL",
+      "REDUCED"
+    ]
+  }
+}

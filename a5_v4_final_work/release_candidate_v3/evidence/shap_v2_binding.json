@@ -1,0 +1,56 @@
+{
+  "status": "LOCALLY_VERIFIED_NOT_PROVIDER_ATTESTED",
+  "archive": "A5_V4_SHAP_BENCHMARK_V2_20261203.zip",
+  "archive_sha256": "2309bb3fc8bc808d508d8550674198ef60cbd97dbe47327794d7da5bc9b5e5bc",
+  "archive_member_count": 107,
+  "inventory_sha256": "a4dd892b34805d80422c4c5596bc33da084cd2b6ca5e4be7cb02d7ff67468d49",
+  "inventoried_files": 104,
+  "source_sha256": "18255c24c331eee36e789a5dc80e96a3c3d2885b716f5917df9cf541030aa981",
+  "protocol_sha256": "ff00a079b335a3f95d0c4483eea9b192834f958dea30f06c03b926781bb163a6",
+  "provider_run_id_reported": "m5_20261203T163948499955Z_f4ad7460e75c",
+  "provider_identifiers": {
+    "notebook_version_url": null,
+    "session_identifier": null,
+    "image_identifier": null,
+    "session_time_limit_seconds": null,
+    "output_quota_bytes": null,
+    "provider_memory_limit_bytes": null
+  },
+  "complete_output_bytes": 4369627,
+  "verifier": "CONTENT_VERIFIED",
+  "models": [
+    "B3",
+    "A3-10"
+  ],
+  "configurations": 18,
+  "decision": {
+    "capacity_decision": "CAPACITY_DECISION_PENDING",
+    "lime_perturbations_up_to_total": 80000,
+    "lime_runtime": "UNMEASURED",
+    "models": [
+      "B3",
+      "A3-10"
+    ],
+    "per_model": {
+      "A3-10": {
+        "ordered_top10_equal_4_vs_16": true,
+        "top5_set_equal_4_vs_16": true
+      },
+      "B3": {
+        "ordered_top10_equal_4_vs_16": true,
+        "top5_set_equal_4_vs_16": true
+      }
+    },
+    "qualification": "sum of per-model worst-seed linear extrapolations; excludes LIME, production setup, I/O and runtime variability; no capacity acceptance",
+    "reserve_fraction": 0.2,
+    "selection_decision": "HUMAN_REVIEW_REQUIRED",
+    "shap_seconds_500_plus_8_two_models": {
+      "1": 8.271399687799885,
+      "16": 109.4482559062026,
+      "4": 28.28118610960623
+    },
+    "strict_stability_pass_both": true
+  },
+  "approval_structural_only": true,
+  "failed_draft_evidence": "not located; independently unverified"
+}

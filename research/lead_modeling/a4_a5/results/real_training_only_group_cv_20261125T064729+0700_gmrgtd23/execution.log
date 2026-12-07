@@ -1,0 +1,18 @@
+Preflight passed: 177576 training rows, 162300 exact-X groups; 6 frozen fits.
+stratified fold 1/3 fitted on 118384 canonical training rows.
+stratified fold 2/3 fitted on 118384 canonical training rows.
+stratified fold 3/3 fitted on 118384 canonical training rows.
+group fold 1/3 fitted on 118383 canonical training rows.
+group fold 2/3 fitted on 118385 canonical training rows.
+group fold 3/3 fitted on 118384 canonical training rows.
+Training-only CV complete: /Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/results/real_training_only_group_cv_20261125T064729+0700_gmrgtd23
+    method  fold       ap  n_train  n_valid  train_groups  valid_groups  groups_cross_train_valid
+stratified     0 0.441151   118384    59192        110068         56509                      4277
+stratified     1 0.434766   118384    59192        110224         56430                      4354
+stratified     2 0.432905   118384    59192        110168         56379                      4247
+     group     0 0.434207   118383    59193        108188         54112                         0
+     group     1 0.436433   118385    59191        108196         54104                         0
+     group     2 0.436789   118384    59192        108216         54084                         0
+Mean AP stratified: 0.43627407837414806 std: 0.003531542888385987
+Mean AP grouped: 0.4358097385348875 std: 0.0011427147224448682
+Group minus stratified mean AP: -0.00046433983926053024

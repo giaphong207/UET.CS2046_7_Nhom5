@@ -1,0 +1,56 @@
+{
+  "accepted_execution_and_retry_policy": null,
+  "bootstrap": {
+    "attempts": 1000,
+    "comparisons": [
+      "B2_minus_B1",
+      "B3_minus_B1",
+      "A1_minus_B3",
+      "REDUCED_minus_A2",
+      "FINAL_minus_B3"
+    ],
+    "interval": "95_percentile_linear",
+    "seed": 42
+  },
+  "current_implementation_sha256": {
+    "a5_core.py": "1ffb7c914003d5227b16b5721144592d13ba2c247cbff74854e2a740960fb3ef",
+    "explanation_interfaces.py": "1ed9b9bb8f9ad0c0d13bc773211d0877aa2f8ccedfeebda84bcceb82c86e90e4",
+    "explanation_runner.py": "7c26c501e7047c878e3921a204483ce98e268b5b6feeaf48334ebaf98c0972ca",
+    "final_consumer.py": "3160127a35d707affad06c0240a71f0ea78feede95cb217cf812608c010258b6",
+    "independent_export_verify.py": "4131a3c63885f63296542cada286b3a973169ea561d9f310e3fd6666ae14d5e0",
+    "release_runner.py": "5cb15c82de95fdb3113d256a19c14eddd5b1a1e8c187b15fc8b407589d02b53b",
+    "validation_xai_registry_check.py": "196373d17f1e70c45c9a28561be6580756bf45641d736aea3962159f3120294a"
+  },
+  "current_release_notebook_sha256": "d5e502151a642b123ad88ad90dd8f0b4b3dda56f20f6b2f5e8413bebd2c7ea01",
+  "current_release_qa_source_sha256": "e6405a7c651f482bf31518b30fc6240c3a73e20f85c81726dc5e26464a00a3fe",
+  "current_release_transport_sha256": "61ad309049e8725e4999b10eba336e4a53f6e77cb540a4e99bcd81959f949dcc",
+  "environment_lock_sha256": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+  "execution_acceptance_sha256": null,
+  "full_release_qa_inventory_sha256": "ab88883dca2f45d30d446ccc7ad9c8af13904899dec1b64bba93c1315de4e2bd",
+  "full_release_qa_source_manifest_sha256": "ce0dc6bc590adae958621005aa3d5fc8b525de84edb18c2503a983be32898b41",
+  "human_authorization": null,
+  "instruction": "Tracking template only, not the exact authorization subject or an approval. After authentic accepted decision records and audited v2 subject-mode evidence exist, recompute and review the nested subject using release_runner.py subject. The validated adapter inventory hash is tracked here for review; the runtime subject binds its report hash.",
+  "known_input_identities": {
+    "archive_sha256": "a336e8c2760ab46b4beeae38b3a3beeb326190fa8aa42f02035b0e6202bc596d",
+    "authorization_sha256": "d9418da9548d2a82e1b15a3acc3676e8185552d8cef7e53ef3771e1cb7441b93",
+    "dataset_sha256": "19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0",
+    "m0_inventory_sha256": "986ca9c4268fe2ffad4630ab72f62cbed31491ba5f770909207240cd04170557",
+    "m0_report_sha256": "35cbba20d9a7617d07703ab5ee07e96964dbdd6f644f3ead4430b19c3bea3ea7",
+    "manifest_sha256": "9d38e3564886013479bc2ba6cf5578a564b95af3485ec5325f91ccaf72ab19c4",
+    "registry_sha256": "d6a3bcb5fad6b67cb57414aa37f4a290018fd3084359721bc044d1ba61bbe2eb",
+    "selection_lock_sha256": "24e897514905fab09af9be29b81df355dce2397f15fafa807232a8ffeb95201d",
+    "source_sha256": "2d60a11aa100ca2075227148675d1aff5de34e5e77e8a936e3208b96a605c067",
+    "split_sha256": "26f95eee418ae5510ce7e2f27369f02cf3385104dadb0b327715ef924c11bae3"
+  },
+  "protocol_sha256": "e98b23f99b316df472e2741b73f9cba4f279216e5cc9f57a7aeb3fb485b467c5",
+  "release_v2_notebook_audited_execution": "PENDING",
+  "schema_to_be_emitted": "A5_V4_FULL_RELEASE_SUBJECT_1",
+  "scope": "UNIFIED_A5_V4_FINAL",
+  "status": "PENDING_TEMPLATE_NOT_AUTHORIZATION",
+  "targeted_xai_inventory_sha256": "b3ae62f0452dbbc39228ef594eced80b86728dce182a8e237b9a2ba08560e8b6",
+  "team_acceptance_sha256": null,
+  "unified_contract_sha256": "78716e2a85246acc55a59f6923011b15eaa9832767d83b23fcedb7cc744811c4",
+  "validation_adapter_inventory_sha256_for_review": "7f938af21c2e05cfdfa0a99f40d6da43947d75c9ca7b2a86d9f59461b6afe9f8",
+  "validation_adapter_report_sha256": "d556339fe08abd3301474b7bcff3d0f0b9f69a7ee53fc62b39eeae14a4bd0229",
+  "xai_policy_sha256": "338d0bc400e3df477a85e3101eeaedf465f91b5cc79351e02bb96564b16b7886"
+}

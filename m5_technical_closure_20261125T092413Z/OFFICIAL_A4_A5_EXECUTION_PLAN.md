@@ -1,0 +1,29 @@
+**PREPARED ONLY — DO NOT EXECUTE. Scientific authorization is PENDING; current preflight is BLOCKED — PREFLIGHT INCOMPLETE.**
+
+The exact command arrays are preserved in `revised_export/evidence/native_plan.001.json` and `revised_export/exports_6e3e8610fcb6/runtime_manifest.json`. The strings below reproduce that run-bound plan. They point to the current PENDING source and cannot be used under the present authorization. No command below was executed by this audit.
+
+```bash
+/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/venv_frozen.268dff42/bin/python /kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/scripts/run_a4.py --data /kaggle/input/datasets/alexteboul/diabetes-health-indicators-dataset/diabetes_binary_health_indicators_BRFSS2015.csv --output-dir /kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/official/a4_v3_993961640a66 --trials 10 --cv 3 --shared-split-indices /kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5/shared_splits/shared_split_indices.npz --shared-split-manifest /kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5/shared_splits/shared_split_manifest.json
+```
+
+```bash
+/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/venv_frozen.268dff42/bin/python /kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/scripts/run_a5.py --data /kaggle/input/datasets/alexteboul/diabetes-health-indicators-dataset/diabetes_binary_health_indicators_BRFSS2015.csv --a4-dir /kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/official/a4_v3_993961640a66 --output-dir /kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/official/a5_v3_993961640a66 --bootstraps 1000 --shap --lime --shap-samples 500 --shap-background-samples 100
+```
+
+| Immutable planned path | Role |
+|---|---|
+| `/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/venv_frozen.268dff42` | Frozen venv launcher; retain the venv path rather than resolving its symlink. |
+| `/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/official/a4_v3_993961640a66` | A4 outputs for this plan, absent in the supplied export. |
+| `/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/official/a5_v3_993961640a66` | A5 outputs paired to that exact A4 directory, absent in the supplied export. |
+
+The recorded environment is `revised_export/evidence/official_runtime_environment.json`: `PYTHONHASHSEED=42`, `MPLBACKEND=Agg`, and run-private matplotlib/numba cache paths. Clear inherited Python home/path settings through the reviewed launcher policy. Preparation's capture guard refuses official commands; do not remove that guard or add execution to the preparation notebook. A future release needs a separately authorized execution context.
+
+1. Close and review the native identity/quotas checks and saved-version association; accept full-workload capacity and the explicit scientific/group scope. Retain the original blocked receipt.
+2. Obtain separate genuine training and held-out approvals. Current A4 needs both because it scores test after freezing selection; A5 consumes held-out labels/predictions and explanations. Review the exact execution source, its lineage and the unchanged native gate. No approval is inferred here.
+3. Package/rebind/revalidate the approved release source in a **new** immutable run directory. Changing authorization bytes changes scientific source identity; recompute source/archive/transport hashes and regenerate run-bound command arrays. Do not edit or reuse this archived preflight root as an approved source. Keep the validated environment/scientific rules unless a separate explicit review authorizes an environment change.
+4. Verify CSV/split bytes, full source, wheels/packages and gate before invocation. Require new A4/A5 directories and retained command stdout/stderr/timestamps; preserve all incomplete runs without overwriting. The driver refuses nonempty outputs, but the release wrapper must establish unique paths and avoid mixing results from separate attempts.
+5. Only after authorization/preflight, run the regenerated A4 array. Preserve config/runtime/source/version/test-exposure manifests, CV folds/search results, selector fold/full artifacts, A2 reference lock, model/feature/threshold selection, fitted models and `selection_lock.json` **before** test evaluation. Do not refit or revise choices based on test outcomes. A completed A4 is `RESEARCH_TEST_COMPLETE`; partial/QA runs cannot substitute for it.
+6. Validate the completed A4 manifest, integrity hashes, ordered original test IDs/labels, selected model/threshold and source/environment compatibility. Only under held-out approval invoke the regenerated A5 array linked to that exact A4. Keep 1,000 common attempted draws, the three locked pairs and SHAP/LIME budgets; do not enable C import or secondary pairs.
+7. Verify final manifests and all artifact bytes, then export through a new exclusive export directory. Keep provider metadata, resource/command logs, source/lock/split identities and selection lock together. Inventory relative regular-file paths, compute SHA256 for each, exclude circular inventory/self hashes, safely ZIP all indexed members plus the inventory, reopen and verify exact membership/CRC/SHA, and create an external checksum receipt. Independently verify downloads before using them as research evidence. Do not delete working/incomplete outputs to obtain space without separate permission.
+
+The native A4/A5 manifest schema, artifact validators and selection lock are authoritative. No extra training, protocol revision, environment installation, release-gate edit, resumption mechanism or official output is established by this plan. Capacity/interruption review precedes invocation. If any integrity or authorization check fails, retain the attempt and stop; do not bypass the check.

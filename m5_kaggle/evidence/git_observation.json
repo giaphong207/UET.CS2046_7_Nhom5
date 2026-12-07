@@ -1,0 +1,22 @@
+{
+  "branch": "fix/revert-pr5-main",
+  "head": "da30ab612fb4ade10602327824e8135babc8da13",
+  "local_main": "d3ca70d0f86d22a634c12bbf0a2d3d1201e18712",
+  "cached_origin_main": "0e39f5c2fbdb007393597e9585ccb7a279ea35b0",
+  "candidate_tree": "e5517d9bba83479174f7921e6cc84044a4e6d43f",
+  "worktree_status_before": "?? research/\n?? shared_splits/\n?? src/",
+  "candidate_commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+  "live_origin_main": null,
+  "live_origin_main_check": "BLOCKED_NETWORK_DNS_AND_APPROVAL_REVIEW_SERVICE_503",
+  "candidate_selection": "User-designated cached origin/Hưng PR #7 V3 merge; software source selection only",
+  "historical_reference_commit": "d3ca70d0f86d22a634c12bbf0a2d3d1201e18712",
+  "candidate_remote_ref": "refs/heads/Hưng",
+  "cached_source_ref": "origin/Hưng",
+  "cached_source_ref_head": "614ff78e25af65502bb20b995b003dcca922b75c",
+  "user_designated_candidate_commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+  "user_designated_date_local": "2026-11-25",
+  "selection_scope": "Source candidate only; no official A4/A5 execution authorization",
+  "exact_tracked_tree_matches_tested_PR5_reference": true,
+  "live_source_ref_head": null,
+  "live_remote_retry": "BLOCKED_APPROVAL_REVIEW_SERVICE_503_NOT_EXECUTED"
+}

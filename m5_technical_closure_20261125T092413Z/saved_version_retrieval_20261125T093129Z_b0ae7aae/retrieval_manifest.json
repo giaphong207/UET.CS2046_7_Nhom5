@@ -1,0 +1,39 @@
+{
+  "scope": "READ_ONLY_SAVED_VERSION_ASSOCIATION_INVESTIGATION",
+  "recorded_at_utc": "2026-11-25T09:31:29.095501+00:00",
+  "run_id": "m5_20261125T091211064585Z_6f36eed2d1a9",
+  "user_supplied_saved_version_global_id": 373881939,
+  "responses": {
+    "saved_version_page": {
+      "url": "https://www.kaggle.com/code/humanormalife/uet-diabetes-m5-clean-session-validation?scriptVersionId=373881939",
+      "started_at_utc": "2026-11-25T09:31:29.064380+00:00",
+      "authenticated": false,
+      "read_only": true,
+      "http_status": null,
+      "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "completed_at_utc": "2026-11-25T09:31:29.095185+00:00"
+    },
+    "notebook_page": {
+      "url": "https://www.kaggle.com/code/humanormalife/uet-diabetes-m5-clean-session-validation",
+      "started_at_utc": "2026-11-25T09:31:29.065061+00:00",
+      "authenticated": false,
+      "read_only": true,
+      "http_status": null,
+      "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "completed_at_utc": "2026-11-25T09:31:29.095120+00:00"
+    },
+    "version_pinned_script_download_candidate": {
+      "url": "https://www.kaggle.com/kernels/scriptcontent/373881939/download",
+      "started_at_utc": "2026-11-25T09:31:29.065364+00:00",
+      "authenticated": false,
+      "read_only": true,
+      "http_status": null,
+      "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "completed_at_utc": "2026-11-25T09:31:29.094974+00:00"
+    }
+  },
+  "version_run_relationship": "PENDING_INDEPENDENT_PROVIDER_EVIDENCE_REVIEW",
+  "provider_session_restart_independently_verified": false,
+  "scientific_release_status": "PENDING",
+  "official_execution_performed": false
+}

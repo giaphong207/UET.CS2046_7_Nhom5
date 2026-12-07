@@ -1,0 +1,28 @@
+{
+  "capacity_decision": "CAPACITY_DECISION_PENDING",
+  "lime_perturbations_up_to_total": 80000,
+  "lime_runtime": "UNMEASURED",
+  "models": [
+    "B3",
+    "A3-10"
+  ],
+  "per_model": {
+    "A3-10": {
+      "ordered_top10_equal_4_vs_16": true,
+      "top5_set_equal_4_vs_16": true
+    },
+    "B3": {
+      "ordered_top10_equal_4_vs_16": true,
+      "top5_set_equal_4_vs_16": true
+    }
+  },
+  "qualification": "sum of per-model worst-seed linear extrapolations; excludes LIME, production setup, I/O and runtime variability; no capacity acceptance",
+  "reserve_fraction": 0.2,
+  "selection_decision": "HUMAN_REVIEW_REQUIRED",
+  "shap_seconds_500_plus_8_two_models": {
+    "1": 8.271399687799885,
+    "16": 109.4482559062026,
+    "4": 28.28118610960623
+  },
+  "strict_stability_pass_both": true
+}

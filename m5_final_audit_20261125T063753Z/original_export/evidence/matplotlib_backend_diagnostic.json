@@ -1,0 +1,7 @@
+{
+  "previous_backend": "module://matplotlib_inline.backend_inline",
+  "configured_backend": "Agg",
+  "returncode": 0,
+  "stdout": "Matplotlib: 3.11.2\nBackend: Agg\nSHAP: 0.54.1\nPASS: Matplotlib rendering\nPASS: SHAP import\nPASS: All research imports\n",
+  "stderr": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'\n"
+}

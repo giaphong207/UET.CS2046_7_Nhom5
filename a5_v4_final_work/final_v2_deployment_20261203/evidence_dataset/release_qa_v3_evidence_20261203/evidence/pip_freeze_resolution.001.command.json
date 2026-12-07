@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/kaggle/working/m5_20261203T100609578760Z_4a6a4d627cf0/venv_resolution.12d9b726/bin/python",
+    "-I",
+    "-B",
+    "-m",
+    "pip",
+    "freeze",
+    "--all"
+  ],
+  "returncode": 0,
+  "stdout": "attrs==26.1.0\ncloudpickle==3.1.3\ncontourpy==1.4.0\ncycler==0.12.1\nfastjsonschema==2.22.3\nfonttools==4.68.0\nImageIO==2.38.2\niniconfig==2.3.1\njoblib==1.6.0\njsonschema==4.26.0\njsonschema-specifications==2025.9.1\njupyter_core==5.9.1\nkiwisolver==1.5.1\nlazy-loader==0.6\nlime==0.2.0.1\nmatplotlib==3.11.2\nnarwhals==2.29.0\nnbformat==5.11.1\nnetworkx==3.7\nnumpy==2.4.6\nnvidia-nccl-cu12==2.32.6\npackaging==26.3\npandas==2.3.3\npillow==13.0.0\npip==26.3\nplatformdirs==4.14.8\npluggy==1.7.0\nPygments==2.21.0\npyparsing==3.3.3\npytest==9.2.0\npython-dateutil==4.0.0\npytz==2026.6\nPyYAML==6.0.3\nreferencing==0.37.0\nrpds-py==2026.9.1\nscikit-image==0.26.0\nscikit-learn==1.9.1\nscipy==1.17.1\nsetuptools==84.2.1\nshap==0.54.1\nslicer==0.0.8\nthreadpoolctl==3.8.0\ntifffile==2026.11.16\ntqdm==4.70.1\ntraitlets==5.16.1\ntzdata==2026.6\n# Editable install with no version control (uet-diabetes-research==0.3.0)\n-e /kaggle/working/m5_20261203T100609578760Z_4a6a4d627cf0/UET.CS2046_7_Nhom5\nwheel==0.48.0\nxgboost==3.2.0\n",
+  "stderr": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'\n",
+  "started_at_utc": "2026-12-03T10:09:52.187655+00:00",
+  "completed_at_utc": "2026-12-03T10:09:52.645117+00:00",
+  "elapsed_seconds": 0.45746366399998806,
+  "working_directory": "/kaggle/working/m5_20261203T100609578760Z_4a6a4d627cf0",
+  "evidence_path": "evidence/pip_freeze_resolution.001.command.json"
+}

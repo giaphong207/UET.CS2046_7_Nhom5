@@ -1,0 +1,76 @@
+{
+  "status": "BLOCKED — PREFLIGHT INCOMPLETE",
+  "scope": "PREFLIGHT_ONLY",
+  "run_id": "m5_20261125T091211064585Z_6f36eed2d1a9",
+  "checks": {
+    "user_designated_source_bound": true,
+    "complete_root_source": true,
+    "live_origin_main_verified": true,
+    "pinned_origin_Hung_ref_matches_canonical": true,
+    "base64_source_and_wheel_transport_verified": true,
+    "audited_python_and_package_profile_exact": true,
+    "environment_versions_imports_requirements": true,
+    "offline_hashed_environment_replay": true,
+    "pip_check": true,
+    "canonical_dataset_and_exact_shared_split": true,
+    "canonical_verifier_cli": true,
+    "native_authorization_gate_inspected_and_enforced": true,
+    "synthetic_actual_XGBoost_sklearn_SHAP_LIME": true,
+    "regression_295_passed": true,
+    "source_compileall": true,
+    "source_dataset_gate_unchanged": true,
+    "environment_unchanged": true,
+    "lock_and_wheelhouse_unchanged": true,
+    "target_runtime_resources_recorded": true,
+    "kaggle_session_identity_recorded": false,
+    "kaggle_session_quotas_recorded": false,
+    "official_commands_prepared_only": true,
+    "all_preparation_steps_successful": true,
+    "artifact_export_integrity": true
+  },
+  "preflight_blockers": [
+    "kaggle_session_identity_recorded",
+    "kaggle_session_quotas_recorded"
+  ],
+  "source_commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+  "source_tree": "e5517d9bba83479174f7921e6cc84044a4e6d43f",
+  "source_archive_sha256": "1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd",
+  "hashed_environment_lock_sha256": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+  "dataset_sha256": "19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0",
+  "split_archive_sha256": "26f95eee418ae5510ce7e2f27369f02cf3385104dadb0b327715ef924c11bae3",
+  "scientific_release_status": {
+    "status": "PENDING",
+    "reason": "No authorization for official full-dataset A4 training or held-out scoring; primary selector implementation is ready subject to synthetic validation"
+  },
+  "official_execution_authorized": false,
+  "official_a4_or_a5_executed": false,
+  "official_experiment_success_established": false,
+  "full_data_runtime_and_official_explanations_established": false,
+  "native_artifact_paths": {
+    "source": "evidence/native_source.001.json",
+    "environment": "evidence/native_environment.001.json",
+    "gate": "evidence/native_gate.001.json",
+    "dataset": "evidence/native_dataset.001.json",
+    "compatibility": "evidence/native_compatibility.001.json",
+    "plan": "evidence/native_plan.001.json",
+    "source_final": "evidence/native_source_final.001.json"
+  },
+  "resource_evidence_path": "evidence/M5_CELL13_RESOURCE_EVIDENCE.001.json",
+  "kaggle_context": {
+    "notebook_version_url": null,
+    "session_identifier": null,
+    "image_identifier": null,
+    "session_time_limit_seconds": null,
+    "output_quota_bytes": null
+  },
+  "run_version_relationship_requires_external_review": true,
+  "full_run_capacity_review": "PENDING; measurements and recorded limits do not establish full-workload feasibility",
+  "next_step": "Review actual clean Kaggle evidence and missing metadata; obtain separate scientific release approval. No official commands are executed here.",
+  "export": {
+    "archive": "m5_20261125T091211064585Z_6f36eed2d1a9_preflight_export.zip",
+    "sha256": "e2614cbddcca9a3d4ff51fed5baa1e2acdbda9b77b3982a36ea6aa6b085040a7",
+    "bytes": 600845168,
+    "artifact_inventory_sha256": "ad795db39bcd9d9fb75992ca8cbd6ca09a87b947f42fcafeb706977c74a42973",
+    "members": 138
+  }
+}

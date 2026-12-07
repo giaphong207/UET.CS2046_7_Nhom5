@@ -1,0 +1,21 @@
+{
+  "scope": "READ_ONLY_PROVIDER_METADATA_RECHECK_NOT_EXECUTED",
+  "attempt_date_local": "2026-11-25",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "requested_command": [
+    "python3",
+    "-B",
+    "m5_final_audit_20261125T063753Z/recheck_provider_metadata.py"
+  ],
+  "requested_sandbox_permissions": "require_escalated",
+  "action": "Read current public GitHub main/Hưng refs and the supplied Kaggle notebook/saved-version pages; record responses only in the audit directory",
+  "outcome": "AUTOMATIC_APPROVAL_REVIEW_SERVICE_FAILURE",
+  "executed": false,
+  "http_status": 503,
+  "review_error": "Automatic approval review failed: unexpected status 503 Service Unavailable: 当前分组 default 下对于模型 gpt-5.6-luna 无可用渠道 (request id: 20261125163746656276610p29wztbyNs7hR), url: https://agentrouter.org/v1/responses",
+  "interpretation": "Approval review could not be completed. This is an infrastructure failure, not a determination that the action is unsafe. No escalation or approval check was bypassed.",
+  "fresh_external_ref_verification_established": false,
+  "version_run_relationship": "NOT_INDEPENDENTLY_VERIFIED",
+  "scientific_release_status": "PENDING",
+  "official_execution_performed": false
+}

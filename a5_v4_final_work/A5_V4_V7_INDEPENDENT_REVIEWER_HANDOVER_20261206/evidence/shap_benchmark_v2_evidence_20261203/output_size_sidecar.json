@@ -1,0 +1,5 @@
+{
+  "complete_output_bytes": 4369627,
+  "inventory_sha256": "a4dd892b34805d80422c4c5596bc33da084cd2b6ca5e4be7cb02d7ff67468d49",
+  "note": "Measured after completion; this sidecar is outside the inventoried output to avoid a cycle."
+}

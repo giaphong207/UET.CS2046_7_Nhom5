@@ -1,0 +1,34 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /kaggle/working/m5_20261203T091059434676Z_ca3c04f4c97d/venv_frozen.f19386ef/bin/python
+cachedir: .pytest_cache
+rootdir: /kaggle/working/m5_20261203T091059434676Z_ca3c04f4c97d/qa_source
+plugins: platformdirs-4.14.8
+collecting ... collected 22 items
+
+tests/test_core.py::test_metrics_confusion PASSED                        [  4%]
+tests/test_core.py::test_zero_denominators PASSED                        [  9%]
+tests/test_core.py::test_invalid_rows[y0-p0-ids0] PASSED                 [ 13%]
+tests/test_core.py::test_invalid_rows[y1-p1-ids1] PASSED                 [ 18%]
+tests/test_core.py::test_invalid_rows[y2-p2-ids2] PASSED                 [ 22%]
+tests/test_core.py::test_invalid_rows[y3-p3-ids3] PASSED                 [ 27%]
+tests/test_core.py::test_invalid_rows[y4-p4-ids4] PASSED                 [ 31%]
+tests/test_core.py::test_bootstrap_determinism_and_alias PASSED          [ 36%]
+tests/test_core.py::test_release_missing PASSED                          [ 40%]
+tests/test_core.py::test_release_invalid PASSED                          [ 45%]
+tests/test_core.py::test_release_scaffold_cannot_be_bypassed PASSED      [ 50%]
+tests/test_xai.py::TestXAI::test_cases_and_empty PASSED                  [ 54%]
+tests/test_xai.py::TestXAI::test_class_and_probability PASSED            [ 59%]
+tests/test_xai.py::TestXAI::test_feature_types PASSED                    [ 63%]
+tests/test_xai.py::TestXAI::test_final_adapter PASSED                    [ 68%]
+tests/test_xai.py::TestXAI::test_lime_real_synthetic_reproducibility_and_plots PASSED [ 72%]
+tests/test_xai.py::TestXAI::test_policy_gate_and_loader_block PASSED     [ 77%]
+tests/test_xai.py::TestXAI::test_reduced_adapter_and_pipeline PASSED     [ 81%]
+tests/test_xai.py::TestXAI::test_samples PASSED                          [ 86%]
+tests/test_xai.py::TestXAI::test_shap_real_synthetic_plots PASSED        [ 90%]
+tests/test_xai.py::TestXAI::test_shap_shapes_additivity PASSED           [ 95%]
+tests/test_xai.py::TestXAI::test_xai_failure_no_complete_manifest PASSED [100%]
+
+- generated xml file: /kaggle/working/m5_20261203T091059434676Z_ca3c04f4c97d/xai_qa_junit.xml -
+============================= 22 passed in 14.23s ==============================

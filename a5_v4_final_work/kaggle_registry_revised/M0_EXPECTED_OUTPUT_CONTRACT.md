@@ -1,0 +1,5 @@
+# M0 output contract
+
+A successful notebook creates a unique `/kaggle/working/m5_<UTC>_<random>/m0_output/`. It contains `registry_verification_report.json`, `m0_synthetic_tests.log`, `m0_registry_verification.log`, M5 `evidence/` and environment metadata including pip inspect/freeze, plus `SHA256SUMS`. The inventory covers every other output file, and its SHA256 is printed separately. Original inputs and decoded archive are outside `m0_output`. Retain the complete run directory/logs on failure; the success output directory is generated only after successful replay.
+
+The registry report records all source/data/lock/registry identities, environment, validation row count, per-model maximum absolute prediction error, exact and tolerance equality, searched/applied thresholds, feature sets and the non-held-out scope. It is not FINAL approval. The numerical tolerance remains pending team acceptance. Capture actual saved-version URL/ID and actual available Kaggle metadata separately; never invent missing fields. Independently verify the inventory, execution logs and report before calling M0 passed.
