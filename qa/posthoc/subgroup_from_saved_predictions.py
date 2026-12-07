@@ -34,4 +34,3 @@ with np.load(pred,allow_pickle=False) as p, np.load(split,allow_pickle=False) as
  if a.output.exists():raise FileExistsError(a.output)
  pd.DataFrame(rows).to_csv(a.output,index=False)
  print('Saved:',a.output,'| No fit or inference; Age and Sex are dataset codes.')
- 
