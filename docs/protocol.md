@@ -1,7 +1,7 @@
 # Protocol thực nghiệm V4.0 – Phân loại đái tháo đường trên BRFSS 2015
 
 **Nhóm 5 – UET.CS2046_7 – Research Track**
-**Trạng thái:** BẢN NHÁP ĐỂ NHÓM KÝ DUYỆT (2/12/2026). Các mục đánh dấu **[CHỜ CHỐT]** là đề xuất của QA, chưa phải quyết định của nhóm.
+**Trạng thái:** BẢN NHÁP ĐỂ NHÓM KÝ DUYỆT (2/12/2026; cập nhật 7/12/2026 theo lượt test exploratory 6/12). Các mục đánh dấu **[CHỜ CHỐT]** là đề xuất của QA, chưa phải quyết định của nhóm.
 **Người soạn:** D (QA). **Nguồn dựa vào:** gói A4 V4 DEV (A, 29–30/11), audit hậu kiểm của A (1/12), pipeline B (mã 2026-11-25.3, DEV 27/11), baseline C, kết quả kiểm chéo của D.
 
 > Tài liệu này thay thế protocol v1.0. Khi mâu thuẫn với các tài liệu cũ (protocol v1.0, V4 của C, biên bản kickoff), tài liệu này thắng. Mọi con số trong mục 10 là kết quả **validation** của giai đoạn DEV, không phải kết quả cuối.
@@ -22,7 +22,7 @@
 | SHA-256 (toàn file) | `19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0` |
 | Kích thước | 253.680 dòng × 22 cột (1 nhãn + 21 đặc trưng), 22.738.154 byte |
 | Lớp dương | 35.346 dòng (13,9333%) |
-| Dòng trùng toàn bộ | 24.206 dòng, **giữ nguyên**, không xóa, không bỏ phiếu đa số |
+| Dòng trùng toàn bộ | 24.206 dòng (trùng cả 22 cột), **giữ nguyên**, không xóa, không bỏ phiếu đa số. Khác "25.772 bản sao" trong báo cáo của B (vector đặc trưng trùng, không xét nhãn) |
 
 **Ý nghĩa nhãn (đã kiểm bằng crosstab hai CSV, ngày 26/11):**
 
@@ -41,7 +41,8 @@ Nhãn dương = **chỉ đái tháo đường**. Tiền đái tháo đường th
 - Kho chuẩn: `shared_split_indices.npz`, SHA-256 `26f95eee418ae5510ce7e2f27369f02cf3385104dadb0b327715ef924c11bae3`.
 - Hash mảng (sha256 của byte int64 little-endian): train `5ea5ac1d…`, validation `56cb4605…`, test `d9f14036…`.
 - Chỉ số của B (`idx_*.npy`) trùng từng phần tử với kho chuẩn. Mọi thành viên đọc đúng kho này, không tự chia lại.
-- Test chỉ dùng cho giai đoạn FINAL (mục 8). Giai đoạn DEV không được dự đoán hay chấm điểm trên test.
+- Test dành cho giai đoạn FINAL (mục 8). Giai đoạn DEV không được dự đoán hay chấm điểm trên test.
+- **Test đã lộ** (xem mục 8, bước 4a): gói cũ của B (LightGBM) đã chấm test trước, rồi lượt exploratory của A ngày 6/12. Không dùng cách ghi "test chưa từng nhìn".
 
 ## 4. Môi trường tái lập
 
@@ -91,16 +92,17 @@ Lưu ý khi so sánh với B: A1 của B dùng trọng số mẫu (`sample_weigh
 1. **DEV** (train + validation): tinh chỉnh, huấn luyện, chọn ngưỡng, chọn FINAL/REDUCED. Không chạm test. Kết quả được khóa bằng `manifest.json` và `selection_lock.json` (hash từng file).
 2. **Phê duyệt DEV**: file `A4_DEV_AUTHORIZATION.json` gắn với đúng nguồn, dữ liệu, split và môi trường. Sửa một byte nguồn là phải duyệt lại.
 3. **QA độc lập**: D chạy `qa/qa_a_dev.py` trên thư mục kết quả DEV và ghi báo cáo.
-4. **FINAL** (test, **đúng một lần**): chấm test các mô hình đã khóa, bootstrap, giải thích mô hình. Cần phê duyệt riêng; trạng thái hiện tại **PENDING**.
-5. Không dùng kết quả test để chọn hay sửa lại bất cứ thứ gì. Nếu phải chạy lại test, ghi lý do trong báo cáo.
+4. **FINAL** (test): chấm test các mô hình đã khóa, bootstrap, giải thích mô hình. Cần phê duyệt riêng; file reviewer hiện **PENDING**.
+   - **4a. Lượt exploratory 06/12/2026**: A đã chạy test, run `m5_20261206T151904191668Z_4165fb65493b`, phạm vi `EXPLORATORY_NOT_INDEPENDENTLY_APPROVED`, quản trị `TEAM_PERMISSION_ONLY_NOT_INDEPENDENT_REVIEW`. D cho phép bằng lời; lời cho phép không nằm trong file bằng chứng nào, file reviewer giữ PENDING, không ký lùi ngày. Trước đó gói Kaggle cũ của B (LightGBM) cũng đã chấm cùng 38.052 chỉ số test. Do đó số test là kết quả báo cáo có ghi chú, không phải ước lượng độc lập.
+5. Không dùng kết quả test để chọn hay sửa lại bất cứ thứ gì. Nếu phải chạy lại test, ghi lý do trong báo cáo. Phân tích theo nhóm (giới, tuổi) là mô tả sau khi test đã lộ.
 
 ## 9. Giai đoạn FINAL: nội dung phải làm
 
-- Chấm test một lần cho: B0, B1, B2, B3, A1, A2, REDUCED (A3-10), FINAL.
-- **Bootstrap ghép cặp** 1.000 lần, cùng các dòng test, seed 42, khoảng 95% theo percentile, bỏ và ghi log các lần lấy mẫu chỉ có một lớp. Năm cặp: **B2 − B1, B3 − B1, A1 − B3, REDUCED − A2, FINAL − B3**. Hai alias cùng mô hình phải cho hiệu đúng bằng 0.
+- Chấm test cho: B0, B1, B2, B3, A1, A2, REDUCED (A3-10), FINAL.
+- **Bootstrap ghép cặp** 1.000 lần, cùng các dòng test, seed 42, khoảng 95% theo percentile, bỏ và ghi log các lần lấy mẫu chỉ có một lớp. Năm cặp AP: **B2 − B1, B3 − B1, A1 − B3, REDUCED − A2, FINAL − B3**; ba cặp F2: **A1 − B3 (ngưỡng 0,5), A2 − A1, REDUCED − A2**. Hai alias cùng mô hình phải cho hiệu đúng bằng 0.
 - Giải thích: **permutation SHAP** trên 500 dòng với 100 dòng nền (không phải TreeSHAP), LIME 1.000 mẫu; xếp hạng gain chỉ là liên hệ mô hình, không phải nhân quả.
 - Phân tích lỗi: ca FN/FP cực trị, kết quả theo nhóm tuổi và giới (kèm số mẫu).
-- Trạng thái: mã giai đoạn FINAL cho registry V4 **chưa được viết** (bản V3 cũ không đọc registry V4). **[CHỜ CHỐT]** người viết và hạn (mục 11).
+- Trạng thái: lượt exploratory 6/12 của A đã có metrics, bootstrap, SHAP, LIME (kết quả trong gói A, chưa được reviewer độc lập ký). Lượt FINAL chính thức vẫn **PENDING**. **[CHỜ CHỐT]** người viết, người duyệt và hạn (mục 12).
 
 ## 10. Kết quả DEV tham chiếu (validation, 38.052 dòng, 5.302 dương)
 
@@ -121,21 +123,22 @@ Nguồn: chạy DEV của A ngày 30/11 (Kaggle, Interactive, 10 phút 38 giây)
 Nhận xét đã được audit xác nhận:
 - Trọng số lớp **không** tăng AP (A1 thấp hơn B3 0,0010); nó đổi cán cân FN/FP ở ngưỡng 0,5 (recall 0,164 → 0,792, precision 0,561 → 0,303).
 - Ngưỡng F2 nâng F2 của B3 từ 0,191 (ngưỡng 0,5) lên 0,603. Đây là so sánh trong mẫu trên validation, không phải ước lượng hiệu quả test.
-- Rút gọn xuống 10 biến mất 0,0026 AP (khoảng 0,61%), bỏ 11/21 biến. 10 biến: HighBP, HighChol, CholCheck, BMI, HeartDiseaseorAttack, HvyAlcoholConsump, GenHlth, DiffWalk, Sex, Age. Tập này trùng tập 10 biến của B4.
-- Các mô hình cách nhau rất ít về AP; **chưa có kiểm định thống kê** vì bootstrap trên test chưa chạy. Không viết "tốt hơn có ý nghĩa".
+- Rút gọn xuống 10 biến mất 0,0026 AP (khoảng 0,61%), bỏ 11/21 biến. 10 biến: HighBP, HighChol, CholCheck, BMI, HeartDiseaseorAttack, HvyAlcoholConsump, GenHlth, DiffWalk, Sex, Age. Tập này trùng tập 10 biến của B4 (`b4_locked_config.json`, mã 2026-11-25.3; D so từng tên, trùng 10/10).
+- Các mô hình cách nhau rất ít về AP trên validation. Bootstrap ghép cặp của lượt exploratory 6/12 (test đã lộ) cho: B2−B1 +0,0265, B3−B1 +0,0314, A1−B3 −0,0015 (khoảng tin cậy chứa 0), REDUCED−A2 −0,0035 (khoảng tin cậy không chứa 0). Chỉ nói "khác biệt" khi khoảng tin cậy không chứa 0, và ghi rõ test đã lộ; không viết "tốt hơn có ý nghĩa" cho cặp có khoảng chứa 0.
 - Chọn biến bằng CV dùng lại các fold của B3 nên chỉ là CV có điều kiện, không phải nested CV.
 
 
 ## 11. Hạn chế phải nêu trong báo cáo
 
 1. Dữ liệu khảo sát cắt ngang, tự báo cáo; nhãn không có thời điểm khởi phát.
-2. Test là holdout nội bộ của cùng một khảo sát, không phải kiểm định ngoài.
+2. Test là holdout nội bộ của cùng một khảo sát, không phải kiểm định ngoài, và đã lộ (xem hạn chế 9).
 3. Kết quả validation đã được dùng để chọn ngưỡng và mô hình, nên không phải ước lượng không chệch.
 4. 24.206 dòng trùng toàn bộ được giữ; một số vector đặc trưng trùng nhau xuất hiện ở nhiều tập (train/val 3.784, train/test 3.689, val/test 1.408 vector). Độ nhạy theo nhóm vector trên train: AP chênh −0,0005 đến −0,001, kết luận không nhạy.
 5. Kết quả chỉ trên XGBoost/RF/Logistic với 21 biến; không tuyên bố tổng quát hóa.
-6. Run DEV là Interactive, chưa có log nhà cung cấp; chưa có run Save & Run All (xem mục 11).
+6. Run DEV là Interactive, chưa có log nhà cung cấp; chưa có run Save & Run All (xem mục 8 và 12).
 7. SHAP ở đây là permutation SHAP; tầm quan trọng không có nghĩa nhân quả.
 8. Baseline Xie (SMOTE, MLP…) của C chỉ là phụ lục; vấn đề SMOTE vs SMOTENC vẫn mở.
+9. Test đã lộ nhiều lần (gói LightGBM của B, rồi lượt exploratory 6/12 của A); lời cho phép bằng miệng chưa có bằng chứng ghi lại; metadata permission của A còn lệch (3 giá trị SHA, `granted_at_utc` null). Số test chỉ mang tính mô tả.
 
 ## 12. Vai trò và kiểm tra QA
 
@@ -147,4 +150,4 @@ Nhận xét đã được audit xác nhận:
 | Cross-check B, C | D | `qa/qa_baseline.py`, `check_dev_run.py` của B |
 | Nhật ký AI (SP3) | cả nhóm, D tổng hợp | theo mẫu đề bài Mục II.2.2, 11 trường |
 
-Test của công cụ QA: `python -m pytest qa -q` (51 test, dữ liệu tổng hợp). Chưa chạy trên kết quả DEV thật.
+Test của công cụ QA: `python -m pytest qa -q` (51 test, dữ liệu tổng hợp). `qa/qa_a_dev.py` đã chạy trên kết quả DEV thật: 76 PASS, 2 WARN, 0 FAIL, 28 INFO (`docs/qa_a_dev_report.json`).
