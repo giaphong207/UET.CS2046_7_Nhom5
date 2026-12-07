@@ -1,0 +1,10 @@
+{
+  "status": "FAIL",
+  "scope": "M5_PREPARATION_SAFETY_AND_INTEGRITY_ONLY",
+  "tests": 9,
+  "failures": 0,
+  "errors": 1,
+  "candidate_commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+  "official_a4_or_a5_executed": false,
+  "actual_Kaggle_or_official_XAI_success_established": false
+}

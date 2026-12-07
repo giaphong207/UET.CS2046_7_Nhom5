@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "LOCAL_WORKSPACE_PRESERVATION_ONLY",
+  "checked_at_utc": "2026-11-25T04:45:04.103954+00:00",
+  "protected_existing_files": 38,
+  "mismatches": [],
+  "git_state": {
+    "branch": "fix/revert-pr5-main",
+    "head": "da30ab612fb4ade10602327824e8135babc8da13",
+    "local_main": "d3ca70d0f86d22a634c12bbf0a2d3d1201e18712",
+    "cached_origin_main": "0e39f5c2fbdb007393597e9585ccb7a279ea35b0",
+    "cached_source_ref_head": "614ff78e25af65502bb20b995b003dcca922b75c"
+  },
+  "observed_refs_branch_and_HEAD_unchanged": true,
+  "staging_unchanged_and_empty": true,
+  "worktree_changes_limited_to_m5_preparation": true,
+  "git_status_after": "?? m5_kaggle/\n?? research/\n?? shared_splits/\n?? src/",
+  "commit_push_or_merge_performed": false,
+  "official_a4_or_a5_executed": false
+}

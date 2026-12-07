@@ -1,0 +1,7 @@
+{
+  "source": "/kaggle/input/CHANGE_ME/A5_V4_SHAP_Validation_Benchmark_v1_Source.zip.base64.txt",
+  "m0_input": "/kaggle/input/CHANGE_ME/A5_V4_M0_Kaggle_Input_Bundle.zip.base64.txt",
+  "data": "/kaggle/input/CHANGE_ME/diabetes_binary_health_indicators_BRFSS2015.csv",
+  "approval": "/kaggle/input/CHANGE_ME/authentic_benchmark_approval.json",
+  "models": ["B3"]
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "A5_V4_MANUAL_AUTHORIZATION_6",
+  "status": "PENDING",
+  "subject": null,
+  "subject_sha256": null,
+  "governance_amendment_accepted": false,
+  "scientific_protocol_accepted": false,
+  "qa_accepted": false,
+  "capacity_accepted": false,
+  "smoke_waiver_accepted": false,
+  "provenance_exceptions_accepted": false,
+  "reviewer": null,
+  "operator": null,
+  "reference": null,
+  "custody": null,
+  "access_restrictions": null,
+  "qa_evidence_sha256": null,
+  "capacity_evidence_sha256": null,
+  "approved_at_utc": null,
+  "capacity": {
+    "provider_evidence_reference": null,
+    "time_seconds": {
+      "verified_limit": null,
+      "upper_estimate": null
+    },
+    "memory_bytes": {
+      "verified_limit": null,
+      "upper_estimate": null
+    },
+    "storage_bytes": {
+      "verified_limit": null,
+      "upper_estimate": null
+    },
+    "output_bytes": {
+      "verified_limit": null,
+      "upper_estimate": null
+    }
+  }
+}

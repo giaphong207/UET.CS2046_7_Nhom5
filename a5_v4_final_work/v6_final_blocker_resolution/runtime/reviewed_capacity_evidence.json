@@ -1,0 +1,65 @@
+{
+  "schema": "A5_V4_V6_CAPACITY_ESTIMATE_1",
+  "status": "CAPACITY_NOT_APPROVED",
+  "scope": "illustrative scenario; not an upper bound",
+  "observations_seconds": {
+    "environment_setup": 160.550943643,
+    "synthetic_workflow_including_internal_verification": 31.491026537,
+    "elapsed_before_internal_verification": 22.076186871,
+    "synthetic_inference": 0.003527591,
+    "bootstrap_and_two_metrics": 9.292585522,
+    "metrics_serialization": 0.165823456,
+    "shap_final": 5.467305242,
+    "shap_reduced": 3.31572064,
+    "lime_final": 0.223738005,
+    "lime_reduced": 0.208456502,
+    "plot_generation": 3.151690755,
+    "separate_verification": "UNKNOWN",
+    "archive_export": 0.192442526,
+    "session_total": 271.406956338
+  },
+  "observations_bytes": {
+    "cgroup_peak": 8665726976,
+    "cgroup_max_observed": 32212254720,
+    "disk_free_end": 17838256128,
+    "synthetic_output": 1528534,
+    "archive": 2470878,
+    "process_maxrss_platform_units": 306220
+  },
+  "real_model_evidence": {
+    "shap_four_perm_linear_508_rows_seconds": 28.28118610960623,
+    "lime_16_cases_worker_seconds": 21.339182485,
+    "lime_worker_peak_rss_bytes": [
+      608952320,
+      576380928
+    ]
+  },
+  "scenario_formula": "160.551 + 9.293*(N/530) + 28.281 + 21.339 + 3.312 + U seconds; multiply measured variable terms by 2 as sensitivity; N and U include actual held-out count, load/inference, separate verification/export and variability",
+  "scenario_limitation": "bootstrap includes sorting and does not have proven linear scaling; U unbounded, 2x is an illustration not confidence interval or ceiling",
+  "provider_limits": {
+    "session_time": "UNKNOWN",
+    "provider_memory": "UNKNOWN",
+    "output_quota": "UNKNOWN"
+  },
+  "reserve_rule": "production projected peak <= 0.8 * every applicable verified limit; no approval on synthetic peak alone",
+  "retry_feasibility": "UNKNOWN",
+  "held_out_row_count_from_split_array_header": 38052,
+  "scenario_numeric": {
+    "bootstrap_and_two_metrics_linear_scaled_seconds": 667.1725741191395,
+    "fixed_plus_scaled_before_unknown_overhead_seconds": 880.6555333567458,
+    "two_times_variable_sensitivity_before_unknown_overhead_seconds": 1600.7601230704915,
+    "unknown_overhead_seconds": "UNKNOWN"
+  },
+  "subject_sha256": "12ad7711870e277488246386c15fdda4ba2483a96490bc796d2ca9f1ce96e576",
+  "subject_only_observations": {
+    "environment_setup_seconds": 135.997284185,
+    "session_wall_seconds": 140.454661911,
+    "post_setup_elapsed_including_subject_preparation_and_notebook_overhead_seconds": 4.457377725999976,
+    "cgroup_peak_setup_snapshot_bytes": 8707678208,
+    "cgroup_max_observed_bytes": 32212254720,
+    "working_disk_free_setup_snapshot_bytes": 17799942144,
+    "setup_snapshot_stage": "during M5 resource collection; not a final session peak",
+    "provider_limits": "UNKNOWN"
+  },
+  "subject_only_archive_sha256": "bc9561a9add0b8c71f77af695391a22d2dc4504eca563c75ddfffc6ce677d3c2"
+}

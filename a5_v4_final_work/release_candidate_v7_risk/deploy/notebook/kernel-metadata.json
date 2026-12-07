@@ -1,0 +1,24 @@
+{
+  "id": "humanormalife/a5-v4-v7-final",
+  "title": "A5 V4 successor v7 FINAL",
+  "code_file": "A5_V4_Official_FINAL_Kaggle.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "humanormalife/a5-v4-v7-runtime",
+    "humanormalife/a5-v4-v7-source",
+    "alexteboul/diabetes-health-indicators-dataset",
+    "humanormalife/uet-diabetes-a5-v4-m0-byte-preserved",
+    "humanormalife/uet-diabetes-v3-m5-revised"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

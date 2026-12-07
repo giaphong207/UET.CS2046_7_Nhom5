@@ -1,0 +1,15 @@
+{
+  "files": {
+    "BENCHMARK_APPROVAL_TEMPLATE.json": "69480e21733166adb3bf18a698f27eb88eb9cb967db9396ff3949e23ba4a9b20",
+    "benchmark_metrics.py": "e728006adbcb3505ebc45db1a9b5d371c5f64442b7dd5672b2760fd028324487",
+    "benchmark_protocol.json": "ff00a079b335a3f95d0c4483eea9b192834f958dea30f06c03b926781bb163a6",
+    "benchmark_resources.py": "c1f2b608a29a573d091ec0902959ea57900c990802a05c4d8bbc93a29727149c",
+    "benchmark_runner.py": "a8134ce7752a2c30f6f5fa44fa682b649f812dc661d806eeede0d838507147ca",
+    "benchmark_transport.py": "5ddf89d9fbc4c36c4d494b963e1c2085dab516a3ae6695b876485c160d3b32d9",
+    "benchmark_verify.py": "d91fcadada5c31bc2fc40ec37292fc1c94849c605e6f2b21bd2aeb4a7dd75a65",
+    "explanation_interfaces.py": "1ed9b9bb8f9ad0c0d13bc773211d0877aa2f8ccedfeebda84bcceb82c86e90e4",
+    "registry_contract.py": "40e9e338a42d4fd6ba679345c0ed22c23dabf03813d5039852aedee11ab3f333",
+    "verify_inputs.py": "8cfdca9169b0739b27f703062ba28da5dcf5878b5695e93290b280a807e33964"
+  },
+  "schema": "A5_V4_SHAP_BENCHMARK_SOURCE_2"
+}

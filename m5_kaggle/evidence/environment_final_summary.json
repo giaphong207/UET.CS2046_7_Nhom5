@@ -1,0 +1,43 @@
+{
+  "scope": "LOCAL_ENVIRONMENT_VERIFICATION_ONLY",
+  "status": "BLOCKED",
+  "returncode": 2,
+  "helper_sha256": "1f44bea5d57f9087ba34b5f9327b0e6b1ab3dfa131e972c4fb68bfec3974407a",
+  "failed_checks": [
+    {
+      "check": "import:shap",
+      "status": "FAIL",
+      "error_type": "ModuleNotFoundError",
+      "error": "No module named 'shap'"
+    },
+    {
+      "check": "import:lime",
+      "status": "FAIL",
+      "error_type": "ModuleNotFoundError",
+      "error": "No module named 'lime'"
+    },
+    {
+      "check": "merged_requirement:shap",
+      "status": "FAIL",
+      "error_type": "PackageNotFoundError",
+      "error": "No package metadata was found for shap"
+    },
+    {
+      "check": "merged_requirement:lime",
+      "status": "FAIL",
+      "error_type": "PackageNotFoundError",
+      "error": "No package metadata was found for lime"
+    }
+  ],
+  "python_check": [
+    {
+      "check": "merged_python_requirement",
+      "status": "PASS",
+      "details": {
+        "installed": "3.11.15",
+        "required": ">=3.11"
+      }
+    }
+  ],
+  "official_a4_or_a5_executed": false
+}

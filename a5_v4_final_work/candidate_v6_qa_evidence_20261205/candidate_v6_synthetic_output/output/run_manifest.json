@@ -1,0 +1,53 @@
+{
+  "aliases": {
+    "A2": "A1",
+    "FINAL": "B3",
+    "REDUCED": "A3-10"
+  },
+  "authorization_reference": "SYNTHETIC_ONLY",
+  "authorization_sha256": "0db666f5de3d1a53bce039b312db55c07ab7504c8ad8cc0c19d9615f8d4f4eaf",
+  "class_order": [
+    0,
+    1
+  ],
+  "elapsed_before_verification_seconds": 22.076186871000004,
+  "peak_rss_platform_units": 294204,
+  "schema": "A5_V4_PRODUCTION_OUTPUT_5",
+  "scope": "SYNTHETIC_ONLY",
+  "stage_timings": {
+    "bootstrap_and_two_metrics_seconds": 9.292585522000024,
+    "metrics_serialization_seconds": 0.16582345599999826,
+    "per_model": {
+      "FINAL": {
+        "lime_seconds": 0.22373800499997287,
+        "shap_seconds": 5.467305242000066
+      },
+      "REDUCED": {
+        "lime_seconds": 0.20845650199999,
+        "shap_seconds": 3.315720639999995
+      }
+    },
+    "plot_generation_seconds": 3.151690755000004,
+    "shap_and_lime_combined_seconds": 9.457973607999975,
+    "xai_serialization_and_figures_seconds": 3.159738508000032,
+    "xai_serialization_seconds": 0.008044531999985338
+  },
+  "subject": {
+    "schema": "SYNTHETIC_ONLY",
+    "scope": "SYNTHETIC_ONLY"
+  },
+  "thresholds": {
+    "A1": 0.5,
+    "A2": 0.45545454545454545,
+    "A3-10": 0.4307070707070707,
+    "A3-15": 0.5,
+    "A3-21": 0.5,
+    "A3-5": 0.5,
+    "B0": 0.5,
+    "B1": 0.5,
+    "B2": 0.5,
+    "B3": 0.11393939393939392,
+    "FINAL": 0.11393939393939392,
+    "REDUCED": 0.4307070707070707
+  }
+}

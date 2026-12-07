@@ -1,0 +1,24 @@
+{
+  "status": "PROPOSED_FOR_INDEPENDENT_REVIEW",
+  "provider": "Kaggle",
+  "documentation": "https://www.kaggle.com/docs/notebooks",
+  "compute_profile": "CPU",
+  "subject_sha256": "ffda0da9fb1a252442e05456ed8be65c7ef8e1c95115875e16fcf807ac6157e9",
+  "run_identity": "A5-V4-V7-FINAL-20261206-001",
+  "observed_resources": {
+    "cpu_count": 4,
+    "cgroup_memory_max_bytes": 32212254720,
+    "working_disk_total_bytes": 20957446144,
+    "working_disk_free_bytes": 20940554240
+  },
+  "proposed_limits": {
+    "time_seconds": 43200,
+    "memory_bytes": 30000000000,
+    "storage_bytes": 20000000000,
+    "output_bytes": 20000000000
+  },
+  "capacity_decision_mode": "ACCEPTED_RESIDUAL_RISK",
+  "upper_bounds_proven": false,
+  "reviewer_confirmed": false,
+  "actual_final_session_attested": false
+}

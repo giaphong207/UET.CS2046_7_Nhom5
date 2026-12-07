@@ -1,0 +1,3 @@
+Local synthetic acceptance suite: 16 passed in 63.16 seconds, Python 3.11.15 macOS, pytest 9.2.0, numpy 2.4.6, scikit-learn 1.9.1, XGBoost 3.2.0. This differs from the required Kaggle runtime and does not establish a clean Kaggle replay. Synthetic constructed data only; no canonical training or held-out prediction. The notebook repeats the suite in its audited environment.
+
+Transport check: executed the generated V4 notebook transport cell with the actual revised bundle, once as ZIP and once as an unpacked input directory, in temporary directories. Both PASS, including manifest, payload, member and extraction checks. This is a local transport check, not a complete Kaggle notebook replay.

@@ -1,0 +1,15 @@
+{
+  "scope": "A5_V4_EXPLORATORY_HELD_OUT",
+  "permission_granted": true,
+  "granted_by": "Hung",
+  "granted_at_utc": null,
+  "authorization_message_timestamp": "Unavailable in the conversation metadata exposed to this agent; do not substitute the recording time.",
+  "recorded_at_utc": "2026-12-06T15:12:46Z",
+  "reference": "This conversation, latest authorization message; preserved verbatim in authorization_message.txt",
+  "evidence_description": "Hung states that he is the authorized team data-access decision maker; authority is self-attested, not independently verified. Covers held-out evaluation, performance metrics, paired bootstrap, SHAP, LIME and error analysis. Message SHA-256: 298b6309ac48715a1c15d6013691925b213dbd6c0e8a5f0b0d74bf156baac004",
+  "operator": "Hung",
+  "operator_attests_genuine_permission": true,
+  "execution_status": "EXPLORATORY_NOT_INDEPENDENTLY_APPROVED",
+  "evidence_file": "authorization_message.txt",
+  "evidence_sha256": "298b6309ac48715a1c15d6013691925b213dbd6c0e8a5f0b0d74bf156baac004"
+}

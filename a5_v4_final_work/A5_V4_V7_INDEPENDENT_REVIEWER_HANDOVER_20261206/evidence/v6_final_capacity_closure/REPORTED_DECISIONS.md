@@ -1,0 +1,3 @@
+# Reported reviewer agreement — authentication pending
+
+On 2026-12-06 the operator reported reviewer agreement to the proposed version-binding amendment, manual governance, TEST_STARTED definition and synthetic capacity probe. This records the report only: no reviewer name, authority, timestamped decision, signed approval, actual external reservation or protected-attempt start has been supplied or authenticated. No capacity acceptance, smoke waiver, scientific protocol decision, prior-exposure decision or FINAL authorization follows automatically. Retain the original reviewer-controlled acceptance records and independently verify their scope and chronology. The five runtime files remain PENDING; no TEST_STARTED record is created here.

@@ -1,0 +1,7 @@
+# Amendment impact and remaining workflow
+
+Historical M0, 22-test targeted XAI QA, 46+13-test release QA v3 (plus nine subtests), synthetic 1,000-draw/40-plot integration and 38,052-row adapter evidence retain only their exact historical identity and scope. No retraining, M0 replay or unchanged adapter rerun is required merely because of this amendment.
+
+Stale for the new subject: old one-permutation XAI policy and digest, prior random case rule, five-only AP bootstrap schema, a5_core and consumer source bindings, old consumer and XAI contracts, release_runner, export/verifier, release QA source and evidence bindings, subject/approval templates and v2 deployment notebook/instructions. Historical files remain unchanged and must not be presented as certification of new code. New F2 pure candidate is isolated in `amendment_v1`; it is not integrated into the release runner. No new policy hash or authorization exists.
+
+Pending: approve study design and limits, build and audit executable validation-only benchmark and independent verifier, run on Kaggle and review evidence, confirm case count and fidelity rule, approve F2 contract and provenance exceptions, implement selected XAI and amended bootstrap/export/governance in a separately versioned release, create and run new synthetic and audited Kaggle QA, rehearse durable attempt register and deployment, then D independently authorize exact subject. No held-out execution until all gates complete. FINAL PENDING.

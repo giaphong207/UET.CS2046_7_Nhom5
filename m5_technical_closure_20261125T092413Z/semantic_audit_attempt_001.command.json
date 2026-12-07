@@ -1,0 +1,15 @@
+{
+  "scope": "READ_ONLY_INDEPENDENT_REVISED_SEMANTIC_AUDIT",
+  "command": [
+    "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/.venv-diabetes311/bin/python",
+    "-B",
+    "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/m5_technical_closure_20261125T092413Z/audit_revised_semantics.py"
+  ],
+  "started_at_utc": "2026-11-25T09:42:31.405366+00:00",
+  "completed_at_utc": "2026-11-25T09:42:36.574908+00:00",
+  "elapsed_seconds": 5.176364731,
+  "returncode": 0,
+  "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": 130,\n  \"failures\": [],\n  \"regression\": {\n    \"tests\": 295,\n    \"failures\": 0,\n    \"errors\": 0,\n    \"skipped\": 0,\n    \"actual_testcases\": 3,\n    \"suite_seconds\": 83.574,\n    \"command_seconds\": 84.54112951299999\n  },\n  \"readiness\": \"BLOCKED \\u2014 PREFLIGHT INCOMPLETE\",\n  \"remaining_preflight_checks\": [\n    \"kaggle_session_identity_recorded\",\n    \"kaggle_session_quotas_recorded\"\n  ],\n  \"official_execution_performed\": false\n}\n",
+  "stderr": "",
+  "official_execution_performed": false
+}

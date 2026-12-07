@@ -1,0 +1,15 @@
+{
+  "status": "PENDING_NOT_ACCEPTANCE",
+  "reviewer": null,
+  "accepted_at": null,
+  "reference": null,
+  "interactive_provenance": false,
+  "single_execution_policy": false,
+  "retry_policy": false,
+  "synthetic_qa_provenance": false,
+  "capacity_review": false,
+  "feature_semantics_review": false,
+  "xai_policy_sha256": null,
+  "accepted_single_execution_and_retry_details": null,
+  "evidence_and_provenance_review_references": null
+}

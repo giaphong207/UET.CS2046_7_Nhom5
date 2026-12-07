@@ -18,3 +18,68 @@ dist/
 *.joblib
 *.pkl
 *.pickle
+
+# Incoming research ignore rules
+
+# Python environments
+.venv/
+.venv*/
+venv/
+site-packages/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+
+# Raw datasets
+/data/*.csv
+**/data/diabetes_*_health_indicators_BRFSS2015.csv
+
+
+# Dependency installation packages
+wheelhouse/
+*.whl
+
+# Large handover archives
+/a5_v4_final_work/A5_V4_V7_INDEPENDENT_REVIEWER_HANDOVER_20261206.zip
+/m5_final_audit_20261125T063753Z/revised/package_final/m5_kaggle_preparation_revised_bundle.zip
+/m5_final_audit_20261125T063753Z/revised/package/m5_kaggle_preparation_revised_bundle.zip
+
+# Private audit materials
+/a5_v4_final_work/A5_V4_POST_AUDIT_SUPPLEMENT_PRIVATE.zip
+/a5_v4_final_work/post_audit_supplement_private/
+
+# Large exploratory artifacts
+/a5_v4_final_work/release_candidate_v7_risk/exploratory/**/bootstrap_draws.npz
+
+# Large encoded archives
+/a5_v4_final_work/kaggle_registry_byte_preserved/A5_V4_M0_Kaggle_Input_Bundle.zip.base64.txt
+
+
+# Large exploratory archives
+/a5_v4_final_work/release_candidate_v7_risk/exploratory/**/exploratory_export.zip
+
+# Private research artifacts
+/a5_v4_final_work/fitted_models_v7_private.joblib
+/a5_v4_final_work/post_audit_private_attachments/
+
+
+# Private research packages
+/a5_v4_final_work/*[Pp][Rr][Ii][Vv][Aa][Tt][Ee]*

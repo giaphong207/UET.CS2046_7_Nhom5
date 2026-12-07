@@ -1,0 +1,519 @@
+{
+  "aggregate_importance": {
+    "1": [
+      0.0676309582896065,
+      0.05269172606976158,
+      0.0071430355564322465,
+      0.08203537458868232,
+      0.011745000618044283,
+      0.03033382184515357,
+      0.0823303231340445,
+      0.01174497556017013,
+      0.02001413461450526,
+      0.06306474966580088
+    ],
+    "16": [
+      0.06733795393137067,
+      0.05208584018237222,
+      0.007382053117413914,
+      0.08086044155990081,
+      0.011645006381105605,
+      0.029999080427617324,
+      0.08368383722793077,
+      0.012060422727913342,
+      0.019842950574684434,
+      0.06240238382989629
+    ],
+    "4": [
+      0.0676867778039935,
+      0.052799982410775555,
+      0.007378105201355844,
+      0.08080212298428281,
+      0.011656485615341805,
+      0.02994254977832558,
+      0.08262027491329839,
+      0.012518880504450257,
+      0.019997286493671707,
+      0.06270341970083974
+    ]
+  },
+  "aggregate_rankings": {
+    "1": [
+      "GenHlth",
+      "BMI",
+      "HighBP",
+      "Age",
+      "HighChol",
+      "HvyAlcoholConsump",
+      "Sex",
+      "HeartDiseaseorAttack",
+      "DiffWalk",
+      "CholCheck"
+    ],
+    "16": [
+      "GenHlth",
+      "BMI",
+      "HighBP",
+      "Age",
+      "HighChol",
+      "HvyAlcoholConsump",
+      "Sex",
+      "DiffWalk",
+      "HeartDiseaseorAttack",
+      "CholCheck"
+    ],
+    "4": [
+      "GenHlth",
+      "BMI",
+      "HighBP",
+      "Age",
+      "HighChol",
+      "HvyAlcoholConsump",
+      "Sex",
+      "DiffWalk",
+      "HeartDiseaseorAttack",
+      "CholCheck"
+    ]
+  },
+  "capacity_decision": "CAPACITY_DECISION_PENDING",
+  "capacity_estimates": {
+    "1": {
+      "peak_worker_rss_bytes": 545177600,
+      "prediction_rows_per_second_min": 182087.30512108924,
+      "rows_per_second_min": 173.73085117936193,
+      "seconds_for_500_plus_local_cases": {
+        "8": 2.924063265398581
+      }
+    },
+    "16": {
+      "peak_worker_rss_bytes": 545406976,
+      "prediction_rows_per_second_min": 198709.44415618278,
+      "rows_per_second_min": 11.849384848546345,
+      "seconds_for_500_plus_local_cases": {
+        "8": 42.87142383280093
+      }
+    },
+    "4": {
+      "peak_worker_rss_bytes": 545480704,
+      "prediction_rows_per_second_min": 199732.6648504041,
+      "rows_per_second_min": 47.64160501154568,
+      "seconds_for_500_plus_local_cases": {
+        "8": 10.66294890520353
+      }
+    }
+  },
+  "capacity_qualification": "linear extrapolation of measured validation rows only; excludes LIME, setup, I/O and hardware variability; local budgets are scenarios, not approved cases",
+  "ordered_top10_equal_4_vs_16": true,
+  "pairwise_seeds": [
+    {
+      "budget": 1,
+      "rmse": 0.009537946358354955,
+      "seeds": [
+        11,
+        23
+      ],
+      "spearman": 0.9878787878787878,
+      "top10_order_equal": false,
+      "top10_overlap": 10,
+      "top5_overlap": 5
+    },
+    {
+      "budget": 1,
+      "rmse": 0.00715191662287687,
+      "seeds": [
+        11,
+        47
+      ],
+      "spearman": 0.9878787878787878,
+      "top10_order_equal": false,
+      "top10_overlap": 10,
+      "top5_overlap": 5
+    },
+    {
+      "budget": 1,
+      "rmse": 0.009788912407849978,
+      "seeds": [
+        23,
+        47
+      ],
+      "spearman": 0.9757575757575757,
+      "top10_order_equal": false,
+      "top10_overlap": 10,
+      "top5_overlap": 5
+    },
+    {
+      "budget": 4,
+      "rmse": 0.00627630755699993,
+      "seeds": [
+        11,
+        23
+      ],
+      "spearman": 0.9878787878787878,
+      "top10_order_equal": false,
+      "top10_overlap": 10,
+      "top5_overlap": 5
+    },
+    {
+      "budget": 4,
+      "rmse": 0.005414253811718186,
+      "seeds": [
+        11,
+        47
+      ],
+      "spearman": 0.9999999999999999,
+      "top10_order_equal": true,
+      "top10_overlap": 10,
+      "top5_overlap": 5
+    },
+    {
+      "budget": 4,
+      "rmse": 0.005340668053983486,
+      "seeds": [
+        23,
+        47
+      ],
+      "spearman": 0.9878787878787878,
+      "top10_order_equal": false,
+      "top10_overlap": 10,
+      "top5_overlap": 5
+    },
+    {
+      "budget": 16,
+      "rmse": 0.0024295028236275685,
+      "seeds": [
+        11,
+        23
+      ],
+      "spearman": 0.9999999999999999,
+      "top10_order_equal": true,
+      "top10_overlap": 10,
+      "top5_overlap": 5
+    },
+    {
+      "budget": 16,
+      "rmse": 0.0020316225065805907,
+      "seeds": [
+        11,
+        47
+      ],
+      "spearman": 0.9999999999999999,
+      "top10_order_equal": true,
+      "top10_overlap": 10,
+      "top5_overlap": 5
+    },
+    {
+      "budget": 16,
+      "rmse": 0.0022096547268505118,
+      "seeds": [
+        23,
+        47
+      ],
+      "spearman": 0.9999999999999999,
+      "top10_order_equal": true,
+      "top10_overlap": 10,
+      "top5_overlap": 5
+    }
+  ],
+  "per_run": [
+    {
+      "budget": 1,
+      "importance": [
+        0.06639383068922326,
+        0.054123420099058406,
+        0.006894851808232493,
+        0.08264777091244468,
+        0.011733112794347104,
+        0.029889351421385064,
+        0.0828942606956116,
+        0.012138194261264286,
+        0.020270967229531377,
+        0.06229045123254764
+      ],
+      "ranking": [
+        "GenHlth",
+        "BMI",
+        "HighBP",
+        "Age",
+        "HighChol",
+        "HvyAlcoholConsump",
+        "Sex",
+        "DiffWalk",
+        "HeartDiseaseorAttack",
+        "CholCheck"
+      ],
+      "rmse_vs_reference": 0.006259607664348321,
+      "seed": 11,
+      "spearman_vs_reference": 0.9999999999999999,
+      "top10_order_vs_reference": true,
+      "top10_overlap_vs_reference": 10,
+      "top5_overlap_vs_reference": 5
+    },
+    {
+      "budget": 1,
+      "importance": [
+        0.06784093162679347,
+        0.05302950364805291,
+        0.007359567531733771,
+        0.07950250702153427,
+        0.011473375488072628,
+        0.030416627404338203,
+        0.0824502349010727,
+        0.010597222923737718,
+        0.019962676773924614,
+        0.06509910721730558
+      ],
+      "ranking": [
+        "GenHlth",
+        "BMI",
+        "HighBP",
+        "Age",
+        "HighChol",
+        "HvyAlcoholConsump",
+        "Sex",
+        "HeartDiseaseorAttack",
+        "DiffWalk",
+        "CholCheck"
+      ],
+      "rmse_vs_reference": 0.0071754292642676265,
+      "seed": 23,
+      "spearman_vs_reference": 0.9878787878787878,
+      "top10_order_vs_reference": false,
+      "top10_overlap_vs_reference": 10,
+      "top5_overlap_vs_reference": 5
+    },
+    {
+      "budget": 1,
+      "importance": [
+        0.06865811255280277,
+        0.05092225446217343,
+        0.007174687329330473,
+        0.083955845832068,
+        0.012028513571713117,
+        0.03069548670973745,
+        0.0816464738054492,
+        0.012499509495508387,
+        0.019808759840059788,
+        0.06180469054754939
+      ],
+      "ranking": [
+        "BMI",
+        "GenHlth",
+        "HighBP",
+        "Age",
+        "HighChol",
+        "HvyAlcoholConsump",
+        "Sex",
+        "DiffWalk",
+        "HeartDiseaseorAttack",
+        "CholCheck"
+      ],
+      "rmse_vs_reference": 0.006270350358788231,
+      "seed": 47,
+      "spearman_vs_reference": 0.9878787878787878,
+      "top10_order_vs_reference": false,
+      "top10_overlap_vs_reference": 10,
+      "top5_overlap_vs_reference": 5
+    },
+    {
+      "budget": 4,
+      "importance": [
+        0.06854166547358183,
+        0.05206870546757273,
+        0.007232531239373205,
+        0.08100892655717326,
+        0.011885624081129208,
+        0.03033456886023487,
+        0.08104260131763295,
+        0.013125335262498993,
+        0.019959945054768467,
+        0.06332381263752905
+      ],
+      "ranking": [
+        "GenHlth",
+        "BMI",
+        "HighBP",
+        "Age",
+        "HighChol",
+        "HvyAlcoholConsump",
+        "Sex",
+        "DiffWalk",
+        "HeartDiseaseorAttack",
+        "CholCheck"
+      ],
+      "rmse_vs_reference": 0.005076555398519582,
+      "seed": 11,
+      "spearman_vs_reference": 0.9999999999999999,
+      "top10_order_vs_reference": true,
+      "top10_overlap_vs_reference": 10,
+      "top5_overlap_vs_reference": 5
+    },
+    {
+      "budget": 4,
+      "importance": [
+        0.06757879165639313,
+        0.05402704731844278,
+        0.007505092541789052,
+        0.07989273604992195,
+        0.011700144217931667,
+        0.029645601226759022,
+        0.08480131642892956,
+        0.011657330964691936,
+        0.019605157415338904,
+        0.06170041944125841
+      ],
+      "ranking": [
+        "GenHlth",
+        "BMI",
+        "HighBP",
+        "Age",
+        "HighChol",
+        "HvyAlcoholConsump",
+        "Sex",
+        "HeartDiseaseorAttack",
+        "DiffWalk",
+        "CholCheck"
+      ],
+      "rmse_vs_reference": 0.003729108635337535,
+      "seed": 23,
+      "spearman_vs_reference": 0.9878787878787878,
+      "top10_order_vs_reference": false,
+      "top10_overlap_vs_reference": 10,
+      "top5_overlap_vs_reference": 5
+    },
+    {
+      "budget": 4,
+      "importance": [
+        0.06693987628200557,
+        0.05230419444631116,
+        0.007396691822905274,
+        0.08150470634575321,
+        0.011383688546964543,
+        0.029847479247982846,
+        0.08201690699333268,
+        0.012773975286159844,
+        0.02042675701090775,
+        0.06308602702373174
+      ],
+      "ranking": [
+        "GenHlth",
+        "BMI",
+        "HighBP",
+        "Age",
+        "HighChol",
+        "HvyAlcoholConsump",
+        "Sex",
+        "DiffWalk",
+        "HeartDiseaseorAttack",
+        "CholCheck"
+      ],
+      "rmse_vs_reference": 0.003563758803180012,
+      "seed": 47,
+      "spearman_vs_reference": 0.9999999999999999,
+      "top10_order_vs_reference": true,
+      "top10_overlap_vs_reference": 10,
+      "top5_overlap_vs_reference": 5
+    },
+    {
+      "budget": 16,
+      "importance": [
+        0.06768303468637712,
+        0.05190914450178571,
+        0.0073508820401984865,
+        0.08066001862064515,
+        0.011611430786917476,
+        0.02970794087407557,
+        0.08362151020006241,
+        0.012108829322945894,
+        0.019757635993610162,
+        0.062234373561415854
+      ],
+      "ranking": [
+        "GenHlth",
+        "BMI",
+        "HighBP",
+        "Age",
+        "HighChol",
+        "HvyAlcoholConsump",
+        "Sex",
+        "DiffWalk",
+        "HeartDiseaseorAttack",
+        "CholCheck"
+      ],
+      "rmse_vs_reference": 0.0012986049757175518,
+      "seed": 11,
+      "spearman_vs_reference": 0.9999999999999999,
+      "top10_order_vs_reference": true,
+      "top10_overlap_vs_reference": 10,
+      "top5_overlap_vs_reference": 5
+    },
+    {
+      "budget": 16,
+      "importance": [
+        0.06729755690567983,
+        0.052030768180797174,
+        0.007378892468062985,
+        0.081066665577011,
+        0.01157401006144937,
+        0.030215476238996414,
+        0.08364488805576001,
+        0.011964586485355541,
+        0.019992912321366012,
+        0.06259625476461587
+      ],
+      "ranking": [
+        "GenHlth",
+        "BMI",
+        "HighBP",
+        "Age",
+        "HighChol",
+        "HvyAlcoholConsump",
+        "Sex",
+        "DiffWalk",
+        "HeartDiseaseorAttack",
+        "CholCheck"
+      ],
+      "rmse_vs_reference": 0.0013921456642563379,
+      "seed": 23,
+      "spearman_vs_reference": 0.9999999999999999,
+      "top10_order_vs_reference": true,
+      "top10_overlap_vs_reference": 10,
+      "top5_overlap_vs_reference": 5
+    },
+    {
+      "budget": 16,
+      "importance": [
+        0.06703327020205506,
+        0.05231760786453379,
+        0.007416384843980271,
+        0.08085464048204631,
+        0.011749578294949967,
+        0.030073824169779974,
+        0.0837851134279699,
+        0.012107852375438596,
+        0.019778303409077127,
+        0.06237652316365712
+      ],
+      "ranking": [
+        "GenHlth",
+        "BMI",
+        "HighBP",
+        "Age",
+        "HighChol",
+        "HvyAlcoholConsump",
+        "Sex",
+        "DiffWalk",
+        "HeartDiseaseorAttack",
+        "CholCheck"
+      ],
+      "rmse_vs_reference": 0.001160346886460198,
+      "seed": 47,
+      "spearman_vs_reference": 0.9999999999999999,
+      "top10_order_vs_reference": true,
+      "top10_overlap_vs_reference": 10,
+      "top5_overlap_vs_reference": 5
+    }
+  ],
+  "reference": "16 seed-mean attribution, not ground truth",
+  "selection_decision": "HUMAN_REVIEW_REQUIRED",
+  "top5_set_equal_4_vs_16": true
+}

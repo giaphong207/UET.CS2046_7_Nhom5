@@ -1,0 +1,58 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.2, pytest-9.2.0, pluggy-1.7.0 -- /Library/Frameworks/Python.framework/Versions/3.14/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/humanormal/Projects/UET.CS2046_7_Nhom5/a5_v4_final_work
+plugins: anyio-4.12.0
+collecting ... collected 46 items
+
+tests/test_core.py::test_metrics_confusion PASSED                        [  2%]
+tests/test_core.py::test_zero_denominators PASSED                        [  4%]
+tests/test_core.py::test_invalid_rows[y0-p0-ids0] PASSED                 [  6%]
+tests/test_core.py::test_invalid_rows[y1-p1-ids1] PASSED                 [  8%]
+tests/test_core.py::test_invalid_rows[y2-p2-ids2] PASSED                 [ 10%]
+tests/test_core.py::test_invalid_rows[y3-p3-ids3] PASSED                 [ 13%]
+tests/test_core.py::test_invalid_rows[y4-p4-ids4] PASSED                 [ 15%]
+tests/test_core.py::test_bootstrap_determinism_and_alias PASSED          [ 17%]
+tests/test_core.py::test_release_missing PASSED                          [ 19%]
+tests/test_core.py::test_release_invalid PASSED                          [ 21%]
+tests/test_core.py::test_release_missing_decision_approval_is_rejected PASSED [ 23%]
+tests/test_unittest.py::SyntheticTests::test_barrier PASSED              [ 26%]
+tests/test_unittest.py::SyntheticTests::test_bootstrap PASSED            [ 28%]
+tests/test_unittest.py::SyntheticTests::test_invalid 
+tests/test_unittest.py::SyntheticTests::test_invalid PASSED              [ 30%]
+tests/test_unittest.py::SyntheticTests::test_invalid_approval PASSED     [ 32%]
+tests/test_unittest.py::SyntheticTests::test_metrics PASSED              [ 34%]
+tests/test_unittest.py::SyntheticTests::test_missing_approval PASSED     [ 36%]
+tests/test_unittest.py::SyntheticTests::test_zero PASSED                 [ 39%]
+tests/test_final_m1_m3.py::Tests::test_alias_and_threshold PASSED        [ 41%]
+tests/test_final_m1_m3.py::Tests::test_bootstrap_deterministic PASSED    [ 43%]
+tests/test_final_m1_m3.py::Tests::test_evidence_tamper PASSED            [ 45%]
+tests/test_final_m1_m3.py::Tests::test_feature_order PASSED              [ 47%]
+tests/test_final_m1_m3.py::Tests::test_metrics_confusion PASSED          [ 50%]
+tests/test_final_m1_m3.py::Tests::test_missing_authorization_no_loader PASSED [ 52%]
+tests/test_final_m1_m3.py::Tests::test_model_fitting_forbidden PASSED    [ 54%]
+tests/test_final_m1_m3.py::Tests::test_row_identity PASSED               [ 56%]
+tests/test_final_m1_m3.py::Tests::test_scope PASSED                      [ 58%]
+tests/test_final_m1_m3.py::Tests::test_selection_lock_mismatch PASSED    [ 60%]
+tests/test_final_m1_m3.py::Tests::test_subject_tamper PASSED             [ 63%]
+tests/test_final_m1_m3.py::Tests::test_synthetic_authorized_end_to_end_and_export PASSED [ 65%]
+tests/test_final_m1_m3.py::Tests::test_wrong_class_order PASSED          [ 67%]
+tests/test_xai.py::TestXAI::test_cases_and_empty PASSED                  [ 69%]
+tests/test_xai.py::TestXAI::test_class_and_probability PASSED            [ 71%]
+tests/test_xai.py::TestXAI::test_feature_types PASSED                    [ 73%]
+tests/test_xai.py::TestXAI::test_final_adapter PASSED                    [ 76%]
+tests/test_xai.py::TestXAI::test_lime_real_synthetic_reproducibility_and_plots SKIPPED [ 78%]
+tests/test_xai.py::TestXAI::test_policy_gate_and_loader_block PASSED     [ 80%]
+tests/test_xai.py::TestXAI::test_reduced_adapter_and_pipeline PASSED     [ 82%]
+tests/test_xai.py::TestXAI::test_samples PASSED                          [ 84%]
+tests/test_xai.py::TestXAI::test_shap_real_synthetic_plots SKIPPED (...) [ 86%]
+tests/test_xai.py::TestXAI::test_shap_shapes_additivity PASSED           [ 89%]
+tests/test_xai.py::TestXAI::test_xai_failure_no_complete_manifest PASSED [ 91%]
+tests/test_release_qa.py::ReleaseFailureTests::test_independent_verifier_rejects_incomplete_inventory PASSED [ 93%]
+tests/test_release_qa.py::ReleaseFailureTests::test_mandatory_stages_fail_before_manifest 
+tests/test_release_qa.py::ReleaseFailureTests::test_mandatory_stages_fail_before_manifest PASSED [ 95%]
+tests/test_release_qa.py::ReleaseFailureTests::test_real_loader_rejects_missing_release_subject_before_data_access PASSED [ 97%]
+tests/test_release_qa.py::ReleaseFailureTests::test_release_gate_rejects_missing_full_qa PASSED [100%]
+
+--------------- generated xml file: /tmp/a5_full_main_final2.xml ---------------
+============== 44 passed, 2 skipped, 9 subtests passed in 18.68s ===============

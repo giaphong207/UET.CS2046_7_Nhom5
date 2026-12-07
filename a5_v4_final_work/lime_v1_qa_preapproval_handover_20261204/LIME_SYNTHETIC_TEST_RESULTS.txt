@@ -1,0 +1,13 @@
+2026-12-04 local synthetic verification, executed in lime_validation_capacity_v1:
+OPENBLAS_NUM_THREADS was not overridden for this invocation.
+python3 -m unittest discover -s tests -v
+
+test_independent_output_contract ... ok
+test_inventory_tracks_tampering ... ok
+test_no_target_and_feature_types ... ok
+test_pending_and_fixture_rejected ... ok
+test_samples_and_boundary ... ok
+test_transport_and_notebook ... ok
+Ran 6 tests in 18.938s — OK
+
+Synthetic tests only; no real LIME benchmark and no predictive or held-out experiment was run.

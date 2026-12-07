@@ -1,0 +1,17 @@
+{
+  "command": [
+    "git",
+    "ls-remote",
+    "https://github.com/giaphong207/UET.CS2046_7_Nhom5.git",
+    "refs/heads/main",
+    "refs/heads/Hưng"
+  ],
+  "returncode": 0,
+  "stdout": "614ff78e25af65502bb20b995b003dcca922b75c\trefs/heads/Hưng\n0e39f5c2fbdb007393597e9585ccb7a279ea35b0\trefs/heads/main\n",
+  "stderr": "",
+  "started_at_utc": "2026-11-25T09:12:27.008661+00:00",
+  "completed_at_utc": "2026-11-25T09:12:27.565689+00:00",
+  "elapsed_seconds": 0.5570373539999309,
+  "working_directory": "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9",
+  "evidence_path": "evidence/live_origin_lookup.001.command.json"
+}

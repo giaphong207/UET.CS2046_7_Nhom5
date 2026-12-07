@@ -1,0 +1,11 @@
+{
+  "dev_archive_decoded_sha256": "a336e8c2760ab46b4beeae38b3a3beeb326190fa8aa42f02035b0e6202bc596d",
+  "dev_archive_encoded_sha256": "b4fee67c2eec60ce96cc2178744807f85c14ffe862a859c4c53b237635dc9e07",
+  "files": {
+    "A4_DEV_AUTHORIZATION.json": "d9418da9548d2a82e1b15a3acc3676e8185552d8cef7e53ef3771e1cb7441b93",
+    "a4_dev_original.zip.base64.txt": "b4fee67c2eec60ce96cc2178744807f85c14ffe862a859c4c53b237635dc9e07",
+    "a5_m0_source.zip": "16c0475e8108442bd249134aae222c589ca1e8e38c4feeada50c6f6134a121a6",
+    "reviewed_a4_source.zip": "716c0a3b3c6ac89c2146bd5259ece7aa61ce648b53d1c0fe6a955c9928e50819"
+  },
+  "schema": "A5_V4_M0_BUNDLE_1"
+}

@@ -1,0 +1,7 @@
+test_all_notebook_cells_compile (test_smoke_readiness.SmokeReadiness.test_all_notebook_cells_compile) ... ok
+test_extraction_includes_manifest_and_preserves_source (test_smoke_readiness.SmokeReadiness.test_extraction_includes_manifest_and_preserves_source) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.110s
+
+OK

@@ -1,0 +1,8 @@
+test_corrupt_log_is_preserved_and_blocks (test_attempt_register.AttemptRegister.test_corrupt_log_is_preserved_and_blocks) ... ok
+test_retry_requires_failure_evidence_and_authorization (test_attempt_register.AttemptRegister.test_retry_requires_failure_evidence_and_authorization) ... ok
+test_success_prevents_repeat (test_attempt_register.AttemptRegister.test_success_prevents_repeat) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.060s
+
+OK

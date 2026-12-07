@@ -1,0 +1,2 @@
+PASS: bundle ZIP/directory contents identical; original archive and authorization bytes preserved; notebook cells compile
+Manifest SHA256 757f6ee8af2814a712bb6d40fdb7c8fbe7e9284dba37579ef09092daa79ed5be code cells 11

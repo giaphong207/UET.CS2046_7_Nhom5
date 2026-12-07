@@ -1,0 +1,14 @@
+{
+  "files": {
+    "BENCHMARK_APPROVAL_TEMPLATE.json": "1f76e505aca291b392754f2413bfe4cbe2f17cc64420768251c2a188f7be320f",
+    "benchmark_metrics.py": "e728006adbcb3505ebc45db1a9b5d371c5f64442b7dd5672b2760fd028324487",
+    "benchmark_protocol.json": "c8904a60af8222ca746bc949e398012d02b06bf76e3e9850e1e2c50276d9259b",
+    "benchmark_runner.py": "97864a441f23ba965d865feb50e093a609646e89a2d6356a00075317674eb984",
+    "benchmark_transport.py": "84792b9388b4cc51c9ec0c2d53f4e123ffbb6f3ab28ecd43b8f88a6a5679cd96",
+    "benchmark_verify.py": "19471f58d3df4872854055ee40fd507f047ebf71dd1f4723931ebc1aaa366ee1",
+    "explanation_interfaces.py": "1ed9b9bb8f9ad0c0d13bc773211d0877aa2f8ccedfeebda84bcceb82c86e90e4",
+    "registry_contract.py": "40e9e338a42d4fd6ba679345c0ed22c23dabf03813d5039852aedee11ab3f333",
+    "verify_inputs.py": "8cfdca9169b0739b27f703062ba28da5dcf5878b5695e93290b280a807e33964"
+  },
+  "schema": "A5_V4_SHAP_BENCHMARK_SOURCE_1"
+}

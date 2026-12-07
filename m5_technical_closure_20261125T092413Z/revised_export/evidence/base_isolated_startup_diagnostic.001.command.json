@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/usr/bin/python3",
+    "-I",
+    "-B",
+    "-c",
+    "\nimport hashlib, importlib.util, importlib.metadata as md, json, os, platform, sys, traceback\nfrom pathlib import Path\nresult = {'python':platform.python_version(), 'executable':sys.executable, 'isolated':sys.flags.isolated,\n          'sys_path':sys.path, 'environment_paths':{k:os.environ.get(k) for k in ['PYTHONPATH','PYTHONHOME','MPLBACKEND']}}\ntry:\n    spec = importlib.util.find_spec('sitecustomize')\n    result['sitecustomize_origin'] = spec.origin if spec else None\n    if spec and spec.origin and Path(spec.origin).is_file():\n        result['sitecustomize_source_sha256'] = hashlib.sha256(Path(spec.origin).read_bytes()).hexdigest()\n    if spec:\n        try:\n            import sitecustomize\n            result['explicit_sitecustomize_import'] = 'PASS'\n        except Exception:\n            result['explicit_sitecustomize_import'] = 'FAIL'\n            result['traceback'] = traceback.format_exc()\nexcept Exception:\n    result['diagnostic_traceback'] = traceback.format_exc()\ntry: result['wrapt_version'] = md.version('wrapt')\nexcept md.PackageNotFoundError: result['wrapt_version'] = None\nresult['official_a4_or_a5_executed'] = False\nprint(json.dumps(result, indent=2))\n"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"python\": \"3.13.18\",\n  \"executable\": \"/usr/bin/python3\",\n  \"isolated\": 1,\n  \"sys_path\": [\n    \"/usr/lib/python313.zip\",\n    \"/usr/lib/python3.13\",\n    \"/usr/lib/python3.13/lib-dynload\",\n    \"/usr/local/lib/python3.13/dist-packages\",\n    \"/usr/lib/python3/dist-packages\"\n  ],\n  \"environment_paths\": {\n    \"PYTHONPATH\": null,\n    \"PYTHONHOME\": null,\n    \"MPLBACKEND\": \"Agg\"\n  },\n  \"sitecustomize_origin\": \"/usr/lib/python3.13/sitecustomize.py\",\n  \"sitecustomize_source_sha256\": \"17dae20c1ae86840ecf56e9dbffd691ed3501d49e693e2846b2bb298fac32b7b\",\n  \"explicit_sitecustomize_import\": \"PASS\",\n  \"wrapt_version\": \"2.5.1\",\n  \"official_a4_or_a5_executed\": false\n}\n",
+  "stderr": "",
+  "started_at_utc": "2026-11-25T09:15:51.648396+00:00",
+  "completed_at_utc": "2026-11-25T09:15:51.800662+00:00",
+  "elapsed_seconds": 0.15227746300001854,
+  "working_directory": "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9",
+  "evidence_path": "evidence/base_isolated_startup_diagnostic.001.command.json"
+}

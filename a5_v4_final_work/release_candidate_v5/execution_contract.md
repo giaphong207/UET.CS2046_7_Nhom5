@@ -1,0 +1,7 @@
+# Candidate v5 execution contract — NOT APPROVED
+
+A subject-only byte verification path and a separately gated real-data orchestration draft exist in source. They have not been validated end-to-end with the audited environment, real inputs or a live durable shared backend. A subject is not authorization. No production notebook or approved release exists. Do not execute AUTHORIZED_FINAL.
+
+The draft requires an exact subject, a detached Ed25519 signature from a reviewer public key whose digest is part of the subject, a consistent conditional DynamoDB reservation, frozen original inputs, and independent output verification before completion. A signature proves control of a key, not its holder's authority. A DynamoDB table and AWS principal do not by themselves prove appropriate reviewer separation, permissions, custody or capacity. The offline M5 lock lacks boto3/botocore, so the backend has no reviewed install path yet. Infrastructure-only retry is represented at backend level but is not integrated into the command-line workflow. External credential, provider, key trust, append-only event integrity and cross-session concurrency/failure tests are pending.
+
+Standalone LIME smoke status: NOT_EXECUTED — WAIVER_REQUESTED. Consolidated synthetic real-dependency M5 QA, full output verifier validation, full resource measurement and the provider limits are pending. Historical team-level held-out exposure remains a limitation. FINAL remains PENDING.

@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "original_path": "/Users/humanormal/Downloads/M5_CELL13_RESOURCE_EVIDENCE.json",
+  "sha256": "0f88ef9d6fa06ff7ef5be74aa053fc46b41778dc6b5eb36a8d36960aa049cb8c",
+  "bytes": 2518,
+  "recorded_at_utc": "2026-11-25T06:34:05.246627+00:00",
+  "run_id": "m5_20261125T060904805353Z_a50cfefb4a22",
+  "scope": "SUPPLEMENTARY_EVIDENCE_ONLY",
+  "checks": {
+    "bytes_match_user_report": true,
+    "run_id_matches_original_inventory_and_readiness": true,
+    "platform_matches_original_environment": true,
+    "host_cpu_count_matches": true,
+    "host_MemTotal_matches": true,
+    "dynamic_memory_values_sane": true,
+    "disk_values_sane": true,
+    "release_still_pending": true,
+    "recorded_after_original_verification": true,
+    "context_remains_null": true
+  },
+  "host_cpu_count": 4,
+  "host_memory_kB": {
+    "MemTotal": 32869296,
+    "MemFree": 21598432,
+    "MemAvailable": 31388092,
+    "SwapTotal": 0
+  },
+  "disk_total_bytes": 20957446144,
+  "disk_free_bytes": 15225008128,
+  "runtime_type": "Interactive",
+  "kaggle_context": {
+    "notebook_version_url": null,
+    "session_identifier": null,
+    "image_identifier": null,
+    "session_time_limit_seconds": null,
+    "output_quota_bytes": null
+  },
+  "cgroup_limits": "NOT_RECORDED",
+  "cpu_quota": "NOT_RECORDED",
+  "output_quota": "NOT_RECORDED",
+  "previous_user_reported_MemAvailable_kB": 31403428,
+  "verified_MemAvailable_kB": 31388092,
+  "provenance_limit": "Run ID, static host fields and timing corroborate the earlier export. This standalone JSON was not indexed by its immutable ZIP and does not establish a Kaggle session/version identity."
+}

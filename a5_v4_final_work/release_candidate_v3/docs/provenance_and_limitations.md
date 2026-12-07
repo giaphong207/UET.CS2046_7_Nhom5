@@ -1,0 +1,5 @@
+# Candidate provenance and limitations
+
+The operator reports Ngân replied “Oke tiếp tục” to an update disclosing LIME measurements, all 16 low-fidelity warnings, interactive source manifest recovery, proposed packaging fix, three F2 and five AP contrasts, and review preparation. This is reported agreement to continue; no authenticity, scope expansion, signature, timestamp or exact-subject approval is inferred. The original LIME approval record technically passes the software gate but has `y` in reference/custody/restriction fields; inspect original evidence and authenticate substantive authorization.
+
+A historical team-level held-out result exposure was reported. It may have influenced choices, but causation is not established; do not claim an untouched team test. No real held-out records, labels, model deserialization, prediction or official metric has been used to prepare v3. Candidate code and protocol are proposed; model reuse, one-time execution and capacity limits remain contingent on a future version's independently verified governance. See the previous handover's held-out and provenance exception records.

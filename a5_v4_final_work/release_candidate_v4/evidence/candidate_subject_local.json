@@ -1,0 +1,19 @@
+{
+  "candidate_protocol_sha256": "fd8cf5734b8b3deb8ef1bef41c496b40b963933fb8b6506f8eb68168f314276a",
+  "environment_lock_sha256": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+  "final_execution_enabled": false,
+  "input_identity_status": "PINNED_FROM_PRIOR_EVIDENCE_NOT_REVERIFIED",
+  "notebook_sha256": "4e0803d410dbb209c9ba7e918f1c3b5866668885bd500510e81336cd014825eb",
+  "pinned_input_identities": {
+    "archive_sha256": "a336e8c2760ab46b4beeae38b3a3beeb326190fa8aa42f02035b0e6202bc596d",
+    "dataset_sha256": "19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0",
+    "registry_sha256": "d6a3bcb5fad6b67cb57414aa37f4a290018fd3084359721bc044d1ba61bbe2eb",
+    "selection_lock_sha256": "24e897514905fab09af9be29b81df355dce2397f15fafa807232a8ffeb95201d",
+    "split_sha256": "26f95eee418ae5510ce7e2f27369f02cf3385104dadb0b327715ef924c11bae3"
+  },
+  "schema": "A5_V4_CANDIDATE_SUBJECT_4",
+  "source_manifest_sha256": "f083abf2cb30be93709cc24daf5c8c4fdd7c44f8ab0b02f619bc4835a49b75c7",
+  "source_zip_sha256": "8fece362c12bf11b143eab5511f557ae0d278ce0185abca357574641578fc300",
+  "status": "PENDING",
+  "warning": "Candidate identity only; full release, execution governance and reviewer authorization are incomplete."
+}

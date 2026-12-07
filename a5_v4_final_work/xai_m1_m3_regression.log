@@ -1,0 +1,18 @@
+test_alias_and_threshold (test_final_m1_m3.Tests.test_alias_and_threshold) ... ok
+test_bootstrap_deterministic (test_final_m1_m3.Tests.test_bootstrap_deterministic) ... ok
+test_evidence_tamper (test_final_m1_m3.Tests.test_evidence_tamper) ... ok
+test_feature_order (test_final_m1_m3.Tests.test_feature_order) ... ok
+test_metrics_confusion (test_final_m1_m3.Tests.test_metrics_confusion) ... ok
+test_missing_authorization_no_loader (test_final_m1_m3.Tests.test_missing_authorization_no_loader) ... ok
+test_model_fitting_forbidden (test_final_m1_m3.Tests.test_model_fitting_forbidden) ... ok
+test_row_identity (test_final_m1_m3.Tests.test_row_identity) ... ok
+test_scope (test_final_m1_m3.Tests.test_scope) ... ok
+test_selection_lock_mismatch (test_final_m1_m3.Tests.test_selection_lock_mismatch) ... ok
+test_subject_tamper (test_final_m1_m3.Tests.test_subject_tamper) ... ok
+test_synthetic_authorized_end_to_end_and_export (test_final_m1_m3.Tests.test_synthetic_authorized_end_to_end_and_export) ... ok
+test_wrong_class_order (test_final_m1_m3.Tests.test_wrong_class_order) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 10.566s
+
+OK

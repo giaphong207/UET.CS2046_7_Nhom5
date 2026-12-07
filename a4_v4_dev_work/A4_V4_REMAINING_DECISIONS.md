@@ -1,0 +1,12 @@
+# Consolidated DEV approval decisions
+
+The protocol document is explicitly a proposal awaiting approval. The team-selected changes authorize implementation, not real-data DEV. Before execution, a human reviewer must approve the exact authorization subject emitted by `run_a4_dev.py --subject` and the complete frozen `v4_support/protocol_v4.json`, including:
+
+1. Per-fit XGBoost `scale_pos_weight=N0/N1` for A1/A2 and the A3 ranker/downstream model; B uses balanced sample weights, and the mechanisms are not asserted equivalent. B3 hyperparameters are reused. Approve fixed estimator values, seed and two worker threads.
+2. Grid order: LR C as listed; RF trees then depth; XGBoost trees then learning rate then depth, with the first configuration winning exact CV AP ties. This ordering matches the supplied B/C code. FINAL exact AP ties favor fewer features then the candidate list order in the proposal.
+3. A3-21 is a separately fit diagnostic, not a FINAL candidate or the REDUCED fallback. REDUCED uses A2 as the full-feature reference and fallback; 0.01 plus the previously used `1e-12` numerical tolerance is used.
+4. The five named paired bootstrap comparisons for future held-out evaluation: 1,000 attempted shared draws, seed 42, 95% percentile CI, exclude and record single-class draws without replacement, and identical aliases produce exact zero. They are not executed in DEV and remain subject to the distinct FINAL release.
+5. The selected audited M5 environment (Python 3.13.18, XGBoost 3.2.0 and 48 pinned packages) instead of the V4 proposal's candidate S4 profile. The reported 27 XGBoost 3.4.1 failures remain unverified without logs.
+6. The exact reviewed code and configuration, source hashes, dataset and ordered split hashes, validation-only scope, environment lock, human approval reference and the result retention/export procedure. This file does not itself supply authorization. Label definition, historical test exposure, capacity, and scientific claim limits still require team review as described by the proposal and M5.
+
+The approval JSON is a human-controlled record, not a digital signature or independent identity authentication. The final `manifest.json` digest must be preserved independently; the inventory cannot authenticate itself against a malicious actor who can replace all files. The official FINAL release remains pending, and any later FINAL consumer must be integrated with and separately enforce that gate.

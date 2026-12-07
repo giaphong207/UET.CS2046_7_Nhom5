@@ -1,0 +1,6 @@
+{
+  "PYTHONHASHSEED": "42",
+  "MPLBACKEND": "Agg",
+  "MPLCONFIGDIR": "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/cache/matplotlib",
+  "NUMBA_CACHE_DIR": "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/cache/numba"
+}

@@ -1,0 +1,22 @@
+{
+  "scope": "PREFLIGHT_ONLY",
+  "run_id": "m5_20261125T060904805353Z_a50cfefb4a22",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "python_executable": "/usr/bin/python3",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "architecture": "x86_64",
+  "cpu_count": 4,
+  "working_disk_free_bytes": 20133011456,
+  "kaggle_context": {
+    "notebook_version_url": null,
+    "session_identifier": null,
+    "image_identifier": null,
+    "session_time_limit_seconds": null,
+    "output_quota_bytes": null
+  },
+  "runtime_environment": {
+    "KAGGLE_KERNEL_RUN_TYPE": "Interactive",
+    "KAGGLE_KERNEL_DOCKER_IMAGE": null
+  },
+  "official_a4_or_a5_executed": false
+}

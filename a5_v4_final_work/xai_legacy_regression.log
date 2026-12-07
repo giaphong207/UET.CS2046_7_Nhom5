@@ -1,0 +1,12 @@
+test_barrier (test_unittest.SyntheticTests.test_barrier) ... ok
+test_bootstrap (test_unittest.SyntheticTests.test_bootstrap) ... ok
+test_invalid (test_unittest.SyntheticTests.test_invalid) ... ok
+test_invalid_approval (test_unittest.SyntheticTests.test_invalid_approval) ... ok
+test_metrics (test_unittest.SyntheticTests.test_metrics) ... ok
+test_missing_approval (test_unittest.SyntheticTests.test_missing_approval) ... ok
+test_zero (test_unittest.SyntheticTests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.653s
+
+OK

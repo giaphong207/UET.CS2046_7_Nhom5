@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE",
+  "inventory_sha256": "a4dd892b34805d80422c4c5596bc33da084cd2b6ca5e4be7cb02d7ff67468d49",
+  "content_verification": {
+    "status": "CONTENT_VERIFIED",
+    "models": [
+      "B3",
+      "A3-10"
+    ],
+    "configurations": 18
+  }
+}

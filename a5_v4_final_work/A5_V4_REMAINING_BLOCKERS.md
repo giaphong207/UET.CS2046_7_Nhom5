@@ -1,0 +1,12 @@
+> 2026-12-06 update: the full-size synthetic capacity probe passed; reviewer agreement is operator-reported and unauthenticated. The current minimum deployment sequence and capacity blockers are in `v6_final_capacity_closure/OPERATOR_SEQUENCE.md`. FINAL remains PENDING.
+
+> 2026-12-05 exact-subject update: SUBJECT_ONLY produced canonical subject `12ad7711870e277488246386c15fdda4ba2483a96490bc796d2ca9f1ce96e576`; its archive and identities are locally verified. Provider version/input snapshot correspondence remains unverified. Current authoritative checklist: `v6_exact_subject_readiness/REMAINING_ACTIONS.md`. FINAL remains PENDING.
+
+# Remaining blockers — FINAL PENDING
+
+1. Independently accept consolidated QA evidence and decide the historical standalone LIME smoke waiver. The consolidated synthetic run passed; the standalone smoke remains NOT_EXECUTED — WAIVER_REQUESTED.
+2. Establish a defensible full-production capacity upper estimate, applicable provider time, memory and output limits and current storage availability; demonstrate >=20% reserve and evaluate retry feasibility. Unknown limits remain UNKNOWN; capacity is NOT APPROVED.
+3. Authenticate and accept the proposed manual governance amendment and its external reviewer-controlled register, sole operator, independent reviewer, custody, chronology and concurrency controls. A static JSON snapshot is neither a signature nor an atomic cross-session lock. If unacceptable, use a separately validated stronger mechanism.
+4. Obtain authentic decisions on prior interactive LIME v2 recovery and provenance/custody, historical held-out exposure, four-permutation SHAP and local convergence limitation, all three secondary F2 contrasts and thresholds, deterministic local cases, fidelity warnings and scientific policy. No decision is presumed accepted.
+5. Fill the actual immutable Kaggle notebook version and designated run identity in the prepared SUBJECT_ONLY runtime, confirm actual dataset mounts, execute only SUBJECT_ONLY and independently review its fresh subject and canonical hash. Proposed dataset slugs and placeholders are not evidence of deployed datasets. Verify attached input identities and exact executed notebook bytes.
+6. Only after all mandatory readiness conditions are met, obtain independent exact-subject FINAL authorization, record RESERVED and TEST_STARTED in the real external register, and enforce sole operation and custody. Failure preservation and independently reviewed infrastructure-only retry rules apply. No approval or FINAL execution is implied here.

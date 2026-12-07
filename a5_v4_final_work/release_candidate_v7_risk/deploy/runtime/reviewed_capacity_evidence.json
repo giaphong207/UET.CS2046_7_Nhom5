@@ -1,0 +1,13 @@
+{
+  "status": "OPERATOR_REPORTED_AGREEMENT_AUTHENTICATION_PENDING",
+  "scope": "capacity risk amendment only; no subject or final authorization",
+  "mixed_session_reference_seconds": 563.11,
+  "planning_not_upper_bounds": {
+    "time_seconds": 3600,
+    "memory_bytes": 22500000000,
+    "storage_bytes": 10000000000,
+    "output_bytes": 10000000000
+  },
+  "limitations": "Values are planning scenarios, not verified upper bounds; complete provider/session ceilings, authenticated risk decision and successor identity remain pending.",
+  "evidence": "CAPACITY_DECISION.md and original validation capacity evidence export"
+}

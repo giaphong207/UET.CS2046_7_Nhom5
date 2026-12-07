@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/venv_resolution_retry/bin/python",
+    "-m",
+    "pip",
+    "--version"
+  ],
+  "returncode": 0,
+  "stdout": "pip 26.3 from /kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/venv_resolution_retry/lib/python3.13/site-packages/pip (python 3.13)\n",
+  "stderr": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'\n"
+}

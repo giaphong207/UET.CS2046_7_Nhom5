@@ -1,0 +1,15 @@
+test_denial_precedes_model_access (test_manual_governance.ManualGovernanceTests.test_denial_precedes_model_access) ... ok
+test_rejects_bad_decisions_and_capacity (test_manual_governance.ManualGovernanceTests.test_rejects_bad_decisions_and_capacity) ... ok
+test_rejects_unapproved_retry_and_identity_mismatch (test_manual_governance.ManualGovernanceTests.test_rejects_unapproved_retry_and_identity_mismatch) ... ok
+test_valid_record_is_structurally_valid_only (test_manual_governance.ManualGovernanceTests.test_valid_record_is_structurally_valid_only) ... ok
+test_denial_precedes_model_access (test_capacity_risk_successor.RiskAcceptanceTests.test_denial_precedes_model_access) ... ok
+test_entry_evidence_and_failure (test_capacity_risk_successor.RiskAcceptanceTests.test_entry_evidence_and_failure) ... ok
+test_rejects_bad_decisions_and_capacity (test_capacity_risk_successor.RiskAcceptanceTests.test_rejects_bad_decisions_and_capacity) ... ok
+test_rejects_unapproved_retry_and_identity_mismatch (test_capacity_risk_successor.RiskAcceptanceTests.test_rejects_unapproved_retry_and_identity_mismatch) ... ok
+test_risk_gates (test_capacity_risk_successor.RiskAcceptanceTests.test_risk_gates) ... ok
+test_valid_record_is_structurally_valid_only (test_capacity_risk_successor.RiskAcceptanceTests.test_valid_record_is_structurally_valid_only) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.055s
+
+OK

@@ -1,0 +1,31 @@
+{
+  "schema": "A5_V4_MANUAL_REGISTER_ENTRY_6",
+  "state": "PENDING",
+  "subject_sha256": "ffda0da9fb1a252442e05456ed8be65c7ef8e1c95115875e16fcf807ac6157e9",
+  "operator": "Hung",
+  "reviewer": "Ngan",
+  "approval_reference": null,
+  "attempt_id": null,
+  "notebook_version": "https://www.kaggle.com/code/humanormalife/a5-v4-official-final-v7-risk?scriptVersionId=378614234",
+  "run_identity": "A5-V4-V7-FINAL-20261206-001",
+  "reservation_reference": null,
+  "external_register_reference": null,
+  "reserved_at_utc": null,
+  "test_started_at_utc": null,
+  "test_completed": false,
+  "failure_classification": null,
+  "output_custody": "Private research storage controlled by the designated operator Hung and independent reviewer Ngan. Preserve original outputs, SHA256 inventories, verification reports, logs, authorization and register evidence.",
+  "single_operator_confirmed": false,
+  "no_concurrent_attempt_confirmed": false,
+  "prior_attempts": null,
+  "draft_context": {
+    "identity": "Ngan and Hung are operator-reported and require confirmation.",
+    "instructions": "Draft only, not an external register entry. Only transcribe actual reviewer-controlled events and attestations after they exist; fill actual history, even if empty.",
+    "proposed_references": {
+      "attempt_id": "A5-V4-V7-ATTEMPT-001",
+      "approval_reference": "A5-V4-V7-APPROVAL-20261206-001",
+      "reservation_reference": "A5-V4-V7-RESERVATION-001",
+      "external_register_reference": "A5-V4-V7-REGISTER-001"
+    }
+  }
+}

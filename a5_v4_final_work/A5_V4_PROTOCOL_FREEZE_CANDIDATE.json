@@ -1,0 +1,13 @@
+{
+  "status": "PROPOSED_PENDING_ACCEPTANCE",
+  "candidate_version": "v4",
+  "protocol_file": "release_candidate_v4/protocol_candidate.json",
+  "protocol_sha256": "fd8cf5734b8b3deb8ef1bef41c496b40b963933fb8b6506f8eb68168f314276a",
+  "source_zip_sha256": "8fece362c12bf11b143eab5511f557ae0d278ce0185abca357574641578fc300",
+  "source_manifest_sha256": "f083abf2cb30be93709cc24daf5c8c4fdd7c44f8ab0b02f619bc4835a49b75c7",
+  "environment_lock_sha256": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+  "human_authorization": "PENDING",
+  "final_execution_enabled": false,
+  "standalone_smoke": "NOT_EXECUTED — WAIVER_REQUESTED",
+  "note": "Not a frozen or approved protocol; exact full production subject unavailable."
+}

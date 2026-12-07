@@ -1,0 +1,27 @@
+{
+  "schema": "M5_FINAL_AUDIT_EXTERNAL_CHECKSUMS_V1",
+  "generated_at_utc": "2026-11-25T08:45:49.669546+00:00",
+  "scope": "FINAL_DELIVERABLE_BYTE_IDENTITIES; NOT_RELEASE_AUTHORIZATION",
+  "file_sha256": {
+    "M5_FINAL_AUDIT_REPORT.md": "a03ae857c6d672d6eba238ba8b2338269ffe3115d395912d715f5e1732133196",
+    "M5_KAGGLE_PORTABILITY_FIX_REPORT.md": "13d727ea9ae8458bcd3fdf9004870c907f5cd91cd3cb44af7612bc0680bc0558",
+    "M5_FULL_RUN_RESOURCE_ASSESSMENT.md": "32ef6723d137a7d74893f361f998e2e16f6688460bb7852a3514c186cbac6a3d",
+    "M5_CLEAN_SESSION_REPRODUCTION_GUIDE.md": "082c1c7dbd8beed07680ef68e8465abb77f5972e1a46ff3cb8f9296ad18e1ae7",
+    "M5_REMAINING_BLOCKERS.md": "98760e0b341ecfdb2d420a423f01da93a6fc22a980cc7ff529a0812d157370af",
+    "ENVIRONMENT_DATASET_CHECKLIST.md": "3cfc2d3a00e5b466787c64f90a3c8b62d5429836de963668308a52994a81fb84",
+    "OFFICIAL_A4_A5_EXECUTION_PLAN.md": "e901cd18e78e1b1e055c7cac8c764860f0b242cb8b477ccddba885fb7b70ea7a",
+    "M5_ARTIFACT_INTEGRITY_REPORT.json": "5ee7fc3d88d1b2ac10f5d82db1e11e5513abd2da99b16d5f9efdada4d74fef36",
+    "preservation/workspace_final.json": "511032f26b5df1a9f1782714ea5b1178defe3082d151be37d8afa935ec3cf5cd",
+    "supplementary_resource_audit.json": "9bff4f72a2dd9065bc771620e93251c6fda7143bc142265d5745f3797c34f847",
+    "provider_metadata_recheck_approval_failure.json": "70ed9d397efa2f65fbf07fbdf957ee38b17ecf77b5165d16603dd8423aeb608e",
+    "finalize_audit.py": "2183a61b821008e1a2a8c77dda644819b033fcc0b1d6c3cfe8c92ac277ea37ff",
+    "recheck_provider_metadata.py": "ee1834ccc1779bc9b099b0a143f2d3fb559f0ad19c8c1a02c7015ae08dbfdb7c",
+    "revised_transport_verification_final.json": "e04340eed7ad377c5c5e9b6d3ff3a7625223263f7a6944a6f844929b6b7d2872",
+    "local_portability_validation_final.command.json": "5b36012b5e74c5889da7c0feedd2351b2753097380a845a441fa5ab63e0c1310",
+    "revised/package_final/M5_Kaggle_Preparation_Revised.ipynb": "26e5cdbaa35bc503b7adea046ce1b89d826963e84a55d636efecf13ae8082461",
+    "revised/package_final/preparation_artifact_checksums.json": "45df91749adcabb31481025d1da0a30544af2f351b7322b65c8e9270d890483f",
+    "revised/package_final/m5_kaggle_preparation_revised_bundle.zip": "b0073a91de0f841b43679aedcf98d0c8b7ce097eb855b594f756536789f90ada"
+  },
+  "checksum_file_excluded_from_own_hashes": true,
+  "scientific_release_status": "PENDING"
+}

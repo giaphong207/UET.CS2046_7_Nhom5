@@ -1,0 +1,6 @@
+comparison,point,ci_low,ci_high,attempted,valid,excluded
+B2_minus_B1,0.0,0.0,0.0,1000,1000,0
+B3_minus_B1,0.0,0.0,0.0,1000,1000,0
+A1_minus_B3,0.0,0.0,0.0,1000,1000,0
+REDUCED_minus_A2,-0.0981008574758575,-0.3666738816738817,0.12332217261904742,1000,1000,0
+FINAL_minus_B3,0.0,0.0,0.0,1000,1000,0

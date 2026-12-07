@@ -1,0 +1,14 @@
+{
+  "mode": "SUBJECT_ONLY",
+  "m0_input": "/kaggle/input/datasets/OWNER/M0/A5_V4_M0_Kaggle_Input_Bundle.zip.base64.txt",
+  "data": "/kaggle/input/datasets/OWNER/CANONICAL/diabetes_binary_health_indicators_BRFSS2015.csv",
+  "candidate_source": "/kaggle/input/datasets/OWNER/a5-v4-v6-source/A5_V4_Candidate_v6_Source.zip.base64.txt",
+  "candidate_source_sha256": "374f9180cb4b65d137f987fae853179dc9548d90312d5aabfeb18064a85176bf",
+  "release_notebook": "/kaggle/input/datasets/OWNER/a5-v4-v6-source/A5_V4_Official_FINAL_Kaggle.ipynb",
+  "notebook_version": "REPLACE_WITH_EXACT_KAGGLE_VERSION",
+  "run_identity": "REPLACE_WITH_EXTERNALLY_RESERVED_RUN_IDENTITY",
+  "authorization": "/kaggle/input/datasets/OWNER/a5-v4-v6-runtime/authorization.json",
+  "register_evidence": "/kaggle/input/datasets/OWNER/a5-v4-v6-runtime/register.json",
+  "qa_evidence": "/kaggle/input/datasets/OWNER/a5-v4-v6-runtime/reviewed_qa_evidence.zip",
+  "capacity_evidence": "/kaggle/input/datasets/OWNER/a5-v4-v6-runtime/reviewed_capacity_evidence.json"
+}

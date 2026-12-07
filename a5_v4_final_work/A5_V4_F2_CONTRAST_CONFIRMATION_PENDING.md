@@ -1,0 +1,9 @@
+> Update: The user subsequently reported that reviewer Ngân selected all three F2 contrasts. The current user-reported specification is in `A5_V4_F2_BOOTSTRAP_CONTRACT.md`; independent authentication and integration remain pending. The text below records the earlier unresolved state.
+
+# F2 paired bootstrap contrasts — unresolved, before protocol freeze
+
+The prior amended candidate `A5_V4_F2_BOOTSTRAP_CONTRACT.md` specifies exactly (1) A1 minus B3, both thresholds 0.5: common-threshold comparison of weighted versus unweighted models; and (2) A2 minus A1, A2 at its frozen optimized applied threshold and A1 at 0.5, requiring equal probability arrays: effect of threshold on the shared probabilities. That document itself states explicit group confirmation is pending.
+
+The newly reported reviewer wording instead names (1) A1 minus B3 and (2) REDUCED minus A2. For this alternative the team must explicitly fix the thresholds for both arms; if both frozen applied thresholds are chosen, this is a joint comparison of reduced-feature model and its threshold versus A2 and its threshold, not a pure threshold effect. A common threshold would answer a different question. The reviewer message as supplied does not establish the intended thresholds, whether the previous threshold contrast is replaced, nor final group approval.
+
+Decision requested: choose the prior two, or the newer two with exact thresholds and interpretations. A third official contrast requires a separate explicit team decision, prespecification and multiplicity/interpretation review. Do not silently replace/add a contrast. Freeze exact names, arms, thresholds, paired draw policy and interpretation before official FINAL; implementation and new release QA follow that decision. AP contrast list is not changed by this uncertainty. Status PENDING.
