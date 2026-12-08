@@ -1,0 +1,8 @@
+# Recorded S4 environment (Python 3.13.18), not a full dependency lock.
+# Source: report/QA/C_S4/environment.json
+numpy==2.1.3
+pandas==2.3.3
+scikit-learn==1.6.1
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+matplotlib==3.10.0
