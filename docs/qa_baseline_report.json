@@ -1,0 +1,255 @@
+{
+  "summary": {
+    "PASS": 42,
+    "WARN": 1,
+    "FAIL": 0,
+    "INFO": 6
+  },
+  "results": [
+    {
+      "status": "INFO",
+      "check": "SHA-256 (dán vào README)",
+      "detail": "19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0"
+    },
+    {
+      "status": "PASS",
+      "check": "Kích thước",
+      "detail": "(253680, 22) (chuẩn: (253680, 22))"
+    },
+    {
+      "status": "PASS",
+      "check": "Nhãn chỉ gồm 0 và 1",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Số mẫu dương",
+      "detail": "35,346 (chuẩn: 35,346); tỷ lệ 13.9333%"
+    },
+    {
+      "status": "PASS",
+      "check": "Missing values",
+      "detail": "0"
+    },
+    {
+      "status": "PASS",
+      "check": "Số dòng trùng hoàn toàn (chỉ thống kê, không xóa)",
+      "detail": "24,206 (chuẩn: 24,206)"
+    },
+    {
+      "status": "PASS",
+      "check": "Miền giá trị đặc trưng",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Tổng kích thước ba tập = số dòng dữ liệu",
+      "detail": "{'train': 177576, 'validation': 38052, 'test': 38052} tổng 253,680 (dữ liệu 253,680); nguồn B:B2_B3"
+    },
+    {
+      "status": "PASS",
+      "check": "Ba tập rời nhau và phủ đủ 0..N-1",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Kích thước đúng 70/15/15",
+      "detail": "{'train': 177576, 'validation': 38052, 'test': 38052} (chuẩn {'train': 177576, 'validation': 38052, 'test': 38052})"
+    },
+    {
+      "status": "PASS",
+      "check": "Trùng từng phần tử với phép chia chuẩn seed 42 (cách B)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "Phân tầng (train)",
+      "detail": "tỷ lệ dương 13.9332% (toàn bộ 13.9333%)"
+    },
+    {
+      "status": "PASS",
+      "check": "Phân tầng (validation)",
+      "detail": "tỷ lệ dương 13.9336% (toàn bộ 13.9333%)"
+    },
+    {
+      "status": "PASS",
+      "check": "Phân tầng (test)",
+      "detail": "tỷ lệ dương 13.9336% (toàn bộ 13.9333%)"
+    },
+    {
+      "status": "INFO",
+      "check": "Vector đặc trưng chung train/validation",
+      "detail": "3,784 vector"
+    },
+    {
+      "status": "INFO",
+      "check": "Vector đặc trưng chung train/test",
+      "detail": "3,689 vector"
+    },
+    {
+      "status": "INFO",
+      "check": "Vector đặc trưng chung validation/test",
+      "detail": "1,408 vector"
+    },
+    {
+      "status": "PASS",
+      "check": "C B0: cùng tập Validation chuẩn",
+      "detail": "n=38,052, dương=5,302"
+    },
+    {
+      "status": "PASS",
+      "check": "C B1: cùng tập Validation chuẩn",
+      "detail": "n=38,052, dương=5,302"
+    },
+    {
+      "status": "PASS",
+      "check": "C B2: cùng tập Validation chuẩn",
+      "detail": "n=38,052, dương=5,302"
+    },
+    {
+      "status": "PASS",
+      "check": "C B0: tính lại F1 từ tp/fp/fn",
+      "detail": "tính 0.2446 / báo cáo 0.2446"
+    },
+    {
+      "status": "PASS",
+      "check": "C B0: tính lại F2 từ tp/fp/fn",
+      "detail": "tính 0.4474 / báo cáo 0.4474"
+    },
+    {
+      "status": "PASS",
+      "check": "C B1: tính lại F1 từ tp/fp/fn",
+      "detail": "tính 0.4177 / báo cáo 0.4177"
+    },
+    {
+      "status": "PASS",
+      "check": "C B1: tính lại F2 từ tp/fp/fn",
+      "detail": "tính 0.5983 / báo cáo 0.5983"
+    },
+    {
+      "status": "PASS",
+      "check": "C B2: tính lại F1 từ tp/fp/fn",
+      "detail": "tính 0.4314 / báo cáo 0.4314"
+    },
+    {
+      "status": "PASS",
+      "check": "C B2: tính lại F2 từ tp/fp/fn",
+      "detail": "tính 0.5978 / báo cáo 0.5978"
+    },
+    {
+      "status": "PASS",
+      "check": "C B0: AP Dummy = tỷ lệ dương Validation",
+      "detail": "AP 0.1393 (kỳ vọng 0.1393)"
+    },
+    {
+      "status": "INFO",
+      "check": "Chạy lại B0 (Dummy)",
+      "detail": "AP Validation 0.1393"
+    },
+    {
+      "status": "PASS",
+      "check": "Chạy lại B1 so với C",
+      "detail": "QA 0.4039 / C 0.4042 / lệch 0.0003 (dung sai 0.002)"
+    },
+    {
+      "status": "PASS",
+      "check": "Chạy lại B2 so với C",
+      "detail": "QA 0.4231 / C 0.4231 / lệch 0.0000 (dung sai 0.01)"
+    },
+    {
+      "status": "INFO",
+      "check": "Test của B",
+      "detail": "38,052 mẫu, 5,302 dương (file npz)"
+    },
+    {
+      "status": "PASS",
+      "check": "B test dummy thr_0.5: ma trận nhầm lẫn",
+      "detail": "tính (0, 0, 5302, 32750) / báo cáo (0, 0, 5302, 32750)"
+    },
+    {
+      "status": "PASS",
+      "check": "B test dummy: AP",
+      "detail": "tính 0.1393 / báo cáo 0.1393"
+    },
+    {
+      "status": "PASS",
+      "check": "B test dummy thr_val_maxF2: ma trận nhầm lẫn",
+      "detail": "tính (5302, 32750, 0, 0) / báo cáo (5302, 32750, 0, 0)"
+    },
+    {
+      "status": "PASS",
+      "check": "B test logistic thr_0.5: ma trận nhầm lẫn",
+      "detail": "tính (4047, 8888, 1255, 23862) / báo cáo (4047, 8888, 1255, 23862)"
+    },
+    {
+      "status": "PASS",
+      "check": "B test logistic: AP",
+      "detail": "tính 0.3964 / báo cáo 0.3964"
+    },
+    {
+      "status": "PASS",
+      "check": "B test logistic thr_val_maxF2: ma trận nhầm lẫn",
+      "detail": "tính (4444, 11190, 858, 21560) / báo cáo (4444, 11190, 858, 21560)"
+    },
+    {
+      "status": "PASS",
+      "check": "B test decision_tree thr_0.5: ma trận nhầm lẫn",
+      "detail": "tính (1609, 3919, 3693, 28831) / báo cáo (1609, 3919, 3693, 28831)"
+    },
+    {
+      "status": "PASS",
+      "check": "B test decision_tree: AP",
+      "detail": "tính 0.1894 / báo cáo 0.1894"
+    },
+    {
+      "status": "PASS",
+      "check": "B test decision_tree thr_val_maxF2: ma trận nhầm lẫn",
+      "detail": "tính (1593, 3741, 3709, 29009) / báo cáo (1593, 3741, 3709, 29009)"
+    },
+    {
+      "status": "PASS",
+      "check": "B test random_forest thr_0.5: ma trận nhầm lẫn",
+      "detail": "tính (3915, 8044, 1387, 24706) / báo cáo (3915, 8044, 1387, 24706)"
+    },
+    {
+      "status": "PASS",
+      "check": "B test random_forest: AP",
+      "detail": "tính 0.4203 / báo cáo 0.4203"
+    },
+    {
+      "status": "WARN",
+      "check": "B test random_forest thr_val_maxF2: ma trận nhầm lẫn",
+      "detail": "tính (4542, 11698, 760, 21052) / báo cáo (4542, 11701, 760, 21049)"
+    },
+    {
+      "status": "PASS",
+      "check": "B test primary thr_0.5: ma trận nhầm lẫn",
+      "detail": "tính (4237, 9509, 1065, 23241) / báo cáo (4237, 9509, 1065, 23241)"
+    },
+    {
+      "status": "PASS",
+      "check": "B test primary: AP",
+      "detail": "tính 0.4286 / báo cáo 0.4286"
+    },
+    {
+      "status": "PASS",
+      "check": "B test primary thr_val_maxF2: ma trận nhầm lẫn",
+      "detail": "tính (4449, 10912, 853, 21838) / báo cáo (4449, 10912, 853, 21838)"
+    },
+    {
+      "status": "PASS",
+      "check": "B test stacking thr_0.5: ma trận nhầm lẫn",
+      "detail": "tính (745, 520, 4557, 32230) / báo cáo (745, 520, 4557, 32230)"
+    },
+    {
+      "status": "PASS",
+      "check": "B test stacking: AP",
+      "detail": "tính 0.4281 / báo cáo 0.4281"
+    },
+    {
+      "status": "PASS",
+      "check": "B test stacking thr_val_maxF2: ma trận nhầm lẫn",
+      "detail": "tính (4527, 11396, 775, 21354) / báo cáo (4527, 11396, 775, 21354)"
+    }
+  ]
+}

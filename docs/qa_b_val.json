@@ -1,0 +1,125 @@
+{
+  "summary": {
+    "PASS": 22,
+    "WARN": 0,
+    "FAIL": 0,
+    "INFO": 1
+  },
+  "results": [
+    {
+      "status": "INFO",
+      "check": "Dữ liệu gốc",
+      "detail": "Bỏ qua: không có --data (chỉ kiểm file được truyền)"
+    },
+    {
+      "status": "PASS",
+      "check": "B B0: cùng tập Validation chuẩn",
+      "detail": "n=38,052, dương=5,302"
+    },
+    {
+      "status": "PASS",
+      "check": "B B1: cùng tập Validation chuẩn",
+      "detail": "n=38,052, dương=5,302"
+    },
+    {
+      "status": "PASS",
+      "check": "B B1b: cùng tập Validation chuẩn",
+      "detail": "n=38,052, dương=5,302"
+    },
+    {
+      "status": "PASS",
+      "check": "B B2: cùng tập Validation chuẩn",
+      "detail": "n=38,052, dương=5,302"
+    },
+    {
+      "status": "PASS",
+      "check": "B B3: cùng tập Validation chuẩn",
+      "detail": "n=38,052, dương=5,302"
+    },
+    {
+      "status": "PASS",
+      "check": "B A1_xgboost: cùng tập Validation chuẩn",
+      "detail": "n=38,052, dương=5,302"
+    },
+    {
+      "status": "PASS",
+      "check": "B A1_stacking: cùng tập Validation chuẩn",
+      "detail": "n=38,052, dương=5,302"
+    },
+    {
+      "status": "PASS",
+      "check": "B B0: tính lại F1 từ tp/fp/fn",
+      "detail": "tính 0.2446 / báo cáo 0.2446"
+    },
+    {
+      "status": "PASS",
+      "check": "B B0: tính lại F2 từ tp/fp/fn",
+      "detail": "tính 0.4474 / báo cáo 0.4474"
+    },
+    {
+      "status": "PASS",
+      "check": "B B1: tính lại F1 từ tp/fp/fn",
+      "detail": "tính 0.4201 / báo cáo 0.4201"
+    },
+    {
+      "status": "PASS",
+      "check": "B B1: tính lại F2 từ tp/fp/fn",
+      "detail": "tính 0.5987 / báo cáo 0.5987"
+    },
+    {
+      "status": "PASS",
+      "check": "B B1b: tính lại F1 từ tp/fp/fn",
+      "detail": "tính 0.3113 / báo cáo 0.3113"
+    },
+    {
+      "status": "PASS",
+      "check": "B B1b: tính lại F2 từ tp/fp/fn",
+      "detail": "tính 0.3261 / báo cáo 0.3261"
+    },
+    {
+      "status": "PASS",
+      "check": "B B2: tính lại F1 từ tp/fp/fn",
+      "detail": "tính 0.4314 / báo cáo 0.4314"
+    },
+    {
+      "status": "PASS",
+      "check": "B B2: tính lại F2 từ tp/fp/fn",
+      "detail": "tính 0.5978 / báo cáo 0.5978"
+    },
+    {
+      "status": "PASS",
+      "check": "B B3: tính lại F1 từ tp/fp/fn",
+      "detail": "tính 0.4242 / báo cáo 0.4242"
+    },
+    {
+      "status": "PASS",
+      "check": "B B3: tính lại F2 từ tp/fp/fn",
+      "detail": "tính 0.6033 / báo cáo 0.6033"
+    },
+    {
+      "status": "PASS",
+      "check": "B A1_xgboost: tính lại F1 từ tp/fp/fn",
+      "detail": "tính 0.4293 / báo cáo 0.4293"
+    },
+    {
+      "status": "PASS",
+      "check": "B A1_xgboost: tính lại F2 từ tp/fp/fn",
+      "detail": "tính 0.6039 / báo cáo 0.6039"
+    },
+    {
+      "status": "PASS",
+      "check": "B A1_stacking: tính lại F1 từ tp/fp/fn",
+      "detail": "tính 0.4277 / báo cáo 0.4277"
+    },
+    {
+      "status": "PASS",
+      "check": "B A1_stacking: tính lại F2 từ tp/fp/fn",
+      "detail": "tính 0.6038 / báo cáo 0.6038"
+    },
+    {
+      "status": "PASS",
+      "check": "B B0: AP Dummy = tỷ lệ dương Validation",
+      "detail": "AP 0.1393 (kỳ vọng 0.1393)"
+    }
+  ]
+}
