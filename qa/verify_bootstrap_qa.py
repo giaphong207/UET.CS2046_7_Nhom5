@@ -1,139 +1,138 @@
-import hashlib
-import os
-import time
+"""Supplementary read-only arithmetic check of the saved A5 exploratory artifacts.
+Not a D QA sign-off, not a model rerun, not an authorization.
+Requires NumPy. Run with --help for arguments.
+"""
+import argparse, csv, hashlib, json, platform
+from pathlib import Path
 import numpy as np
-import pandas as pd
-from sklearn.metrics import average_precision_score, fbeta_score
 
+EXPECTED = {
+    "bootstrap_draws.npz": "d8f7e86e3be5845eb0ea19ab7ddcbd51f9ad84e2a809c655aa2e6ad1a3976879",
+    "predictions.npz": "ac2bd385c4661c8ec191cbc1cac8c1a49a95072e939289005319f921bcfcf239",
+    "bootstrap.csv": "04501ca6f9888dbd3bd39833ab051f69e08ee6cf8af87d32513243baf75e7e9b",
+    "run_manifest.json": "7f91e579c19911e19fc3370320159dc3a286bca0ccf8d0cd9223217ac59b2f72",
+}
+PAIRS = [
+    ("AP","B2_minus_B1","B2","B1"),
+    ("AP","B3_minus_B1","B3","B1"),
+    ("AP","A1_minus_B3","A1","B3"),
+    ("AP","REDUCED_minus_A2","REDUCED","A2"),
+    ("AP","FINAL_minus_B3","FINAL","B3"),
+    ("F2","F2_A1_minus_B3_at_reference_threshold","A1","B3"),
+    ("F2","F2_A2_minus_A1","A2","A1"),
+    ("F2","F2_REDUCED_minus_A2","REDUCED","A2"),
+]
+def check(ok, message):
+    if not ok:
+        raise ValueError(message)
 
-def get_sha256(filepath):
-    sha256_hash = hashlib.sha256()
-    with open(filepath, "rb") as f:
-        for byte_block in iter(lambda: f.read(4096), b""):
-            sha256_hash.update(byte_block)
-    return sha256_hash.hexdigest()
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--a5-dir",type=Path,required=True)
+    parser.add_argument("--split",type=Path,required=True)
+    parser.add_argument("--output",type=Path,required=True)
+    args=parser.parse_args()
+    d=args.a5_dir
+    for n,h in EXPECTED.items():
+        actual=hashlib.sha256((d/n).read_bytes()).hexdigest()
+        check(actual==h, f"Hash mismatch: {n}")
+        print(f"SHA256 {n}: {actual} PASS")
+    with np.load(d/"predictions.npz",allow_pickle=False) as p:
+        y=p["y_true"].astype(np.int64)
+        check(np.isin(p["y_true"], [0,1]).all(), "Invalid labels")
+        ids=p["row_index"]
+        scores={k:p[k].astype(np.float64) for k in p.files if k not in {"y_true","row_index"}}
+    with np.load(d/"bootstrap_draws.npz",allow_pickle=False) as b:
+        dids=b["row_index"]
+        draws=b["indices"]
+        valid=b["valid"]
+    with np.load(args.split,allow_pickle=False) as s:
+        test=s["test"]
+        check(not np.intersect1d(ids,s["train"]).size and not np.intersect1d(ids,s["validation"]).size,"Split overlap")
+    n=len(y)
+    check(n==38052 and len(np.unique(ids))==n and np.array_equal(ids,dids) and np.array_equal(ids,test),"Row order mismatch")
+    check(int(y.sum())==5302,"Unexpected label count")
+    check(draws.shape==(1000,n) and valid.shape==(1000,) and valid.dtype==bool and np.issubdtype(draws.dtype,np.integer),"Draw shape/type")
+    check(draws.min()>=0 and draws.max()<n,"Draw out of bounds")
+    rng=np.random.default_rng(42)
+    valid_calc=np.empty(len(draws),dtype=bool)
+    for i,idx in enumerate(draws):
+        check(np.array_equal(idx,rng.integers(0,n,size=n,dtype=np.int64)),f"Seed mismatch at {i}")
+        labels=y[idx]
+        valid_calc[i]=labels.min()!=labels.max()
+    check(np.array_equal(valid,valid_calc) and valid.sum()==1000,"Valid mask mismatch")
+    check(all(v.shape==y.shape and np.isfinite(v).all() and ((v>=0)&(v<=1)).all() for v in scores.values()),"Invalid scores")
+    manifest=json.loads((d/"run_manifest.json").read_text())
+    check(manifest["scope"]=="EXPLORATORY_NOT_INDEPENDENTLY_APPROVED","Scope mismatch")
+    for a,b in [("FINAL","B3"),("REDUCED","A3-10"),("A2","A1")]:
+        check(np.array_equal(scores[a],scores[b]),f"Alias mismatch {a}/{b}")
+    print(f"Rows={n}; positives={y.sum()}; test/draw/prediction row order PASS; train/validation disjoint")
+    print("1000 attempts, 1000 valid, 0 excluded; all draws match seed 42; aliases PASS")
+    print("Labels are stored labels; raw CSV not revalidated in this check.")
+    rows=list(csv.DictReader((d/"bootstrap.csv").open(encoding="utf-8",newline="")))
+    check([(r["metric"],r["comparison"],r["arm_a"],r["arm_b"]) for r in rows]==PAIRS,"Unexpected contrasts")
+    # AP is computed by score-tie group, treating a repeated bootstrap row
+    # as an integer multiplicity. This equals non-interpolated AP.
+    aps={}
+    for arm in sorted({a for mt,_,a,b in PAIRS if mt=="AP"}|{b for mt,_,a,b in PAIRS if mt=="AP"}):
+        values=scores[arm]
+        _,inv=np.unique(values,return_inverse=True)
+        group=inv.max()-inv
+        size=int(group.max())+1
+        def ap(weights, group=group, size=size):
+            counts=np.bincount(group,weights=weights,minlength=size)
+            pos=np.bincount(group,weights=weights*y,minlength=size)
+            total=np.cumsum(counts); cum_pos=np.cumsum(pos)
+            precision=np.divide(cum_pos,total,out=np.zeros_like(total),where=total>0)
+            return float(np.sum(precision*pos)/pos.sum())
+        aps[arm]=ap
+    f2s={}
+    thresholds=manifest["thresholds"]
+    for r in rows:
+        if r["metric"]!="F2":
+            continue
+        for suffix in ["a","b"]:
+            arm=r["arm_"+suffix]
+            t=.5 if r["comparison"]==PAIRS[5][1] else float(thresholds[arm])
+            check(abs(t-float(r["threshold_"+suffix]))<=1e-15,"Threshold mismatch")
+            key=(arm,t)
+            if key in f2s: continue
+            pred=scores[arm]>=t
+            tp_mask=(y==1)&pred
+            fp_mask=(y==0)&pred
+            fn_mask=(y==1)&~pred
+            def f2(w,tp_mask=tp_mask,fp_mask=fp_mask,fn_mask=fn_mask):
+                tp=w[tp_mask].sum(); fp=w[fp_mask].sum(); fn=w[fn_mask].sum()
+                den=5*tp+4*fn+fp
+                return float(5*tp/den) if den else 0.0
+            f2s[key]=f2
+    functions=[]
+    for r in rows:
+        a,b=r["arm_a"],r["arm_b"]
+        if r["metric"]=="AP": functions.append((aps[a],aps[b]))
+        else:
+            ta,tb=(.5,.5) if r["comparison"]==PAIRS[5][1] else (thresholds[a],thresholds[b])
+            functions.append((f2s[(a,ta)],f2s[(b,tb)]))
+    # Cache each arm/statistic per draw, not one redundant sort per contrast.
+    funcs=list(dict.fromkeys(f for pair in functions for f in pair))
+    lookup={f:i for i,f in enumerate(funcs)}
+    def evaluate(w):
+        vals=[f(w) for f in funcs]
+        return [vals[lookup[a]]-vals[lookup[b]] for a,b in functions]
+    points=evaluate(np.ones(n,dtype=np.int64))
+    boot=np.array([evaluate(np.bincount(idx,minlength=n)) for idx in draws[valid]])
+    lows,highs=np.percentile(boot,[2.5,97.5],axis=0,method="linear")
+    result=[]
+    for i,r in enumerate(rows):
+        err=max(abs(points[i]-float(r["point"])),abs(lows[i]-float(r["ci_low"])),abs(highs[i]-float(r["ci_high"])))
+        check((int(r["attempted"]),int(r["valid"]),int(r["excluded"]))==(1000,1000,0),"CSV draw count mismatch")
+        result.append(dict(metric=r["metric"],comparison=r["comparison"],point_original=r["point"],point_recomputed=points[i],ci_low_original=r["ci_low"],ci_low_recomputed=lows[i],ci_high_original=r["ci_high"],ci_high_recomputed=highs[i],max_abs_error=err,status="PASS" if err<=1e-5 else "FAIL"))
+        print(f'{r["metric"]:2} {r["comparison"]:42} {points[i]: .10f} [{lows[i]: .10f}, {highs[i]: .10f}] err={err:.3e} {result[-1]["status"]}')
+    with args.output.open("w",encoding="utf-8",newline="") as f:
+        writer=csv.DictWriter(f,fieldnames=result[0]); writer.writeheader(); writer.writerows(result)
+    print("Python",platform.python_version(),"NumPy",np.__version__)
+    print(f'{sum(r["status"]=="PASS" for r in result)}/8 at absolute tolerance 1e-5; not D acceptance; no model fitting/inference.')
+    return 0 if all(r["status"]=="PASS" for r in result) else 1
 
-
-def fast_ap(y_true, y_score):
-    desc_idx = np.argsort(-y_score, kind="mergesort")
-    y_sorted = y_true[desc_idx]
-    distinct_idx = np.where(np.diff(y_score[desc_idx]))[0]
-    threshold_idxs = np.r_[distinct_idx, y_sorted.size - 1]
-    tps = np.cumsum(y_sorted)[threshold_idxs]
-    fps = 1 + threshold_idxs - tps
-    prec = tps / (tps + fps)
-    rec = tps / tps[-1]
-    rec_diff = np.r_[rec[0], np.diff(rec)]
-    return float(np.sum(rec_diff * prec))
-
-
-def run_full_bootstrap_qa():
-    t0 = time.time()
-    npz_draws_path = os.path.join("A_results", "bootstrap_draws.npz")
-    csv_path = os.path.join("A_results", "bootstrap.csv")
-    val_preds_path = os.path.join(
-        "dev_a",
-        "m5_20261130T155758823237Z_abf1b46c8851_A4_V4_DEV",
-        "validation_predictions.npz",
-    )
-
-    print("=" * 82)
-    print("QA FULL VERIFICATION: RECOMPUTING 8 BOOTSTRAP CIs FROM DRAWS & VALIDATION PREDS")
-    print("=" * 82)
-
-    # 1. Xác thực SHA-256 của bootstrap_draws.npz
-    actual_sha = get_sha256(npz_draws_path)
-    print(f"[1] SHA-256 (bootstrap_draws.npz): {actual_sha}")
-    assert actual_sha.startswith("d8f7e86e"), "SHA-256 không khớp tiền tố d8f7e86e!"
-    print("    -> PASS: Khớp tiền tố SHA-256 đã công bố trong SP2.\n")
-
-    # 2. Nạp dữ liệu
-    draws = np.load(npz_draws_path, allow_pickle=True)
-    valid_indices = draws["indices"][draws["valid"]]  # (1000, 38052)
-
-    preds_npz = np.load(val_preds_path, allow_pickle=True)
-    y_true = np.asarray(preds_npz["y_true"]).ravel().astype(np.int64)
-    df_csv = pd.read_csv(csv_path)
-
-    arm_probs = {
-        k: np.asarray(preds_npz[k]).ravel()
-        for k in ["B0", "B1", "B2", "B3", "A1", "A2", "A3-21", "A3-15", "A3-10", "A3-5"]
-    }
-    arm_probs["FINAL"] = arm_probs["B3"]
-
-    # Tìm ứng viên khớp nhất với REDUCED dựa trên REDUCED_minus_A2
-    row_red = df_csv[df_csv["comparison"] == "REDUCED_minus_A2"].iloc[0]
-    target_diff = float(row_red["point"])
-    ap_a2 = average_precision_score(y_true, arm_probs["A2"])
-
-    best_cand = min(
-        ["A3-21", "A3-15", "A3-10", "A3-5"],
-        key=lambda c: abs((average_precision_score(y_true, arm_probs[c]) - ap_a2) - target_diff),
-    )
-    arm_probs["REDUCED"] = arm_probs[best_cand]
-    print(f"[2] Đã xác nhận ánh xạ: FINAL -> B3, REDUCED -> {best_cand}\n")
-
-    # 3. Tái tính 8 khoảng tin cậy Bootstrap
-    ap_boot_cache = {}
-    f2_boot_cache = {}
-
-    results = []
-    for idx, row in df_csv.iterrows():
-        metric = str(row["metric"]).strip().upper()
-        arm_a = str(row["arm_a"]).strip()
-        arm_b = str(row["arm_b"]).strip()
-        p_a, p_b = arm_probs[arm_a], arm_probs[arm_b]
-
-        if metric == "AP":
-            point_recalc = average_precision_score(y_true, p_a) - average_precision_score(y_true, p_b)
-            for arm, p in [(arm_a, p_a), (arm_b, p_b)]:
-                if arm not in ap_boot_cache:
-                    ap_boot_cache[arm] = np.array([fast_ap(y_true[b], p[b]) for b in valid_indices])
-            boot_diffs = ap_boot_cache[arm_a] - ap_boot_cache[arm_b]
-
-        elif metric == "F2":
-            thr_a, thr_b = float(row["threshold_a"]), float(row["threshold_b"])
-            pred_a = (p_a >= thr_a).astype(np.int64)
-            pred_b = (p_b >= thr_b).astype(np.int64)
-            point_recalc = fbeta_score(y_true, pred_a, beta=2, zero_division=0) - fbeta_score(
-                y_true, pred_b, beta=2, zero_division=0
-            )
-            for key, pred in [((arm_a, thr_a), pred_a), ((arm_b, thr_b), pred_b)]:
-                if key not in f2_boot_cache:
-                    yt_mat = y_true[valid_indices]
-                    pr_mat = pred[valid_indices]
-                    tp = np.sum((yt_mat == 1) & (pr_mat == 1), axis=1)
-                    fp = np.sum((yt_mat == 0) & (pr_mat == 1), axis=1)
-                    fn = np.sum((yt_mat == 1) & (pr_mat == 0), axis=1)
-                    f2_boot_cache[key] = (5.0 * tp) / (5.0 * tp + 4.0 * fn + fp)
-            boot_diffs = f2_boot_cache[(arm_a, thr_a)] - f2_boot_cache[(arm_b, thr_b)]
-
-        ci_low_recalc = float(np.percentile(boot_diffs, 2.5))
-        ci_high_recalc = float(np.percentile(boot_diffs, 97.5))
-
-        max_err = max(
-            abs(point_recalc - float(row["point"])),
-            abs(ci_low_recalc - float(row["ci_low"])),
-            abs(ci_high_recalc - float(row["ci_high"])),
-        )
-        results.append(
-            {
-                "STT": idx + 1,
-                "Comparison": row["comparison"],
-                "CSV_CI": f"[{row['ci_low']:.6f}, {row['ci_high']:.6f}]",
-                "QA_CI": f"[{ci_low_recalc:.6f}, {ci_high_recalc:.6f}]",
-                "Max_Err": f"{max_err:.2e}",
-                "Status": "PASS" if max_err <= 1e-5 else "FAIL",
-            }
-        )
-
-    res_df = pd.DataFrame(results)
-    print("[3] BẢNG ĐỐI CHIẾU TÁI TÍNH 8 KHOẢNG TIN CẬY BOOTSTRAP:")
-    print(res_df.to_string(index=False))
-    print("-" * 82)
-    n_pass = (res_df["Status"] == "PASS").sum()
-    print(f"TỔNG KẾT QA: {n_pass}/8 cặp khớp tuyệt đối với bootstrap.csv! (Thời gian: {time.time() - t0:.2f}s)")
-
-
-if __name__ == "__main__":
-    run_full_bootstrap_qa()
+if __name__=="__main__":
+    raise SystemExit(main())
