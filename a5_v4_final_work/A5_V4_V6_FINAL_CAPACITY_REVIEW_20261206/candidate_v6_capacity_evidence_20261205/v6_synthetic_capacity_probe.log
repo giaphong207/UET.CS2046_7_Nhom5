@@ -1,0 +1,42 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+{
+  "scope": "SYNTHETIC_ONLY",
+  "kind": "FULL_SIZE_COMPONENT_MEASUREMENT",
+  "rows": 38052,
+  "attempts": 1000,
+  "synthetic_generation_seed": 2031,
+  "bootstrap_seed": 42,
+  "bootstrap_seconds": 157.96109316799993,
+  "draws_npz_write_seconds": 41.26870430400004,
+  "draws_npz_compressed_bytes": 105406147,
+  "verification_recomputation_and_npz_read_seconds": 135.44501057000014,
+  "raw_draw_matrix_bytes": 304416000,
+  "elapsed_seconds": 334.681878882,
+  "before": {
+    "ru_maxrss_platform_units": 158600,
+    "cgroup_current_bytes": "15269904384",
+    "cgroup_peak_bytes": "15348727808",
+    "cgroup_max_bytes": "32212254720",
+    "filesystem_free_bytes": 12891787264
+  },
+  "after_bootstrap": {
+    "ru_maxrss_platform_units": 756460,
+    "cgroup_current_bytes": "16431353856",
+    "cgroup_peak_bytes": "16738107392",
+    "cgroup_max_bytes": "32212254720",
+    "filesystem_free_bytes": 12891770880
+  },
+  "during_verification": {
+    "ru_maxrss_platform_units": 1352528,
+    "cgroup_current_bytes": "17261109248",
+    "cgroup_peak_bytes": "17566322688",
+    "cgroup_max_bytes": "32212254720",
+    "filesystem_free_bytes": 12786360320
+  },
+  "source_member_hashes": {
+    "bootstrap_candidate.py": "82d2f4936c6cf955cde972d680998577c85ebeed0abde7e8b5031df686687dc3",
+    "verify_production.py": "db9a99f19d1fca538a25ca297fa181beb564fc7170943d555fbb592fffffc536"
+  },
+  "limitations": "One synthetic observation; no model, model loading, inference, SHAP, LIME, complete output verification, plotting, or custody export. No full-workflow bound, provider limit or acceptance."
+}

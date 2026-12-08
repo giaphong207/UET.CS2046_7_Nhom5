@@ -1,0 +1,42 @@
+{
+  "schema": "M5_CLOSURE_DELIVERABLE_BINDINGS_V1",
+  "recorded_at_utc": "2026-11-25T09:51:16.508589+00:00",
+  "run_id": "m5_20261125T091211064585Z_6f36eed2d1a9",
+  "distribution_policy": "Reuse the existing byte-verified final notebook/bundle; no notebook edit, bundle rebuild, Kaggle rerun or publication",
+  "files": {
+    "preparation_notebook": {
+      "path": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/m5_technical_closure_20261125T092413Z/revised_export/preparation/M5_Kaggle_Preparation_Revised.ipynb",
+      "bytes": 11061,
+      "SHA256": "26e5cdbaa35bc503b7adea046ce1b89d826963e84a55d636efecf13ae8082461"
+    },
+    "existing_verified_transport_bundle": {
+      "path": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/m5_final_audit_20261125T063753Z/revised/package_final/m5_kaggle_preparation_revised_bundle.zip",
+      "bytes": 597095450,
+      "SHA256": "b0073a91de0f841b43679aedcf98d0c8b7ce097eb855b594f756536789f90ada"
+    },
+    "existing_preparation_checksums": {
+      "path": "/Users/humanormal/Projects/UET.CS2046_7_Nhom5/m5_final_audit_20261125T063753Z/revised/package_final/preparation_artifact_checksums.json",
+      "bytes": 8756,
+      "SHA256": "45df91749adcabb31481025d1da0a30544af2f351b7322b65c8e9270d890483f"
+    },
+    "revised_download_archive": {
+      "path": "/Users/humanormal/Downloads/M5_Revised/m5_20261125T091211064585Z_6f36eed2d1a9_preflight_export.zip",
+      "bytes": 600845168,
+      "SHA256": "e2614cbddcca9a3d4ff51fed5baa1e2acdbda9b77b3982a36ea6aa6b085040a7"
+    }
+  },
+  "report_paths": [
+    "ENVIRONMENT_DATASET_CHECKLIST.md",
+    "M5_CLEAN_SESSION_REPRODUCTION_GUIDE.md",
+    "M5_FINAL_AUDIT_REPORT.md",
+    "M5_FULL_RUN_RESOURCE_ASSESSMENT.md",
+    "M5_KAGGLE_PORTABILITY_FIX_REPORT.md",
+    "M5_REMAINING_BLOCKERS.md",
+    "OFFICIAL_A4_A5_EXECUTION_PLAN.md",
+    "PLATFORM_METADATA_AND_VERSION_ASSOCIATION.md",
+    "SCIENTIFIC_RELEASE_REVIEW_PACKAGE.md",
+    "TEAM_INTEGRATION_ACCEPTANCE_REQUIREMENTS.md"
+  ],
+  "scientific_release_status": "PENDING",
+  "official_execution_performed": false
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PENDING",
+  "reviewer": null,
+  "accepted_at": null,
+  "reference": null,
+  "interactive_dev_provenance": false,
+  "m0_numerical_policy": false,
+  "unified_abc_contract": false,
+  "bootstrap_contract": false,
+  "xai_policy": false,
+  "xai_policy_sha256": null
+}

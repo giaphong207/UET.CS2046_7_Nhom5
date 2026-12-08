@@ -1,0 +1,20 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+test_archive_hash (test_m0.TestM0.test_archive_hash) ... ok
+test_authorization_binding (test_m0.TestM0.test_authorization_binding) ... ok
+test_bad_alias (test_m0.TestM0.test_bad_alias) ... ok
+test_changed_authorization_subject (test_m0.TestM0.test_changed_authorization_subject) ... ok
+test_encoded_exact_bytes (test_m0.TestM0.test_encoded_exact_bytes) ... ok
+test_environment (test_m0.TestM0.test_environment) ... ok
+test_feature_order (test_m0.TestM0.test_feature_order) ... ok
+test_forbidden_fit (test_m0.TestM0.test_forbidden_fit) ... ok
+test_held_out_access (test_m0.TestM0.test_held_out_access) ... ok
+test_prediction (test_m0.TestM0.test_prediction) ... ok
+test_registry_valid_and_wrong_entries (test_m0.TestM0.test_registry_valid_and_wrong_entries) ... ok
+test_synthetic_fitted_estimator (test_m0.TestM0.test_synthetic_fitted_estimator) ... ok
+test_transport_and_inventory (test_m0.TestM0.test_transport_and_inventory) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.148s
+
+OK

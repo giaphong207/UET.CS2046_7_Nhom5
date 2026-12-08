@@ -1,0 +1,91 @@
+{
+  "scope": "local synthetic antithetic permutation Shapley; independent implementation, not SHAP library parity",
+  "features": 10,
+  "background_rows": 32,
+  "sample_rows": 24,
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "reference": "mean of three 16-permutation estimates, not ground truth",
+  "records": [
+    {
+      "permutations": 1,
+      "seed": 11,
+      "seconds": 0.013149617000181024,
+      "max_abs_additivity_residual": 5.551115123125783e-17
+    },
+    {
+      "permutations": 1,
+      "seed": 23,
+      "seconds": 0.012878445000296779,
+      "max_abs_additivity_residual": 5.551115123125783e-17
+    },
+    {
+      "permutations": 1,
+      "seed": 47,
+      "seconds": 0.01945753700010755,
+      "max_abs_additivity_residual": 5.551115123125783e-17
+    },
+    {
+      "permutations": 4,
+      "seed": 11,
+      "seconds": 0.06155081999986578,
+      "max_abs_additivity_residual": 5.551115123125783e-17
+    },
+    {
+      "permutations": 4,
+      "seed": 23,
+      "seconds": 0.062160492000202794,
+      "max_abs_additivity_residual": 5.551115123125783e-17
+    },
+    {
+      "permutations": 4,
+      "seed": 47,
+      "seconds": 0.058612309000181995,
+      "max_abs_additivity_residual": 5.551115123125783e-17
+    },
+    {
+      "permutations": 16,
+      "seed": 11,
+      "seconds": 0.21667422200016517,
+      "max_abs_additivity_residual": 1.1102230246251565e-16
+    },
+    {
+      "permutations": 16,
+      "seed": 23,
+      "seconds": 0.2977180400002908,
+      "max_abs_additivity_residual": 1.1102230246251565e-16
+    },
+    {
+      "permutations": 16,
+      "seed": 47,
+      "seconds": 0.2447256959999322,
+      "max_abs_additivity_residual": 1.1102230246251565e-16
+    }
+  ],
+  "summaries": [
+    {
+      "permutations": 1,
+      "mean_seconds": 0.015161866333528451,
+      "mean_attribution_rmse_vs_16_seed_mean": 0.0028304561687310745,
+      "mean_pairwise_attribution_rmse": 0.0038968722309905405,
+      "mean_pairwise_global_importance_spearman": 0.9838383838383837
+    },
+    {
+      "permutations": 4,
+      "mean_seconds": 0.06077454033341686,
+      "mean_attribution_rmse_vs_16_seed_mean": 0.0014862992788686868,
+      "mean_pairwise_attribution_rmse": 0.002157273922432329,
+      "mean_pairwise_global_importance_spearman": 0.9999999999999999
+    },
+    {
+      "permutations": 16,
+      "mean_seconds": 0.25303931933346274,
+      "mean_attribution_rmse_vs_16_seed_mean": 0.0006680722397644049,
+      "mean_pairwise_attribution_rmse": 0.0011613665376526965,
+      "mean_pairwise_global_importance_spearman": 0.9999999999999999
+    }
+  ]
+}

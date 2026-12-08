@@ -1,0 +1,42 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+test_exception_restores_all_methods (test_guard_real_lime.RealLimeGuard.test_exception_restores_all_methods) ... ok
+test_real_explanation_and_predictive_state (test_guard_real_lime.RealLimeGuard.test_real_explanation_and_predictive_state) ... /kaggle/working/m5_20261205T104330749437Z_a6d38073cb96/venv_frozen.9a277779/lib/python3.13/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but LogisticRegression was fitted with feature names
+  warnings.warn(
+ok
+test_v1_conflict_is_reproduced (test_guard_real_lime.RealLimeGuard.test_v1_conflict_is_reproduced) ... ok
+test_wrong_reference_rejected (test_guard_real_lime.RealLimeGuard.test_wrong_reference_rejected) ... ok
+test_actual_a4_selector_and_wrapper_are_blocked (test_guard_xgboost.A4SelectorGuard.test_actual_a4_selector_and_wrapper_are_blocked) ... ok
+test_fit_blocked (test_guard_xgboost.XGBoostGuard.test_fit_blocked) ... ok
+test_synthetic_full_reduced_cases_and_guard_with_mock_shap (test_orchestration_mock_shap.OrchestrationWiring.test_synthetic_full_reduced_cases_and_guard_with_mock_shap) ... /kaggle/working/m5_20261205T104330749437Z_a6d38073cb96/venv_frozen.9a277779/lib/python3.13/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but LogisticRegression was fitted with feature names
+  warnings.warn(
+/kaggle/working/m5_20261205T104330749437Z_a6d38073cb96/venv_frozen.9a277779/lib/python3.13/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but LogisticRegression was fitted with feature names
+  warnings.warn(
+/kaggle/working/m5_20261205T104330749437Z_a6d38073cb96/venv_frozen.9a277779/lib/python3.13/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but LogisticRegression was fitted with feature names
+  warnings.warn(
+/kaggle/working/m5_20261205T104330749437Z_a6d38073cb96/venv_frozen.9a277779/lib/python3.13/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but LogisticRegression was fitted with feature names
+  warnings.warn(
+/kaggle/working/m5_20261205T104330749437Z_a6d38073cb96/venv_frozen.9a277779/lib/python3.13/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but LogisticRegression was fitted with feature names
+  warnings.warn(
+/kaggle/working/m5_20261205T104330749437Z_a6d38073cb96/venv_frozen.9a277779/lib/python3.13/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but LogisticRegression was fitted with feature names
+  warnings.warn(
+/kaggle/working/m5_20261205T104330749437Z_a6d38073cb96/venv_frozen.9a277779/lib/python3.13/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but LogisticRegression was fitted with feature names
+  warnings.warn(
+/kaggle/working/m5_20261205T104330749437Z_a6d38073cb96/venv_frozen.9a277779/lib/python3.13/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but LogisticRegression was fitted with feature names
+  warnings.warn(
+/kaggle/working/m5_20261205T104330749437Z_a6d38073cb96/venv_frozen.9a277779/lib/python3.13/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but LogisticRegression was fitted with feature names
+  warnings.warn(
+ok
+test_real_lime_and_guard (test_real_lime_component.RealLime.test_real_lime_and_guard) ... ok
+test_four_permutations_and_additivity (test_real_shap_component.RealShap.test_four_permutations_and_additivity) ... /kaggle/working/m5_20261205T104330749437Z_a6d38073cb96/candidate_v6_source/src/explanation_candidate.py:17: ResourceWarning: unclosed file <_io.BufferedReader name='/kaggle/working/m5_20261205T104330749437Z_a6d38073cb96/venv_frozen.9a277779/lib/python3.13/site-packages/shap/explainers/_permutation.py'>
+  digest=lambda p:hashlib.sha256(open(p,'rb').read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/kaggle/working/m5_20261205T104330749437Z_a6d38073cb96/candidate_v6_source/src/explanation_candidate.py:17: ResourceWarning: unclosed file <_io.BufferedReader name='/kaggle/working/m5_20261205T104330749437Z_a6d38073cb96/venv_frozen.9a277779/lib/python3.13/site-packages/shap/utils/_masked_model.py'>
+  digest=lambda p:hashlib.sha256(open(p,'rb').read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.931s
+
+OK

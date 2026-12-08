@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "verified_at_utc": "2026-11-25T08:45:49.634710+00:00",
+  "checks": {
+    "branch_and_HEAD_unchanged": true,
+    "all_refs_unchanged": true,
+    "staging_unchanged": true,
+    "only_new_audit_directory_in_status": true,
+    "all_preexisting_files_unchanged": true,
+    "original_downloads_unchanged": true,
+    "supplementary_original_unchanged": true
+  },
+  "git_after": {
+    "branch": "fix/revert-pr5-main",
+    "head": "da30ab612fb4ade10602327824e8135babc8da13",
+    "references": [
+      "refs/heads/feature/lead-modeling-a 2b8036d2f22401ceb57472de8e9572d7b897f4af",
+      "refs/heads/fix/revert-pr5-main da30ab612fb4ade10602327824e8135babc8da13",
+      "refs/heads/integration/a4-a5-v3 efe9269f4135eff4fc04f8b15c5edf2bff95cf18",
+      "refs/heads/main d3ca70d0f86d22a634c12bbf0a2d3d1201e18712",
+      "refs/remotes/origin/HEAD 0e39f5c2fbdb007393597e9585ccb7a279ea35b0",
+      "refs/remotes/origin/Hưng 614ff78e25af65502bb20b995b003dcca922b75c",
+      "refs/remotes/origin/Phong 9951cf99e57bf75cbe4569992995ccda20a26d25",
+      "refs/remotes/origin/QA 1eb4b9279426f1a2b619377ba2862c7dd5756106",
+      "refs/remotes/origin/Thành 3e72683caf5cefcd4c05becacd152b2cff7afb9b",
+      "refs/remotes/origin/feature/lead-modeling-a 2b8036d2f22401ceb57472de8e9572d7b897f4af",
+      "refs/remotes/origin/fix/revert-pr5-main da30ab612fb4ade10602327824e8135babc8da13",
+      "refs/remotes/origin/integration/a4-a5-v3 efe9269f4135eff4fc04f8b15c5edf2bff95cf18",
+      "refs/remotes/origin/main 0e39f5c2fbdb007393597e9585ccb7a279ea35b0"
+    ],
+    "staged_diff": "",
+    "worktree_status": "?? .DS_Store\n?? m5_final_audit_20261125T063753Z/\n?? m5_kaggle/\n?? research/\n?? shared_splits/\n?? src/"
+  },
+  "preserved_preexisting_files": 75,
+  "preserved_original_downloads": 4,
+  "preserved_refs": 13,
+  "supplementary_sha256": "0f88ef9d6fa06ff7ef5be74aa053fc46b41778dc6b5eb36a8d36960aa049cb8c",
+  "file_differences": [],
+  "original_download_differences": [],
+  "official_training_or_heldout_scoring_performed": false
+}

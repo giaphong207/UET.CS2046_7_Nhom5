@@ -1,0 +1,1738 @@
+{
+  "schema": "M5_FINAL_INDEPENDENT_ARTIFACT_AUDIT_V1",
+  "generated_at_utc": "2026-11-25T08:45:49.653376+00:00",
+  "status": "PASS",
+  "status_scope": "ARTIFACT_INTEGRITY_AND_EVIDENCE_CONSISTENCY_ONLY",
+  "overall_readiness": "BLOCKED — PREFLIGHT INCOMPLETE",
+  "overall_release_decision": "NO_GO",
+  "ready_for_official_release_review": false,
+  "all_preflight_checks_passed": false,
+  "run_id": "m5_20261125T060904805353Z_a50cfefb4a22",
+  "original_readiness_status": "BLOCKED — PREFLIGHT INCOMPLETE",
+  "original_failed_checks": [
+    "kaggle_session_identity_recorded",
+    "kaggle_session_quotas_recorded"
+  ],
+  "scientific_release_status": "PENDING",
+  "official_execution_authorized": false,
+  "official_A4_A5_or_heldout_scoring_performed_by_audit": false,
+  "clean_session_reproducibility_established": false,
+  "full_data_runtime_or_official_explanations_established": false,
+  "gates": [
+    {
+      "gate": "original_artifact_integrity",
+      "decision": "GO_FOR_BYTE_AND_SEMANTIC_AUDIT_SCOPE"
+    },
+    {
+      "gate": "approved_complete_source",
+      "decision": "GO_FOR_IMMUTABLE_SOURCE_BINDING"
+    },
+    {
+      "gate": "original_environment_and_synthetic_regressions",
+      "decision": "GO_FOR_ORIGINAL_PREFLIGHT_SOFTWARE_SCOPE"
+    },
+    {
+      "gate": "canonical_dataset_and_split",
+      "decision": "GO_FOR_READ_ONLY_INPUT_VERIFICATION"
+    },
+    {
+      "gate": "supplementary_JSON",
+      "decision": "GO_FOR_CORROBORATING_RESOURCE_EVIDENCE"
+    },
+    {
+      "gate": "revised_transport_and_local_software",
+      "decision": "GO_FOR_LOCAL_TRANSPORT_SYNTAX_AND_BOOTSTRAP_SCOPE"
+    },
+    {
+      "gate": "revised_clean_Kaggle_execution",
+      "decision": "NO_GO",
+      "missing": "Actual unchanged revised notebook run and independently verified export"
+    },
+    {
+      "gate": "saved_version_and_session_image_identity",
+      "decision": "NO_GO",
+      "missing": "Independent version/run association and genuine execution-specific identifiers"
+    },
+    {
+      "gate": "session_output_quotas_and_effective_capacity",
+      "decision": "NO_GO",
+      "missing": "Dated service quotas, readable effective CPU/memory limits and workload capacity review"
+    },
+    {
+      "gate": "fresh_upstream_refs",
+      "decision": "PENDING_NEW_SESSION_VERIFICATION",
+      "missing": "Fresh successful main lookup and exact pinned Hưng match"
+    },
+    {
+      "gate": "A_B_C_B_v16_SMOTE_and_common_FINAL",
+      "decision": "NO_GO_FOR_GROUP_RELEASE",
+      "missing": "Exact approved v16 identity, scientific alignment, resampling validity and identical original-row prediction schema/order"
+    },
+    {
+      "gate": "scientific_release",
+      "decision": "NO_GO",
+      "missing": "Separate genuine training and held-out scoring approval reflected in a reviewed source that satisfies the unchanged native gate"
+    },
+    {
+      "gate": "scientific_gate_enforcement",
+      "decision": "GO_FOR_PRESERVED_PENDING_ENFORCEMENT"
+    }
+  ],
+  "final_read_only_reverification_checks": [
+    {
+      "check": "original_audits_pass_with_limited_scope",
+      "status": "PASS",
+      "details": "87 artifact consistency checks; no release or clean Kaggle proof inferred"
+    },
+    {
+      "check": "all_immutable_run_namespaces_match",
+      "status": "PASS",
+      "details": "m5_20261125T060904805353Z_a50cfefb4a22"
+    },
+    {
+      "check": "extracted_original_evidence_unchanged",
+      "status": "PASS",
+      "details": {
+        "files": 124,
+        "indexed_artifacts": 123
+      }
+    },
+    {
+      "check": "original_zip_still_matches_external_checksum",
+      "status": "PASS",
+      "details": {
+        "sha256": "5c14fdb87fc5347a8375025845f9a592287760b15a2d1d1a2db615ff435934bf",
+        "bytes": 600699320
+      }
+    },
+    {
+      "check": "original_inventory_copy_and_embedded_inventory_agree",
+      "status": "PASS",
+      "details": "ed55b6ccc433077dbfc37a79584fe254e3134dd8ab74e79c6f543e671d598c2d"
+    },
+    {
+      "check": "approved_source_tree_current_exact",
+      "status": "PASS",
+      "details": {
+        "commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+        "tree": "e5517d9bba83479174f7921e6cc84044a4e6d43f",
+        "files": 62
+      }
+    },
+    {
+      "check": "native_scientific_identity_unchanged",
+      "status": "PASS",
+      "details": "993961640a66d4eafc7d5c3a34d6ef72c81cc295426e99091e0d8d40e69fa7a1"
+    },
+    {
+      "check": "protocol_and_amendment_gate_unchanged",
+      "status": "PASS",
+      "details": {
+        "status": "PENDING",
+        "reason": "No authorization for official full-dataset A4 training or held-out scoring; primary selector implementation is ready subject to synthetic validation"
+      }
+    },
+    {
+      "check": "original_command_return_codes_rechecked",
+      "status": "PASS",
+      "details": {
+        "commands": 28
+      }
+    },
+    {
+      "check": "original_actual_regression_xml_rechecked",
+      "status": "PASS",
+      "details": {
+        "tests": 295,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suite_seconds": 65.95,
+        "testcase_count": 295
+      }
+    },
+    {
+      "check": "dataset_verification_remains_canonical",
+      "status": "PASS",
+      "details": {
+        "csv_sha256": "19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0",
+        "split_sha256": "26f95eee418ae5510ce7e2f27369f02cf3385104dadb0b327715ef924c11bae3"
+      }
+    },
+    {
+      "check": "supplementary_resource_reverified",
+      "status": "PASS",
+      "details": {
+        "strict_JSON_no_duplicate_or_nonfinite_values": true,
+        "bytes_match_reported_2518": true,
+        "sha_matches_prior_supplement_audit": true,
+        "audit_copy_is_byte_identical": true,
+        "matches_immutable_export_readiness_inventory_and_preflight_run": true,
+        "supplementary_scope_preserved": true,
+        "static_platform_and_CPU_match_original": true,
+        "host_MemTotal_matches_original": true,
+        "dynamic_host_memory_sane": true,
+        "verified_MemAvailable_is_31388092_kB": true,
+        "filesystem_values_positive_and_ordered": true,
+        "timestamp_after_original_source_final_check": true,
+        "all_five_context_fields_remain_null": true,
+        "scientific_release_pending_and_execution_unauthorized": true
+      }
+    },
+    {
+      "check": "final_revised_bundle_still_matches_verified_bytes",
+      "status": "PASS",
+      "details": {
+        "sha256": "b0073a91de0f841b43679aedcf98d0c8b7ce097eb855b594f756536789f90ada",
+        "bytes": 597095450,
+        "members": 61,
+        "decoded_payloads": 49
+      }
+    },
+    {
+      "check": "final_revised_support_files_unchanged",
+      "status": "PASS",
+      "details": "49 encoded payloads are bound by the unchanged verified ZIP"
+    },
+    {
+      "check": "final_revised_generator_and_helpers_match_distribution",
+      "status": "PASS",
+      "details": "Prepared revision remains the tested distribution"
+    },
+    {
+      "check": "fourteen_revised_cells_remain_unexecuted_and_compile",
+      "status": "PASS",
+      "details": {
+        "code_cells": 14
+      }
+    },
+    {
+      "check": "local_portability_validation_log_passes",
+      "status": "PASS",
+      "details": "12 local software tests; only pip was installed in disposable bootstrap venvs"
+    },
+    {
+      "check": "original_missing_metadata_and_blocked_status_preserved",
+      "status": "PASS",
+      "details": [
+        "kaggle_session_identity_recorded",
+        "kaggle_session_quotas_recorded"
+      ]
+    },
+    {
+      "check": "provider_recheck_not_executed_and_no_metadata_invented",
+      "status": "PASS",
+      "details": "AUTOMATIC_APPROVAL_REVIEW_SERVICE_FAILURE"
+    },
+    {
+      "check": "final_workspace_and_original_evidence_preserved",
+      "status": "PASS",
+      "details": {
+        "branch_and_HEAD_unchanged": true,
+        "all_refs_unchanged": true,
+        "staging_unchanged": true,
+        "only_new_audit_directory_in_status": true,
+        "all_preexisting_files_unchanged": true,
+        "original_downloads_unchanged": true,
+        "supplementary_original_unchanged": true
+      }
+    }
+  ],
+  "original_byte_audit": {
+    "status": "PASS",
+    "scope": "INDEPENDENT_BYTE_INTEGRITY_AUDIT_ONLY",
+    "audited_at_utc": "2026-11-25T06:44:50.453831+00:00",
+    "run_id": "m5_20261125T060904805353Z_a50cfefb4a22",
+    "original_zip_path": "/Users/humanormal/Downloads/m5_20261125T060904805353Z_a50cfefb4a22_preflight_export.zip",
+    "original_zip_sha256": "5c14fdb87fc5347a8375025845f9a592287760b15a2d1d1a2db615ff435934bf",
+    "original_zip_bytes": 600699320,
+    "inventory_sha256": "ed55b6ccc433077dbfc37a79584fe254e3134dd8ab74e79c6f543e671d598c2d",
+    "indexed_artifacts_verified": 123,
+    "zip_members_verified": 124,
+    "uncompressed_bytes": 600676692,
+    "safe_extraction_checks": "PASS",
+    "source_commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+    "source_tree": "e5517d9bba83479174f7921e6cc84044a4e6d43f",
+    "source_archive_sha256": "1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd",
+    "source_manifest_sha256": "20f561f998d2374e2d01d1316244752ca357e635c4f27b843e7615d08e40ecae",
+    "source_tracked_files_verified": 62,
+    "source_files_match_approved_git_tree": true,
+    "source_native_sha256": "993961640a66d4eafc7d5c3a34d6ef72c81cc295426e99091e0d8d40e69fa7a1",
+    "wheelhouse_distributions_verified": 48,
+    "official_training_or_heldout_scoring_performed": false,
+    "clean_session_reproducibility_established": false
+  },
+  "original_extracted_artifact_sha256": {
+    "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_LIME/lime_FN.html": "9db5c0409ae8abc5934ddff365f289f53584f1b938d269223157b03486900739",
+    "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_LIME/lime_FN.png": "3d7f08ee43298cc2441ab02ad4bf62f4ce9e4e5ded1019b98ec2a05fdb11d774",
+    "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_LIME/lime_FP.html": "24e2bbf4f9976aa1141ad2594ea8b1b144ce7310d1d1bb27dec858d68b719b35",
+    "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_LIME/lime_FP.png": "070338e286913671b501d3adbdd965cd81654e1e63b41d4542f9982b57022ba4",
+    "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_LIME/lime_TP.html": "f75a78294087fa7fa20e69bdf25941054875284f9ba78ff468d578176de6bb2b",
+    "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_LIME/lime_TP.png": "b52e65075d62c18cbb408e7f04576c1622e672b5c765b0b04c3308899fd6c7b9",
+    "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_LIME/lime_metadata.json": "5a5f0622e4e7c1bfffebad5875e58a2950855d78240997743a19c616012a0d3a",
+    "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_LIME/lime_training_source_indices.npy": "210ae4f4ce43141497c89980c375a9db19b173faf035d351723bae7491bdaa18",
+    "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_SHAP/shap_attributions.npz": "fd692350dd3d8a4ad598a8c2bf27736ad1d561aa0db27ba6de9b0678f751f543",
+    "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_SHAP/shap_bar_final.png": "d095dbd7cc4ee5bfe7fbf16ff7bbde7174110cc23787fe27f02bd6e39330a073",
+    "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_SHAP/shap_beeswarm_final.png": "b2a8113d63c09a20b1d5029e1daaf7ecd74fd3010c92d587eaea24ba118fee87",
+    "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_SHAP/shap_metadata.json": "6ff1a7eaff033c349441ccfe316b161f7d6572ba48cc4d1a412aae2e631cc73d",
+    "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_SHAP/shap_selected_source_rows.npz": "9c5381b2fb199b166cbb223e5d8ec9fbd74162935b97b7a94c8fa071f3ddc9e9",
+    "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_SHAP/shap_waterfall_final.png": "ad96a16221f7e75202cf6f85514c16337582b6f8447729d50aab2670c173477b",
+    "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_model.joblib": "d5b4c15f019bda8f3d081f6b76904ff70d6396cd2cfc6c7202f57c5b29a02494",
+    "environment/pip-freeze-frozen.txt": "7b6ad43cf6df00f42ed406f11423dc826f9440d60664760379648091ef98d1ed",
+    "environment/pip-freeze-resolution.txt": "7b6ad43cf6df00f42ed406f11423dc826f9440d60664760379648091ef98d1ed",
+    "environment/pip-inspect-frozen.json": "100f5b894994d2f90a5a54429b5ed56ac4235e96de7a462d2a9fc32618c50bfe",
+    "environment/pip-inspect-resolution.json": "2ae6511a2fa1fdc573315b7b615355f551ea47da1146acfd475792e4d283821a",
+    "environment/requirements-kaggle.lock": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+    "environment/requirements-resolved.txt": "fb10052d4741ed9804e92d210692b1a27b92ac35eefd56443216f09e47eb3567",
+    "environment/wheelhouse/attrs-26.1.0-py3-none-any.whl": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+    "environment/wheelhouse/cloudpickle-3.1.3-py3-none-any.whl": "1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb",
+    "environment/wheelhouse/contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "f1219a8898523cba821085f2da8a1b962cc696325763f09d7f93538ba43b2d70",
+    "environment/wheelhouse/cycler-0.12.1-py3-none-any.whl": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+    "environment/wheelhouse/fastjsonschema-2.22.3-py3-none-any.whl": "f670b443830b75aca3f00b75949efa20f4b2a80302ec7a21505c28dd54cffd43",
+    "environment/wheelhouse/fonttools-4.68.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "08851f7d2b983412f490b73a7c56f17cbda1d4d85d2ad3f857564bf15b5d9475",
+    "environment/wheelhouse/imageio-2.38.2-py3-none-any.whl": "d71174e7af8369a4f73525c5b1c0d2621eb2827ed3cfd7327560be02ac1b4084",
+    "environment/wheelhouse/iniconfig-2.3.1-py3-none-any.whl": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+    "environment/wheelhouse/joblib-1.6.0-py3-none-any.whl": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba",
+    "environment/wheelhouse/jsonschema-4.26.0-py3-none-any.whl": "d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce",
+    "environment/wheelhouse/jsonschema_specifications-2025.9.1-py3-none-any.whl": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe",
+    "environment/wheelhouse/jupyter_core-5.9.1-py3-none-any.whl": "ebf87fdc6073d142e114c72c9e29a9d7ca03fad818c5d300ce2adc1fb0743407",
+    "environment/wheelhouse/kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "74ad5c3dad54a4641b4c28cd15ded70899d04459c6c7aeacafea716be97cce6d",
+    "environment/wheelhouse/lazy_loader-0.6-py3-none-any.whl": "77253be3391b06124a0e16105bd663b6c54470af1a9ca8e1cf026f38d58ed056",
+    "environment/wheelhouse/lime-0.2.0.1-py3-none-any.whl": "2630d11ad829e593ec7b8fc0a896400b277bff516c910af0f8de8b0843b617b3",
+    "environment/wheelhouse/matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "1944895967f87c84c9b4bad29a707b31f5b36df4a3a2339ea1f8ea3ce5105539",
+    "environment/wheelhouse/narwhals-2.29.0-py3-none-any.whl": "1c69b3dc30240f6e848c5a673cafc86affa44184ecce721e25b7194663ad10dc",
+    "environment/wheelhouse/nbformat-5.11.1-py3-none-any.whl": "cc6698fa75f4fab8755ead786317815f13a6fee3b53311c0abb1a8b51d52f7ec",
+    "environment/wheelhouse/networkx-3.7-py3-none-any.whl": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0",
+    "environment/wheelhouse/numpy-2.4.6-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "a7830bab239b79cda9c08c2da014761cafb48da6150e1da17ac06283f43b6089",
+    "environment/wheelhouse/nvidia_nccl_cu12-2.32.6-py3-none-manylinux_2_27_x86_64.whl": "2a6e6d5ddfc08970eca872be3dfa2650b24fa10a2043974465a9cae9c64ed6d8",
+    "environment/wheelhouse/packaging-26.3-py3-none-any.whl": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+    "environment/wheelhouse/pandas-2.3.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": "318d77e0e42a628c04dc56bcef4b40de67918f7041c2b061af1da41dcff670ac",
+    "environment/wheelhouse/pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "5f56499c1a74d2b862beb0c33b8016f99d095858455df9d21583bbbc1c15b582",
+    "environment/wheelhouse/pip-26.3-py3-none-any.whl": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+    "environment/wheelhouse/platformdirs-4.14.8-py3-none-any.whl": "1e34af590de4d978631b751eb2202f2fee4497537a17c1720b12fcf57b331392",
+    "environment/wheelhouse/pluggy-1.7.0-py3-none-any.whl": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+    "environment/wheelhouse/pygments-2.21.0-py3-none-any.whl": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+    "environment/wheelhouse/pyparsing-3.3.3-py3-none-any.whl": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+    "environment/wheelhouse/pytest-9.2.0-py3-none-any.whl": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588",
+    "environment/wheelhouse/python_dateutil-4.0.0-py3-none-any.whl": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+    "environment/wheelhouse/pytz-2026.6-py2.py3-none-any.whl": "7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3",
+    "environment/wheelhouse/pyyaml-6.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": "0f29edc409a6392443abf94b9cf89ce99889a1dd5376d94316ae5145dfedd5d6",
+    "environment/wheelhouse/referencing-0.37.0-py3-none-any.whl": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231",
+    "environment/wheelhouse/rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "7868b85224291c6cb6759f9b5adb9745f486d226f62b16a614dd5a2a5ab2b35b",
+    "environment/wheelhouse/scikit_image-0.26.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": "b36ab5e778bf50af5ff386c3ac508027dc3aaeccf2161bdf96bde6848f44d21b",
+    "environment/wheelhouse/scikit_learn-1.9.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "55e79d6e9b0923f1a978179822bd43d7f5543f45e970a00fe861f43486380aba",
+    "environment/wheelhouse/scipy-1.17.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "581b2264fc0aa555f3f435a5944da7504ea3a065d7029ad60e7c3d1ae09c5464",
+    "environment/wheelhouse/setuptools-84.2.1-py3-none-any.whl": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+    "environment/wheelhouse/shap-0.54.1-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "21ebf8eb8f9d407105ced63a2c60dadce23e21be35e1e8c167554a1c780c6782",
+    "environment/wheelhouse/slicer-0.0.8-py3-none-any.whl": "6c206258543aecd010d497dc2eca9d2805860a0b3758673903456b7df7934dc3",
+    "environment/wheelhouse/threadpoolctl-3.8.0-py3-none-any.whl": "f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da",
+    "environment/wheelhouse/tifffile-2026.11.16-py3-none-any.whl": "d2103c2537f185868f0a880eceba590b316aa1981bd76d91028e5f2eb0e1a6e6",
+    "environment/wheelhouse/tqdm-4.70.1-py3-none-any.whl": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+    "environment/wheelhouse/traitlets-5.16.1-py3-none-any.whl": "f775618166caa0396c8e337099240f2bd3e5e917d203b2e6fbe21a58d3cb1f6b",
+    "environment/wheelhouse/tzdata-2026.6-py2.py3-none-any.whl": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+    "environment/wheelhouse/wheel-0.48.0-py3-none-any.whl": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab",
+    "environment/wheelhouse/xgboost-3.2.0-py3-none-manylinux_2_28_x86_64.whl": "99b4a6bbcb47212fec5cf5fbe12347215f073c08967431b0122cfbd1ee70312c",
+    "environment/wheelhouse_manifest.json": "84fae0eca0d248f9ba27b48feea9aeaa25f6b7aad825441c5cb39842c340a25c",
+    "evidence/M5_PREFLIGHT_CHECKS.json": "76fd8a0e2c44d96cb7f2aeb9f06d01b3717591661e6027ffc1c9c6a2cd5e5021",
+    "evidence/build_offline_wheelhouse.command.json": "0a736cf2d27979f6fd94cce2afcdaaa46133081f540baa092023916cd22a4a4b",
+    "evidence/canonical_shared_split_cli.command.json": "e6e269be695d36d0b67a323b9c3a0ed3feaf261b2259a31508ebb0a0cd300469",
+    "evidence/compatibility.json": "cb507ee0a256dce80f3bb4aabd79a7697913921f8b23d3f889cd606802c23de7",
+    "evidence/compatibility_verification.command.json": "54655a593c1971c2159e9bb8b30d750fb270e77058b585738b71f16c8e09739b",
+    "evidence/create_replay_venv.command.json": "597546a9395d7e7aa789c67ddadbd1779a21c0d75124114b9721939509b41307",
+    "evidence/create_resolution_venv_without_pip.command.json": "281ca38ab8a198e5d8787ecc91df3ffbc514b8884ff6bcc3c33994ea89881fa7",
+    "evidence/dataset.json": "ec42b0e93c90393e7299b17c56fea054614fd0cfabe5ea127434f5e7c931c226",
+    "evidence/dataset_discovery.json": "2587536db124bb112c5f52dcd11e293469779abadb067578f6e00d411bbf9cda",
+    "evidence/dataset_verification.command.json": "4636a32b11a972e8de8b60be3b17dda7b8c16ba972a13951944ef9295712b033",
+    "evidence/environment.json": "aa7e5e650192387e4992cb4108e778229c9db53a8f0ec58dc9b6dbff77eccca4",
+    "evidence/environment_replay.json": "b6527ac475c5433b4548e2939b0fac4c6e76fb555d2b7538cb877881e9fcf4f5",
+    "evidence/environment_verification.command.json": "02fa479e6245c22f7a129becf04c05c47911675bd38ac2023d18afe16f0536e7",
+    "evidence/final_package_inventory.command.json": "813f4300c84619adb51c7cd40734a4dcb7a6b6fa01d4ff2d296eca4c5021fba4",
+    "evidence/frozen_pip_check.command.json": "f869189dfb56bc710811a04011932b762ec3a0ac901a731a81651fe21891df97",
+    "evidence/frozen_pip_freeze.command.json": "2b3bd4f329ea91a7ca691904d6f22a5acd12d988f3773586644e14cd98c0700c",
+    "evidence/frozen_pip_inspect.command.json": "3b0bdb1e44ad72d76641522e5379d23a314690984bbbaeae1b9291b1107426c5",
+    "evidence/gate.json": "2f953b3aed128683dc03ef9bfc70bb8d7d4ef6701fefc5cb67754fd11e095abd",
+    "evidence/gate_verification.command.json": "30454250672f7b638451c0d3be2bcfe2a11dea666bff2ac130c81cc4e3692d74",
+    "evidence/install_pinned_build_tools.command.json": "529cadd5007ab8d31b329e8307f290f821218b8c119208e03fd24d114f22bda6",
+    "evidence/install_root_dev_explain.command.json": "6e550f5d959b46a30b182ad4b5b9a9b93fbd69fb7d965df2fa513d8eb4b5e02e",
+    "evidence/live_source.json": "12d286e8b79d0016950fdb61c3e7e4fb31f33de0f620c4d150a1f0b8ddf8aa18",
+    "evidence/matplotlib_backend_diagnostic.json": "3c3ffd8b278b335204026a4d1bc06db945ff7de09fbbd0808d2b628ce7b82bd1",
+    "evidence/official_runtime_environment.json": "0ee4846f97b936ed8102a427b1ebaafe10ce1753b30e2dc3ca34ac137b17ed48",
+    "evidence/offline_hashed_replay.command.json": "62fa3f255c5396cbd630b26b04b9385b361cce591a62bbe70868917c8430b082",
+    "evidence/offline_root_install.command.json": "7ba303595d92644391bd84b827622107c9fe84dc1656ca69dc1edd024270d5bd",
+    "evidence/origin_main_lookup.command.json": "56ed2601c517d0b239cfdfc2dfd4b8d91624cd309f306d9e13e47382913f3889",
+    "evidence/plan.json": "28a5eb9849c99609ea6765355dfd47d8bc43ea6ee12dc90a6377deb80da62b3f",
+    "evidence/plan_verification.command.json": "79b47eacae7ca24a7b3f93f78d9e7b83e684e31b021ca706539b3a6a7de54171",
+    "evidence/regression.xml": "df61e79d2603f718e0783b9c66cc6b72d83d4a719949393404d3d669db6feb0c",
+    "evidence/regression_summary.json": "9364a3598ac039bffb651878c348f366bcc07b2218c9ca0c44b47cd775006f66",
+    "evidence/replayed_package_list.command.json": "813f4300c84619adb51c7cd40734a4dcb7a6b6fa01d4ff2d296eca4c5021fba4",
+    "evidence/resolution_pip_freeze.command.json": "123750ad6945a29f0a7959ed40363006f6c339b7f08a2d10af63683a1f7032cd",
+    "evidence/resolution_pip_inspect.command.json": "a8e93509a6a842895f1adad4ef07cd1797076f38531a296be02ddbb78de6993f",
+    "evidence/resolved_package_list.command.json": "eac17e5df22e5da569f882da1f9650bfdae2aa024541addd3f6a4ac8c6ee4270",
+    "evidence/seal_hashed_environment.command.json": "7f76a00e3fc0c298c7c0fc065f0470504ce1470cb1155816ef7274c989495091",
+    "evidence/setup.json": "e4cd618cc6c01c8a3ee7085a22a76caf07927cd735095bb58df6258ef4ee2da6",
+    "evidence/source.json": "8c3204910007ea9fb1bb0b0a340d89c446effe2691feee5a339f372b45d65fd7",
+    "evidence/source_compileall.command.json": "5b26cfb722d6aaaacf1cfc6a8878ba8442abc49fc8f13d19b8d2d5459b067c88",
+    "evidence/source_final.json": "5e7db53bc4fe804252d8535aa1fdf35151fee0a6894acf0d981564c3e04b9176",
+    "evidence/source_final_verification.command.json": "28223e253340db2566ab48df85a1522072d8f1c89d475786fdbf56e902c5e935",
+    "evidence/source_verification.command.json": "e654872217877748ae1550f182f2114c62cb67b2190055167d744a59cfc6aeb3",
+    "evidence/v3_regression.command.json": "93dda592f05e841892a2facf43636868d358c57a1a8dbf580f8bf2f435349e7f",
+    "evidence/verify_resolution_venv_pip.command.json": "c9324f33185c618c9ecf5d0267463f2180aeac642a209d6a7fee0aaaba37556a",
+    "preparation/ENVIRONMENT_DATASET_CHECKLIST.md": "1e162aedbaec843ed04bf1d1f05c0e97bb7c18246c40e782fae17ada48fb83b7",
+    "preparation/M5_EXECUTION_READINESS_REPORT.md": "3aa1825b07d3edd0125694ee0898aabfb41aac4677f6c987ef7909fc1b003eb0",
+    "preparation/M5_Kaggle_Preparation.ipynb": "c12e889a882b934d0851f0ece13a409b2e95eabeb19731a6f2527dd42664674d",
+    "preparation/OFFICIAL_A4_A5_EXECUTION_PLAN.md": "76dfde024a562feb8223ada8b614d6c3933319f85ea74d937a80840adb46679c",
+    "preparation/m5_preflight.py": "1f44bea5d57f9087ba34b5f9327b0e6b1ab3dfa131e972c4fb68bfec3974407a",
+    "preparation/requirements-kaggle-core.constraints.txt": "cf1ff1d711e8b5c46c5f43b9a5c66242617593440a53c697f4e921b3f4ed6bfb",
+    "preparation/requirements-kaggle-tools.constraints.txt": "fff5ca4c41a1f0bd9704cd5feb41a87e45d659c5bf878eebb8c2fa27a54e2afe",
+    "preparation/source_snapshot_manifest.json": "20f561f998d2374e2d01d1316244752ca357e635c4f27b843e7615d08e40ecae",
+    "preparation/uet_diabetes_v3_614ff78e25af_root.tar.gz": "1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd",
+    "exports/artifact_inventory.json": "ed55b6ccc433077dbfc37a79584fe254e3134dd8ab74e79c6f543e671d598c2d"
+  },
+  "original_semantic_audit": {
+    "evidence": "artifact_semantic_findings.json",
+    "sha256": "90841cdfde7cf96ab8e049a8e527894de662926f9b2038d8e2cd1d708e978229",
+    "check_count": 87,
+    "checks": [
+      {
+        "check": "independent_byte_audit",
+        "status": "PASS",
+        "details": "artifact_integrity_base.json"
+      },
+      {
+        "check": "target_marker_environment",
+        "status": "PASS",
+        "details": {
+          "implementation_name": "cpython",
+          "implementation_version": "3.13.18",
+          "os_name": "posix",
+          "platform_machine": "x86_64",
+          "platform_release": "6.18.55+",
+          "platform_system": "Linux",
+          "platform_version": "#1 SMP Thu Oct 22 16:37:21 UTC 2026",
+          "python_full_version": "3.13.18",
+          "platform_python_implementation": "CPython",
+          "python_version": "3.13",
+          "sys_platform": "linux",
+          "extra": ""
+        }
+      },
+      {
+        "check": "lock_wheel_manifest_match",
+        "status": "PASS",
+        "details": {
+          "count": 48,
+          "lock_sha256": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d"
+        }
+      },
+      {
+        "check": "resolved_requirements_equal_lock",
+        "status": "PASS",
+        "details": 48
+      },
+      {
+        "check": "reported_replay_and_environment_inventories",
+        "status": "PASS",
+        "details": {
+          "dependencies": 48,
+          "root_version": "0.3.0"
+        }
+      },
+      {
+        "check": "pip_inspect_inventory_resolution",
+        "status": "PASS",
+        "details": 49
+      },
+      {
+        "check": "pip_freeze_inventory_resolution",
+        "status": "PASS",
+        "details": 48
+      },
+      {
+        "check": "pip_inspect_inventory_frozen",
+        "status": "PASS",
+        "details": 49
+      },
+      {
+        "check": "pip_freeze_inventory_frozen",
+        "status": "PASS",
+        "details": 48
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:attrs",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.9",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:cloudpickle",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.8",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:contourpy",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.12",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:cycler",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.8",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:fastjsonschema",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.10",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:fonttools",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.11",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:imageio",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.11",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:iniconfig",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.10",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:joblib",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.10",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:jsonschema",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.10",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:jsonschema-specifications",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.9",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:jupyter-core",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.10",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:kiwisolver",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.10",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:lazy-loader",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.9",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:lime",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.5",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:matplotlib",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.11",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:narwhals",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.10",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:nbformat",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.10",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:networkx",
+        "status": "PASS",
+        "details": {
+          "requires_python": "!=3.14.1,>=3.12",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:numpy",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.11",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:nvidia-nccl-cu12",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:packaging",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.9",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:pandas",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.9",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:pillow",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.11",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:pip",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.10",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:platformdirs",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.11",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:pluggy",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.10",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:pygments",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.9",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:pyparsing",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.9",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:pytest",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.10",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:python-dateutil",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.11",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:pytz",
+        "status": "PASS",
+        "details": {
+          "requires_python": "",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:pyyaml",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.8",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:referencing",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.10",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:rpds-py",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.11",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:scikit-image",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.11",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:scikit-learn",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.11",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:scipy",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.11",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:setuptools",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.10",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:shap",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.12",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:slicer",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.6",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:threadpoolctl",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.10",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:tifffile",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.12",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:tqdm",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.8",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:traitlets",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.10",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:tzdata",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=2",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:wheel",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.9",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "wheel_metadata_and_target_tags:xgboost",
+        "status": "PASS",
+        "details": {
+          "requires_python": ">=3.10",
+          "tag_match": true
+        }
+      },
+      {
+        "check": "target_default_dependency_closure",
+        "status": "PASS",
+        "details": 633
+      },
+      {
+        "check": "root_dev_explain_requirements",
+        "status": "PASS",
+        "details": [
+          {
+            "requirement": "numpy>=1.26,<3",
+            "installed": "2.4.6",
+            "satisfied": true
+          },
+          {
+            "requirement": "pandas>=2.0,<3",
+            "installed": "2.3.3",
+            "satisfied": true
+          },
+          {
+            "requirement": "scikit-learn>=1.5,<2",
+            "installed": "1.9.1",
+            "satisfied": true
+          },
+          {
+            "requirement": "scipy>=1.12,<2",
+            "installed": "1.17.1",
+            "satisfied": true
+          },
+          {
+            "requirement": "xgboost>=2.1,<4",
+            "installed": "3.2.0",
+            "satisfied": true
+          },
+          {
+            "requirement": "matplotlib>=3.8,<4",
+            "installed": "3.11.2",
+            "satisfied": true
+          },
+          {
+            "requirement": "joblib>=1.3,<2",
+            "installed": "1.6.0",
+            "satisfied": true
+          },
+          {
+            "requirement": "PyYAML>=6,<7",
+            "installed": "6.0.3",
+            "satisfied": true
+          },
+          {
+            "requirement": "nbformat>=5,<6",
+            "installed": "5.11.1",
+            "satisfied": true
+          },
+          {
+            "requirement": "pytest>=8,<10",
+            "installed": "9.2.0",
+            "satisfied": true
+          },
+          {
+            "requirement": "shap>=0.46,<1",
+            "installed": "0.54.1",
+            "satisfied": true
+          },
+          {
+            "requirement": "lime>=0.2.0.1,<1",
+            "installed": "0.2.0.1",
+            "satisfied": true
+          }
+        ]
+      },
+      {
+        "check": "reported_environment_subchecks",
+        "status": "PASS",
+        "details": 37
+      },
+      {
+        "check": "all_indexed_command_returns_zero",
+        "status": "PASS",
+        "details": 28
+      },
+      {
+        "check": "command_inventory:resolved_package_list",
+        "status": "PASS",
+        "details": "evidence/resolved_package_list.command.json"
+      },
+      {
+        "check": "command_inventory:replayed_package_list",
+        "status": "PASS",
+        "details": "evidence/replayed_package_list.command.json"
+      },
+      {
+        "check": "command_inventory:final_package_inventory",
+        "status": "PASS",
+        "details": "evidence/final_package_inventory.command.json"
+      },
+      {
+        "check": "helper_stdout_matches_artifact:source",
+        "status": "PASS",
+        "details": "source"
+      },
+      {
+        "check": "helper_stdout_matches_artifact:environment",
+        "status": "PASS",
+        "details": "environment"
+      },
+      {
+        "check": "helper_stdout_matches_artifact:gate",
+        "status": "PASS",
+        "details": "gate"
+      },
+      {
+        "check": "helper_stdout_matches_artifact:dataset",
+        "status": "PASS",
+        "details": "dataset"
+      },
+      {
+        "check": "helper_stdout_matches_artifact:compatibility",
+        "status": "PASS",
+        "details": "compatibility"
+      },
+      {
+        "check": "helper_stdout_matches_artifact:plan",
+        "status": "PASS",
+        "details": "plan"
+      },
+      {
+        "check": "helper_stdout_matches_artifact:source_final",
+        "status": "PASS",
+        "details": "source_final"
+      },
+      {
+        "check": "offline_replay_command_enforces_hashes",
+        "status": "PASS",
+        "details": [
+          "/usr/bin/python3",
+          "-m",
+          "pip",
+          "--python",
+          "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/venv_frozen/bin/python",
+          "install",
+          "--no-index",
+          "--find-links",
+          "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/environment/wheelhouse",
+          "--require-hashes",
+          "-r",
+          "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/environment/requirements-kaggle.lock"
+        ]
+      },
+      {
+        "check": "both_venvs_created_without_pip",
+        "status": "PASS",
+        "details": "Raw command evidence; bootstrap installation provenance is incomplete"
+      },
+      {
+        "check": "pip_check_actual_stdout",
+        "status": "PASS",
+        "details": "No broken requirements found."
+      },
+      {
+        "check": "regression_actual_xml_and_command",
+        "status": "PASS",
+        "details": {
+          "tests": 295,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      {
+        "check": "gate_source_and_decision",
+        "status": "PASS",
+        "details": {
+          "status": "PENDING",
+          "reason": "No authorization for official full-dataset A4 training or held-out scoring; primary selector implementation is ready subject to synthetic validation"
+        }
+      },
+      {
+        "check": "actual_pinned_Hung_ref_match",
+        "status": "PASS",
+        "details": {
+          "refs/heads/Hưng": "614ff78e25af65502bb20b995b003dcca922b75c",
+          "refs/heads/main": "0e39f5c2fbdb007393597e9585ccb7a279ea35b0"
+        }
+      },
+      {
+        "check": "dataset_report_matches_cli",
+        "status": "PASS",
+        "details": {
+          "shape": [
+            253680,
+            22
+          ],
+          "split_counts": {
+            "train": 177576,
+            "validation": 38052,
+            "test": 38052
+          }
+        }
+      },
+      {
+        "check": "canonical_inputs_locked",
+        "status": "PASS",
+        "details": "train_test_split(test_size=0.30), then temporary test_size=0.50; stratify=y; random_state=42; preserve returned order"
+      },
+      {
+        "check": "synthetic_shap_arrays",
+        "status": "PASS",
+        "details": {
+          "values": {
+            "shape": [
+              4,
+              21
+            ],
+            "dtype": "float64",
+            "finite": true
+          },
+          "base_values": {
+            "shape": [
+              4
+            ],
+            "dtype": "float64",
+            "finite": true
+          },
+          "data": {
+            "shape": [
+              4,
+              21
+            ],
+            "dtype": "float64",
+            "finite": true
+          },
+          "explained_source_row_indices": {
+            "shape": [
+              4
+            ],
+            "dtype": "int64",
+            "finite": true
+          },
+          "background_source_row_indices": {
+            "shape": [
+              8
+            ],
+            "dtype": "int64",
+            "finite": true
+          }
+        }
+      },
+      {
+        "check": "synthetic_shap_source_ID_namespace",
+        "status": "PASS",
+        "details": {
+          "explained_source_row_indices": [
+            96,
+            99,
+            100,
+            102
+          ],
+          "background_source_row_indices": [
+            8,
+            18,
+            48,
+            62,
+            68,
+            69,
+            72,
+            90
+          ],
+          "explained_test_positions": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "background_train_positions": [
+            8,
+            18,
+            48,
+            62,
+            68,
+            69,
+            72,
+            90
+          ]
+        }
+      },
+      {
+        "check": "synthetic_plot_files_complete",
+        "status": "PASS",
+        "details": [
+          {
+            "path": "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_LIME/lime_FN.png",
+            "bytes": 47603,
+            "png_signature_and_end_valid": true
+          },
+          {
+            "path": "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_LIME/lime_FP.png",
+            "bytes": 49147,
+            "png_signature_and_end_valid": true
+          },
+          {
+            "path": "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_LIME/lime_TP.png",
+            "bytes": 50830,
+            "png_signature_and_end_valid": true
+          },
+          {
+            "path": "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_SHAP/shap_bar_final.png",
+            "bytes": 80294,
+            "png_signature_and_end_valid": true
+          },
+          {
+            "path": "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_SHAP/shap_beeswarm_final.png",
+            "bytes": 91327,
+            "png_signature_and_end_valid": true
+          },
+          {
+            "path": "SYNTHETIC_ONLY_compatibility/SYNTHETIC_ONLY_SHAP/shap_waterfall_final.png",
+            "bytes": 93299,
+            "png_signature_and_end_valid": true
+          }
+        ]
+      },
+      {
+        "check": "synthetic_lime_cases_and_html",
+        "status": "PASS",
+        "details": [
+          "TP",
+          "FP",
+          "FN"
+        ]
+      },
+      {
+        "check": "synthetic_lime_numeric_and_training_namespace",
+        "status": "PASS",
+        "details": {
+          "background_rows": 96,
+          "num_samples": 1000
+        }
+      },
+      {
+        "check": "actual_synthetic_compatibility_reports",
+        "status": "PASS",
+        "details": [
+          {
+            "check": "synthetic_xgboost_sklearn_joblib",
+            "status": "PASS",
+            "details": {
+              "synthetic_training_rows": 96,
+              "synthetic_explanation_rows": 8,
+              "synthetic_cv_folds": 3,
+              "toy_trees": 8,
+              "native_xgboost": true,
+              "clone_cv_selector_serialization": "PASS"
+            }
+          },
+          {
+            "check": "synthetic_SHAP_native_V3_callback",
+            "status": "PASS",
+            "details": {
+              "version": "0.54.1",
+              "algorithm": "permutation",
+              "plots_and_additivity": "PASS",
+              "budgets_scope": "synthetic compatibility only"
+            }
+          },
+          {
+            "check": "synthetic_LIME_native_V3_callback",
+            "status": "PASS",
+            "details": {
+              "version": "0.2.0.1",
+              "num_samples": 1000,
+              "synthetic_cases": [
+                "TP",
+                "FP",
+                "FN"
+              ],
+              "html_and_png": "PASS"
+            }
+          }
+        ]
+      },
+      {
+        "check": "official_templates_prepared_only",
+        "status": "PASS",
+        "details": {
+          "a4": [
+            "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/venv_frozen/bin/python",
+            "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/scripts/run_a4.py",
+            "--data",
+            "/kaggle/input/datasets/alexteboul/diabetes-health-indicators-dataset/diabetes_binary_health_indicators_BRFSS2015.csv",
+            "--output-dir",
+            "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/official/a4_v3_993961640a66",
+            "--trials",
+            "10",
+            "--cv",
+            "3",
+            "--shared-split-indices",
+            "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/UET.CS2046_7_Nhom5/shared_splits/shared_split_indices.npz",
+            "--shared-split-manifest",
+            "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/UET.CS2046_7_Nhom5/shared_splits/shared_split_manifest.json"
+          ],
+          "a5": [
+            "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/venv_frozen/bin/python",
+            "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/scripts/run_a5.py",
+            "--data",
+            "/kaggle/input/datasets/alexteboul/diabetes-health-indicators-dataset/diabetes_binary_health_indicators_BRFSS2015.csv",
+            "--a4-dir",
+            "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/official/a4_v3_993961640a66",
+            "--output-dir",
+            "/kaggle/working/m5_20261125T060904805353Z_a50cfefb4a22/official/a5_v3_993961640a66",
+            "--bootstraps",
+            "1000",
+            "--shap",
+            "--lime",
+            "--shap-samples",
+            "500",
+            "--shap-background-samples",
+            "100"
+          ]
+        }
+      },
+      {
+        "check": "supplementary_resource_json_crosscheck",
+        "status": "PASS",
+        "details": {
+          "bytes_match_user_report": true,
+          "run_id_matches_original_inventory_and_readiness": true,
+          "platform_matches_original_environment": true,
+          "host_cpu_count_matches": true,
+          "host_MemTotal_matches": true,
+          "dynamic_memory_values_sane": true,
+          "disk_values_sane": true,
+          "release_still_pending": true,
+          "recorded_after_original_verification": true,
+          "context_remains_null": true
+        }
+      }
+    ],
+    "target_dependency_edges_inspected": 633
+  },
+  "source": {
+    "commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+    "tree": "e5517d9bba83479174f7921e6cc84044a4e6d43f",
+    "archive_sha256": "1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd",
+    "native_source_sha256": "993961640a66d4eafc7d5c3a34d6ef72c81cc295426e99091e0d8d40e69fa7a1",
+    "protocol_sha256": "77cc4f865fd74ab8a3704d54b69a471c613dffff4efd912017a4f4eb159b758c",
+    "amendments_sha256": "92301e9ccb561cee06c7d94b3247295fe534a7c90133bb17ddb5c1763a7c6add",
+    "tracked_source_hashes": {
+      "requirements.txt": "06e5b38210f6144e426a3897d8d2ab7f2c89741e7e943233d69fb8b9d93ff353",
+      "pyproject.toml": "cac5134b69ac558ec76b82aeeea3c140df85b9f4e279d31567a0b40763fcbdfc",
+      "requirements-explain.txt": "1a90509239162d82bbba9ef1e73de33317c70ecb7f9beb233b600cd1d91eb9ee",
+      "README.md": "edafcaed20b27e54bcaec978b1f5c090841dfe688706bdde9d6c80491d92a369",
+      "requirements-dev.txt": "065f998900f4986758bed7074b3b4d3e2e059a540f8a1cb556ac361c90f8b7f4",
+      ".gitignore": "ac82ac302b4db022f376f87c3e08366313262c67900b8a7f8b08b267bf0fbdf8",
+      "shared_splits/verify_shared_split.py": "13428b4620df66f4399e5328c00b6e46d0fecdfb8e79a56c90388106bba39520",
+      "shared_splits/README.md": "937d6ef37e7bbd8e6ff75e73b34f40aa00af0e1dd7b58c3614cb55c415fb745e",
+      "shared_splits/shared_split_manifest.json": "34f958e9975a8df8af5bf021f4c230478bdf30fce08e3e85f3c063bb95c36996",
+      "shared_splits/shared_split_manifest.reference.json": "b07edc2cda18063bbf7feada4c67ec6755c6be124db9df71f520ebac670ee186",
+      "shared_splits/shared_split_indices.npz": "26f95eee418ae5510ce7e2f27369f02cf3385104dadb0b327715ef924c11bae3",
+      "src/diabetes_research/group_sensitivity.py": "39e426a7d4f565fbcd24224a91cda3621803511107009933dda92a530ce7bfca",
+      "src/diabetes_research/analysis.py": "d998cd1bb58b2a08a8c3dee94098e49fc4d5faf0733b124fcb4c7b953fee3940",
+      "src/diabetes_research/paths.py": "546e6b03e6561dbe0f80a0e69b99c5e64f4dcda271382b98abddef11bc7b8136",
+      "src/diabetes_research/__init__.py": "f1023acd7cb2c7b1e761f1f69d3e92918e84ffe070581dfc766c8ab2e332f3f0",
+      "src/diabetes_research/core.py": "a6ea6549f69bf5806b1d2e776d59028cc06d84348b1138ac6ddb16b71d350a0a",
+      "src/diabetes_research/sensitivity_contract.py": "1941c124e928fb8ab6287eb84e6feb2de42656ba745674c052a3082262919999",
+      "src/diabetes_research/shared_splits.py": "fbf931986f27728ebfcafa12e455609baa10d068ff06fd54d9f45ccb4c729fff",
+      "src/diabetes_research/provenance.py": "90541cc8b81446d797448f19e97f1a8b943352d34682e7e2e6b1d157cf1b49ff",
+      "src/diabetes_research/modeling.py": "1b3210c27812f430d96090f83fafc48243ac0701490a9037973f936ffe6e7b1c",
+      "src/diabetes_research/artifact_validation.py": "a692637fa48e62eab36e447f3c11e3cb8e7af96c45f170454e4238ed84382343",
+      "docs/lead-modeling/A2.pdf": "8e20a47680bdcb95ac153455cdd24c102d08b2ed2a56c71c96e58f59420fc98c",
+      "docs/lead-modeling/A3.pdf": "901658bad6b046fa179f5fff0764001b1dc9d0415291f662caa967d2ab65fa0d",
+      "docs/lead-modeling/A1.pdf": "ccbab69818ea99c734d942184a7b353293832f1e23d41992773d7295b5325cdc",
+      "research/lead_modeling/a4_a5/requirements.txt": "3d52bbbaeefb001b062bcb66a6462a29b6403f292a13a5e2dec9e1d6e87f9a3f",
+      "research/lead_modeling/a4_a5/requirements-explain.txt": "d09307efc0986abe9e8ecbf34b74d01923f75d39fedf9a7f34fb50f90722125c",
+      "research/lead_modeling/a4_a5/README.md": "247d408de78cc3ad0f028eb256608f6c561f7eb7f411dfd2b7e3fcadd289a382",
+      "research/lead_modeling/a4_a5/requirements-dev.txt": "8636f9ab1a075be9f3039e2a6471837259c4f36b625bcaf7a3d9a1edd2419c6d",
+      "research/lead_modeling/a4_a5/.gitignore": "bf535c790b3c0bf9b24b3fb1d89d0d9e3975e4b889c8d57f3cd1542a16675026",
+      "research/lead_modeling/a4_a5/config/A2_protocol_v2.yaml": "5328711de3652ca2c4da4a66b2429dbebd10941ed47765ba36e9de2ac4889bf1",
+      "research/lead_modeling/a4_a5/config/A2_protocol_v3.yaml": "77cc4f865fd74ab8a3704d54b69a471c613dffff4efd912017a4f4eb159b758c",
+      "research/lead_modeling/a4_a5/config/PROTOCOL_AMENDMENTS_V3.json": "92301e9ccb561cee06c7d94b3247295fe534a7c90133bb17ddb5c1763a7c6add",
+      "research/lead_modeling/a4_a5/tests/conftest.py": "7fe4cd59ef9dd68d54352ce2d4d41365d7baa0bfb7b4e05c5e441e8907318f55",
+      "research/lead_modeling/a4_a5/tests/test_protocol.py": "3960db908250d0c76637589d588d4cf76a2dbd854109cd44e11580406455d347",
+      "research/lead_modeling/a4_a5/tests/test_sensitivity_contract.py": "66d0d66c384c8bfcdac287c9ef9d1e2d658d7d69c28c349459bba0f159fcbe4d",
+      "research/lead_modeling/a4_a5/tests/test_v3_integration.py": "991652c92ba855b25f867fb0a5cbc04bf487de548aecf1233696b62398e25d57",
+      "research/lead_modeling/a4_a5/tests/test_audit_regressions.py": "2a90bc841bfe5a1f2a7bb9f9f1ad35c0d8c6b1fd63626b7eac69fcc6f7c600fb",
+      "research/lead_modeling/a4_a5/tests/test_notebook_portability.py": "ddaa1d581eee4edbac88198f4661678eac2ebf65fd4711fd48054691a0a65c84",
+      "research/lead_modeling/a4_a5/tests/test_primary_selector.py": "7d0cb6f04a3b605c66775fdfb33387dcf04dd70f616732702215bc495c02f91a",
+      "research/lead_modeling/a4_a5/docs/A5_Phan_tich_SHAP_LIME_SP2.docx": "c85050932d6dff95a12edc923586294bd1e4b4ed7d6ecdd67833719b8c69328b",
+      "research/lead_modeling/a4_a5/docs/A4_Thuc_nghiem_Machine_Learning_SP2.docx": "caa841c60c145009339c9d56187e888a0e27a21be6214e31af6a3bb2459b34f1",
+      "research/lead_modeling/a4_a5/docs/A4_Thuc_nghiem_Machine_Learning_SP2.pdf": "a85cd11ed3b6a8625cafda64bec8743b22a581c185644f98abeebd997d50b9cc",
+      "research/lead_modeling/a4_a5/docs/A5_Results_Discussion_Template.md": "875014f5d8d022c1a4cdd0c38400bffe2591893db32b34ab59f46dcafc33fb01",
+      "research/lead_modeling/a4_a5/docs/GitHub_Commit_Guide.md": "863f990e67d486d656549afad6c9b5e629e955803c80c37b8a2d73b4b4c451de",
+      "research/lead_modeling/a4_a5/docs/A5_Phan_tich_SHAP_LIME_SP2.pdf": "34a35635c6d12341f0e5af2cc961fcf0c89283d6d3bbf3bb8831dee938315567",
+      "research/lead_modeling/a4_a5/docs/CODEX_AUDIT_REPORT.md": "2165c5067474bff9b53e13cd98fb01cf31d0a9daaf5b93eb15a45f8b5f1bbc20",
+      "research/lead_modeling/a4_a5/docs/PR_DESCRIPTION.md": "aea0a4003beb1f4968857a774edb2e70982f9d9cd846d7fd327a4969d9b6f476",
+      "research/lead_modeling/a4_a5/docs/METHODOLOGY_NOTES.md": "87bebdc9fdb34f2135c68f4f187131c66bc2aeadf19cd4cf519e6b3c6ff06b5b",
+      "research/lead_modeling/a4_a5/docs/FINAL_P2_REMEDIATION_REPORT.md": "9efe4390ef75fdc2882bc0d5b3ecfd0de7227b46f093d23b816966857ae96e7c",
+      "research/lead_modeling/a4_a5/docs/AI_Usage_Log_template.md": "204f001ca4788ba35412fda7357ab33a30631b6061c658366dd3a6314892703b",
+      "research/lead_modeling/a4_a5/docs/CoReach_A4_A5_tasks.md": "5b1790e66634a0e9ce0b337095d149cea6736f9ebe30c1a7262221d8ab76c2a6",
+      "research/lead_modeling/a4_a5/docs/V3_INTEGRATION_REPORT.md": "7b1e0216f994caa7bb49f08aa022ee12644970bf443073a5f104b369fa0635ff",
+      "research/lead_modeling/a4_a5/docs/QA_REPORT.md": "36e04fd5129852b0f1a6adc15f236ef31f7af886ab1330d2f1771745865d27a4",
+      "research/lead_modeling/a4_a5/docs/PRIMARY_SELECTOR_IMPLEMENTATION_REPORT.md": "f597bdf73bab94b9d148625090ec581be1a5aa43faad99d1fbcb92abf9d9ebcd",
+      "research/lead_modeling/a4_a5/docs/CODEX_FIX_REPORT.md": "13d7f0ea92c6f9e90a580e3cc4b6e91c813a33a1c6d00cdbcbdfb20afcc5aecf",
+      "research/lead_modeling/a4_a5/results/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "research/lead_modeling/a4_a5/scripts/run_group_sensitivity.py": "f5618d513acfdb03bb7056b6e6741c99b7013f479875a997d42c8bde93668d14",
+      "research/lead_modeling/a4_a5/scripts/run_a5.py": "2c0a3f8d702a159b6d4cb482338e08a60b79c7072fa5bc31340ce0f594a39066",
+      "research/lead_modeling/a4_a5/scripts/run_a4.py": "70ddd6f990ead324d8bd75be9416213e2ce262f08ac31ea03c7ff9860f5c75a8",
+      "research/lead_modeling/a4_a5/data/README.md": "18d9baf1390775ebb8c3373956d71ca5f737fc409d68839f6e1ab0dfea749227",
+      "research/lead_modeling/a4_a5/notebooks/A5_Evaluation_XAI_v2.ipynb": "a23d187958a807034bea214b8eefcebf875c7f9903ae9bfcfc7bd5fa25fe0dbe",
+      "research/lead_modeling/a4_a5/notebooks/A4_Training_Protocol_v2.ipynb": "8123b1a2e6a55538c3139bb3136f78581f65ce873e003bc80f92514cbd9d7393"
+    }
+  },
+  "environment": {
+    "versions": {
+      "python": "3.13.18",
+      "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+      "architecture": "x86_64",
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.2.0",
+      "scipy": "1.17.1",
+      "matplotlib": "3.11.2",
+      "joblib": "1.6.0",
+      "PyYAML": "6.0.3",
+      "nbformat": "5.11.1",
+      "pytest": "9.2.0",
+      "shap": "0.54.1",
+      "lime": "0.2.0.1",
+      "optuna": "not installed"
+    },
+    "dependency_versions": {
+      "attrs": "26.1.0",
+      "cloudpickle": "3.1.3",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "fastjsonschema": "2.22.3",
+      "fonttools": "4.68.0",
+      "imageio": "2.38.2",
+      "iniconfig": "2.3.1",
+      "joblib": "1.6.0",
+      "jsonschema": "4.26.0",
+      "jsonschema-specifications": "2025.9.1",
+      "jupyter-core": "5.9.1",
+      "kiwisolver": "1.5.1",
+      "lazy-loader": "0.6",
+      "lime": "0.2.0.1",
+      "matplotlib": "3.11.2",
+      "narwhals": "2.29.0",
+      "nbformat": "5.11.1",
+      "networkx": "3.7",
+      "numpy": "2.4.6",
+      "nvidia-nccl-cu12": "2.32.6",
+      "packaging": "26.3",
+      "pandas": "2.3.3",
+      "pillow": "13.0.0",
+      "pip": "26.3",
+      "platformdirs": "4.14.8",
+      "pluggy": "1.7.0",
+      "pygments": "2.21.0",
+      "pyparsing": "3.3.3",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "pytz": "2026.6",
+      "pyyaml": "6.0.3",
+      "referencing": "0.37.0",
+      "rpds-py": "2026.9.1",
+      "scikit-image": "0.26.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "setuptools": "84.2.1",
+      "shap": "0.54.1",
+      "slicer": "0.0.8",
+      "threadpoolctl": "3.8.0",
+      "tifffile": "2026.11.16",
+      "tqdm": "4.70.1",
+      "traitlets": "5.16.1",
+      "tzdata": "2026.6",
+      "wheel": "0.48.0",
+      "xgboost": "3.2.0"
+    },
+    "dependency_distributions": 48,
+    "root_version": "0.3.0",
+    "lock_sha256": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+    "original_offline_replay_verified": true,
+    "original_pip_check_verified": true,
+    "actual_synthetic_compatibility_verified": true,
+    "sitecustomize_warning_command_count": 25,
+    "warning_exact_cause": "NOT_ESTABLISHED; original hook source/traceback unavailable; wrapt not installed"
+  },
+  "dataset": {
+    "shape": [
+      253680,
+      22
+    ],
+    "csv_sha256": "19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0",
+    "split_archive_sha256": "26f95eee418ae5510ce7e2f27369f02cf3385104dadb0b327715ef924c11bae3",
+    "split_counts": {
+      "train": 177576,
+      "validation": 38052,
+      "test": 38052
+    },
+    "full_coverage": true,
+    "cross_split_original_row_overlap": 0,
+    "exact_recipe_membership_and_order_verified": true,
+    "independent_local_command_evidence": "independent_dataset_verification_retry.command.json"
+  },
+  "regression": {
+    "tests": 295,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suite_seconds": 65.95,
+    "testcase_count": 295
+  },
+  "original_command_count": 28,
+  "synthetic_SHAP_additivity_limit": "Verified helper checks predictions against base+sum(values); command returned zero. Raw saved NPZ lacks model probabilities, so independent recomputation from exported numeric arrays alone is unavailable. No joblib model was deserialized.",
+  "original_notebook_provenance": {
+    "code_cells": 12,
+    "executed_outputs_present": false,
+    "integrates_without_pip": false,
+    "integrates_base64_transport": false,
+    "limitation": "Exported notebook is the unpatched 12-cell template. Manual driver/bootstrap and initial failure history are incomplete in the export."
+  },
+  "supplementary_resource": {
+    "status": "PASS_CORROBORATING_SUPPLEMENTARY_EVIDENCE_ONLY",
+    "reverified_at_utc": "2026-11-25T08:45:47.894207+00:00",
+    "original_path": "/Users/humanormal/Downloads/M5_CELL13_RESOURCE_EVIDENCE.json",
+    "sha256": "0f88ef9d6fa06ff7ef5be74aa053fc46b41778dc6b5eb36a8d36960aa049cb8c",
+    "bytes": 2518,
+    "run_id": "m5_20261125T060904805353Z_a50cfefb4a22",
+    "recorded_at_utc": "2026-11-25T06:34:05.246627+00:00",
+    "scope": "SUPPLEMENTARY_EVIDENCE_ONLY",
+    "checks": {
+      "strict_JSON_no_duplicate_or_nonfinite_values": true,
+      "bytes_match_reported_2518": true,
+      "sha_matches_prior_supplement_audit": true,
+      "audit_copy_is_byte_identical": true,
+      "matches_immutable_export_readiness_inventory_and_preflight_run": true,
+      "supplementary_scope_preserved": true,
+      "static_platform_and_CPU_match_original": true,
+      "host_MemTotal_matches_original": true,
+      "dynamic_host_memory_sane": true,
+      "verified_MemAvailable_is_31388092_kB": true,
+      "filesystem_values_positive_and_ordered": true,
+      "timestamp_after_original_source_final_check": true,
+      "all_five_context_fields_remain_null": true,
+      "scientific_release_pending_and_execution_unauthorized": true
+    },
+    "runtime_type": "Interactive",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "visible_cpu_count": 4,
+    "host_memory_kB": {
+      "MemTotal": 32869296,
+      "MemFree": 21598432,
+      "MemAvailable": 31388092,
+      "SwapTotal": 0
+    },
+    "disk_total_bytes": 20957446144,
+    "disk_free_bytes": 15225008128,
+    "kaggle_context": {
+      "notebook_version_url": null,
+      "session_identifier": null,
+      "image_identifier": null,
+      "session_time_limit_seconds": null,
+      "output_quota_bytes": null
+    },
+    "runtime_identity": {
+      "KAGGLE_KERNEL_RUN_TYPE": "Interactive",
+      "KAGGLE_KERNEL_DOCKER_IMAGE": null,
+      "KAGGLE_KERNEL_SESSION_ID": null,
+      "KAGGLE_SESSION_ID": null,
+      "KAGGLE_KERNEL_ID": null,
+      "KAGGLE_KERNEL_VERSION_ID": null
+    },
+    "effective_cgroup_memory_limit_bytes": null,
+    "effective_CPU_quota": null,
+    "CPU_affinity": null,
+    "original_immutable_inventory_includes_this_JSON": false,
+    "provider_session_or_saved_version_authenticated": false,
+    "provenance_limit": "Run ID, static host fields and timing corroborate the earlier export. This standalone JSON was not indexed by its immutable ZIP and does not establish a Kaggle session/version identity."
+  },
+  "provider_metadata": {
+    "supplied_notebook_URL": "https://www.kaggle.com/code/humanormalife/uet-diabetes",
+    "supplied_saved_version_URL": "https://www.kaggle.com/code/humanormalife/uet-diabetes?scriptVersionId=373826547",
+    "supplied_global_script_version_id": 373826547,
+    "version_run_relationship": "NOT_INDEPENDENTLY_VERIFIED",
+    "actual_context": {
+      "notebook_version_url": null,
+      "session_identifier": null,
+      "image_identifier": null,
+      "session_time_limit_seconds": null,
+      "output_quota_bytes": null
+    },
+    "global_script_version_is_not_per_notebook_version_ordinal": true,
+    "fresh_external_recheck": {
+      "scope": "READ_ONLY_PROVIDER_METADATA_RECHECK_NOT_EXECUTED",
+      "attempt_date_local": "2026-11-25",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "requested_command": [
+        "python3",
+        "-B",
+        "m5_final_audit_20261125T063753Z/recheck_provider_metadata.py"
+      ],
+      "requested_sandbox_permissions": "require_escalated",
+      "action": "Read current public GitHub main/Hưng refs and the supplied Kaggle notebook/saved-version pages; record responses only in the audit directory",
+      "outcome": "AUTOMATIC_APPROVAL_REVIEW_SERVICE_FAILURE",
+      "executed": false,
+      "http_status": 503,
+      "review_error": "Automatic approval review failed: unexpected status 503 Service Unavailable: 当前分组 default 下对于模型 gpt-5.6-luna 无可用渠道 (request id: 20261125163746656276610p29wztbyNs7hR), url: https://agentrouter.org/v1/responses",
+      "interpretation": "Approval review could not be completed. This is an infrastructure failure, not a determination that the action is unsafe. No escalation or approval check was bypassed.",
+      "fresh_external_ref_verification_established": false,
+      "version_run_relationship": "NOT_INDEPENDENTLY_VERIFIED",
+      "scientific_release_status": "PENDING",
+      "official_execution_performed": false
+    },
+    "prior_requests_evidence": "research_sources/metadata_investigation_requests.json"
+  },
+  "git_preservation": {
+    "evidence": "preservation/workspace_final.json",
+    "status": "PASS",
+    "verified_at_utc": "2026-11-25T08:45:49.634710+00:00",
+    "checks": {
+      "branch_and_HEAD_unchanged": true,
+      "all_refs_unchanged": true,
+      "staging_unchanged": true,
+      "only_new_audit_directory_in_status": true,
+      "all_preexisting_files_unchanged": true,
+      "original_downloads_unchanged": true,
+      "supplementary_original_unchanged": true
+    },
+    "git_after": {
+      "branch": "fix/revert-pr5-main",
+      "head": "da30ab612fb4ade10602327824e8135babc8da13",
+      "references": [
+        "refs/heads/feature/lead-modeling-a 2b8036d2f22401ceb57472de8e9572d7b897f4af",
+        "refs/heads/fix/revert-pr5-main da30ab612fb4ade10602327824e8135babc8da13",
+        "refs/heads/integration/a4-a5-v3 efe9269f4135eff4fc04f8b15c5edf2bff95cf18",
+        "refs/heads/main d3ca70d0f86d22a634c12bbf0a2d3d1201e18712",
+        "refs/remotes/origin/HEAD 0e39f5c2fbdb007393597e9585ccb7a279ea35b0",
+        "refs/remotes/origin/Hưng 614ff78e25af65502bb20b995b003dcca922b75c",
+        "refs/remotes/origin/Phong 9951cf99e57bf75cbe4569992995ccda20a26d25",
+        "refs/remotes/origin/QA 1eb4b9279426f1a2b619377ba2862c7dd5756106",
+        "refs/remotes/origin/Thành 3e72683caf5cefcd4c05becacd152b2cff7afb9b",
+        "refs/remotes/origin/feature/lead-modeling-a 2b8036d2f22401ceb57472de8e9572d7b897f4af",
+        "refs/remotes/origin/fix/revert-pr5-main da30ab612fb4ade10602327824e8135babc8da13",
+        "refs/remotes/origin/integration/a4-a5-v3 efe9269f4135eff4fc04f8b15c5edf2bff95cf18",
+        "refs/remotes/origin/main 0e39f5c2fbdb007393597e9585ccb7a279ea35b0"
+      ],
+      "staged_diff": "",
+      "worktree_status": "?? .DS_Store\n?? m5_final_audit_20261125T063753Z/\n?? m5_kaggle/\n?? research/\n?? shared_splits/\n?? src/"
+    },
+    "preserved_preexisting_files": 75,
+    "preserved_original_downloads": 4,
+    "preserved_refs": 13,
+    "supplementary_sha256": "0f88ef9d6fa06ff7ef5be74aa053fc46b41778dc6b5eb36a8d36960aa049cb8c",
+    "file_differences": [],
+    "original_download_differences": [],
+    "official_training_or_heldout_scoring_performed": false
+  },
+  "revised_transport": {
+    "bundle": "revised/package_final/m5_kaggle_preparation_revised_bundle.zip",
+    "sha256": "b0073a91de0f841b43679aedcf98d0c8b7ce097eb855b594f756536789f90ada",
+    "bytes": 597095450,
+    "members_verified": 61,
+    "decoded_payloads_verified": 49,
+    "source_files_verified": 62,
+    "wheels_verified": 48,
+    "executable_cells": 14,
+    "local_software_tests": 12,
+    "actual_clean_Kaggle_execution_confirmed": false,
+    "verification_evidence": "revised_transport_verification_final.json",
+    "local_validation_evidence": "local_portability_validation_final.command.json"
+  },
+  "official_commands": {
+    "evidence": "original_export/evidence/plan.json",
+    "execution_plan": "OFFICIAL_A4_A5_EXECUTION_PLAN.md",
+    "prepared_only": true,
+    "executed": false,
+    "A4_invocation_also_scores_heldout_test": true,
+    "separate_training_and_heldout_authorization_required": true
+  },
+  "group_scientific_review": {
+    "scope": "READ_ONLY_CACHED_SOURCE_REVIEW; NOT_B_V16_VERIFICATION",
+    "cached_source_files": [
+      {
+        "ref": "origin/Thành",
+        "commit": "3e72683caf5cefcd4c05becacd152b2cff7afb9b",
+        "git_path": "README.md",
+        "local_path": "group_review_sources/Thành/README.md",
+        "sha256": "20ed3c47003fa659f7767ea1ee7319253ec19fb9037e7ae9bfa3e05be55b0416"
+      },
+      {
+        "ref": "origin/Thành",
+        "commit": "3e72683caf5cefcd4c05becacd152b2cff7afb9b",
+        "git_path": "code/b2_b3_pipeline.py",
+        "local_path": "group_review_sources/Thành/code/b2_b3_pipeline.py",
+        "sha256": "383fb1ed7a62e19bca987c9797bc9f9b9d4110032374b5de52f657e40379e6a5"
+      },
+      {
+        "ref": "origin/Thành",
+        "commit": "3e72683caf5cefcd4c05becacd152b2cff7afb9b",
+        "git_path": "code/b4_feature_selection.py",
+        "local_path": "group_review_sources/Thành/code/b4_feature_selection.py",
+        "sha256": "4807bd51b3057fc04f67a47ef38105d02d8e56afb2c51d43cd0a50ee54eec4f1"
+      },
+      {
+        "ref": "origin/Thành",
+        "commit": "3e72683caf5cefcd4c05becacd152b2cff7afb9b",
+        "git_path": "requirements.txt",
+        "local_path": "group_review_sources/Thành/requirements.txt",
+        "sha256": "2d50cb19ff380b17a64756386f4ef3073efe09ab4ed4e9b685bc6539920eaf3c"
+      },
+      {
+        "ref": "origin/Phong",
+        "commit": "9951cf99e57bf75cbe4569992995ccda20a26d25",
+        "git_path": "code/c_baseline.py",
+        "local_path": "group_review_sources/Phong/code/c_baseline.py",
+        "sha256": "21d13d4d61a0697f79486e56ccf3ea68bfa4e7c503bef42d81b2b964fb6deb0a"
+      },
+      {
+        "ref": "origin/Phong",
+        "commit": "9951cf99e57bf75cbe4569992995ccda20a26d25",
+        "git_path": "code/c_xie_reimpl.py",
+        "local_path": "group_review_sources/Phong/code/c_xie_reimpl.py",
+        "sha256": "d760d46c6b2de1d9b2e3430e10fd6f22e6212c823916b04bc9736aff17008797"
+      },
+      {
+        "ref": "origin/Phong",
+        "commit": "9951cf99e57bf75cbe4569992995ccda20a26d25",
+        "git_path": "code/c_run_guard.py",
+        "local_path": "group_review_sources/Phong/code/c_run_guard.py",
+        "sha256": "56a659e25848a7f25e6cc67e702cd77f12900eb570d1fe798021c0a0b0292461"
+      },
+      {
+        "ref": "origin/Phong",
+        "commit": "9951cf99e57bf75cbe4569992995ccda20a26d25",
+        "git_path": "report/QA/C_S4/S4_QA_REPORT.json",
+        "local_path": "group_review_sources/Phong/report/QA/C_S4/S4_QA_REPORT.json",
+        "sha256": "19950e19d0ee3767b8e38088f991120d4943e03aa49e9e2620dc6b3c9da512f7"
+      },
+      {
+        "ref": "origin/Phong",
+        "commit": "9951cf99e57bf75cbe4569992995ccda20a26d25",
+        "git_path": "report/QA/C_S4/source_hashes.json",
+        "local_path": "group_review_sources/Phong/report/QA/C_S4/source_hashes.json",
+        "sha256": "f32dbf72dfd9c0c2691c3ea679d2660f730fd1a5c15d1c4d240c151f5bf67943"
+      },
+      {
+        "ref": "origin/QA",
+        "commit": "1eb4b9279426f1a2b619377ba2862c7dd5756106",
+        "git_path": "README.md",
+        "local_path": "group_review_sources/QA/README.md",
+        "sha256": "52880900af9554a561d900d82d66948160985fb5e5c1df4f0ec0197e10ba422c"
+      }
+    ],
+    "C_S4_current_cached_code_hash_matches": {
+      "code/c_baseline.py": {
+        "sha256": "21d13d4d61a0697f79486e56ccf3ea68bfa4e7c503bef42d81b2b964fb6deb0a",
+        "matches_C_S4_export": true
+      },
+      "code/c_xie_reimpl.py": {
+        "sha256": "d760d46c6b2de1d9b2e3430e10fd6f22e6212c823916b04bc9736aff17008797",
+        "matches_C_S4_export": true
+      },
+      "code/c_run_guard.py": {
+        "sha256": "56a659e25848a7f25e6cc67e702cd77f12900eb570d1fe798021c0a0b0292461",
+        "matches_C_S4_export": true
+      }
+    },
+    "C_S4_B_version": "v15",
+    "B_v16_identity": "NOT_ESTABLISHED",
+    "cached_B_split_rows": {
+      "train": 159535,
+      "validation": 34186,
+      "test": 34187
+    },
+    "canonical_split_rows": {
+      "train": 177576,
+      "validation": 38052,
+      "test": 38052
+    },
+    "scientific_protocol_alignment": "PENDING_GROUP_REVIEW",
+    "official_execution_performed": false
+  },
+  "documentation_sha256": {
+    "M5_FINAL_AUDIT_REPORT.md": "a03ae857c6d672d6eba238ba8b2338269ffe3115d395912d715f5e1732133196",
+    "M5_KAGGLE_PORTABILITY_FIX_REPORT.md": "13d727ea9ae8458bcd3fdf9004870c907f5cd91cd3cb44af7612bc0680bc0558",
+    "M5_FULL_RUN_RESOURCE_ASSESSMENT.md": "32ef6723d137a7d74893f361f998e2e16f6688460bb7852a3514c186cbac6a3d",
+    "M5_CLEAN_SESSION_REPRODUCTION_GUIDE.md": "082c1c7dbd8beed07680ef68e8465abb77f5972e1a46ff3cb8f9296ad18e1ae7",
+    "M5_REMAINING_BLOCKERS.md": "98760e0b341ecfdb2d420a423f01da93a6fc22a980cc7ff529a0812d157370af",
+    "ENVIRONMENT_DATASET_CHECKLIST.md": "3cfc2d3a00e5b466787c64f90a3c8b62d5429836de963668308a52994a81fb84",
+    "OFFICIAL_A4_A5_EXECUTION_PLAN.md": "e901cd18e78e1b1e055c7cac8c764860f0b242cb8b477ccddba885fb7b70ea7a"
+  }
+}

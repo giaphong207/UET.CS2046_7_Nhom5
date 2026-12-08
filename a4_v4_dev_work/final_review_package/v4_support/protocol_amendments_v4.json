@@ -1,0 +1,23 @@
+{
+  "status": "DRAFT_REQUIRES_DEV_APPROVAL",
+  "base": "A V3 614ff78e25af65502bb20b995b003dcca922b75c",
+  "proposal_sha256": "450c7851ad6a24a36148aa8681a0fb5ed6a1f98c2feb0a4a98c61d26cd4f3428",
+  "b_zip_sha256": "11121609a06012a0a6262099773687c5cc133a6f1fd9b956a6ebd48830b04b72",
+  "selected_changes": [
+    "ordered 10/10/12 grids and full-precision mean CV AP",
+    "LR lbfgs max_iter 5000",
+    "FINAL candidates B1 B2 B3 A2 A3-15 A3-10 A3-5",
+    "separate REDUCED against A2",
+    "five future paired bootstrap contrasts"
+  ],
+  "specific_approvals_needed": [
+    "per-fit scale_pos_weight rather than B balanced sample_weight",
+    "fixed estimator settings and locked grid orders",
+    "A3-21 diagnostic role and reduced tolerance and fallback",
+    "full DEV-only execution scope and environment identity",
+    "explicit confirmation of REDUCED numerical tolerance 1e-12 and alternative provider provenance evidence"
+  ],
+  "environment_deviation_from_proposal": "Selected M5 environment Python 3.13.18, XGBoost 3.2.0 and the audited 48-distribution lock, not the proposal's candidate S4 profile.",
+  "final_release": "PENDING",
+  "approval": null
+}

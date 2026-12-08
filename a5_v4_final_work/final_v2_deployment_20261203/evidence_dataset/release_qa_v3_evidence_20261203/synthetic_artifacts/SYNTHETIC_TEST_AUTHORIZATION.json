@@ -1,0 +1,1 @@
+{"status": "APPROVED", "scope": "UNIFIED_A5_V4_FINAL", "subject": {"schema": "SYNTHETIC_ONLY_TEST_FIXTURE", "scope": "UNIFIED_A5_V4_FINAL", "xai_policy_sha256": "338d0bc400e3df477a85e3101eeaedf465f91b5cc79351e02bb96564b16b7886"}, "approver": "SYNTHETIC TEST ONLY", "approved_at": "fixture", "reference": "fixture", "decisions_approved": true}

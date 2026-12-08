@@ -1,0 +1,1336 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "exact_version:attrs",
+      "status": "PASS",
+      "details": "26.1.0"
+    },
+    {
+      "check": "requires_python:attrs",
+      "status": "PASS",
+      "details": ">=3.9"
+    },
+    {
+      "check": "exact_version:cloudpickle",
+      "status": "PASS",
+      "details": "3.1.3"
+    },
+    {
+      "check": "requires_python:cloudpickle",
+      "status": "PASS",
+      "details": ">=3.8"
+    },
+    {
+      "check": "exact_version:contourpy",
+      "status": "PASS",
+      "details": "1.4.0"
+    },
+    {
+      "check": "requires_python:contourpy",
+      "status": "PASS",
+      "details": ">=3.12"
+    },
+    {
+      "check": "default_dependency:contourpy:numpy",
+      "status": "PASS",
+      "details": {
+        "requirement": "numpy>=2.0",
+        "installed": "2.4.6"
+      }
+    },
+    {
+      "check": "exact_version:cycler",
+      "status": "PASS",
+      "details": "0.12.1"
+    },
+    {
+      "check": "requires_python:cycler",
+      "status": "PASS",
+      "details": ">=3.8"
+    },
+    {
+      "check": "exact_version:fastjsonschema",
+      "status": "PASS",
+      "details": "2.22.3"
+    },
+    {
+      "check": "requires_python:fastjsonschema",
+      "status": "PASS",
+      "details": ">=3.10"
+    },
+    {
+      "check": "exact_version:fonttools",
+      "status": "PASS",
+      "details": "4.68.0"
+    },
+    {
+      "check": "requires_python:fonttools",
+      "status": "PASS",
+      "details": ">=3.11"
+    },
+    {
+      "check": "exact_version:imageio",
+      "status": "PASS",
+      "details": "2.38.2"
+    },
+    {
+      "check": "requires_python:imageio",
+      "status": "PASS",
+      "details": ">=3.11"
+    },
+    {
+      "check": "default_dependency:imageio:numpy",
+      "status": "PASS",
+      "details": {
+        "requirement": "numpy",
+        "installed": "2.4.6"
+      }
+    },
+    {
+      "check": "default_dependency:imageio:pillow",
+      "status": "PASS",
+      "details": {
+        "requirement": "pillow>=8.3.2",
+        "installed": "13.0.0"
+      }
+    },
+    {
+      "check": "exact_version:iniconfig",
+      "status": "PASS",
+      "details": "2.3.1"
+    },
+    {
+      "check": "requires_python:iniconfig",
+      "status": "PASS",
+      "details": ">=3.10"
+    },
+    {
+      "check": "exact_version:joblib",
+      "status": "PASS",
+      "details": "1.6.0"
+    },
+    {
+      "check": "requires_python:joblib",
+      "status": "PASS",
+      "details": ">=3.10"
+    },
+    {
+      "check": "default_dependency:joblib:cloudpickle",
+      "status": "PASS",
+      "details": {
+        "requirement": "cloudpickle>=3.0",
+        "installed": "3.1.3"
+      }
+    },
+    {
+      "check": "exact_version:jsonschema",
+      "status": "PASS",
+      "details": "4.26.0"
+    },
+    {
+      "check": "requires_python:jsonschema",
+      "status": "PASS",
+      "details": ">=3.10"
+    },
+    {
+      "check": "default_dependency:jsonschema:attrs",
+      "status": "PASS",
+      "details": {
+        "requirement": "attrs>=22.2.0",
+        "installed": "26.1.0"
+      }
+    },
+    {
+      "check": "default_dependency:jsonschema:jsonschema-specifications",
+      "status": "PASS",
+      "details": {
+        "requirement": "jsonschema-specifications>=2023.03.6",
+        "installed": "2025.9.1"
+      }
+    },
+    {
+      "check": "default_dependency:jsonschema:referencing",
+      "status": "PASS",
+      "details": {
+        "requirement": "referencing>=0.28.4",
+        "installed": "0.37.0"
+      }
+    },
+    {
+      "check": "default_dependency:jsonschema:rpds-py",
+      "status": "PASS",
+      "details": {
+        "requirement": "rpds-py>=0.25.0",
+        "installed": "2026.9.1"
+      }
+    },
+    {
+      "check": "exact_version:jsonschema-specifications",
+      "status": "PASS",
+      "details": "2025.9.1"
+    },
+    {
+      "check": "requires_python:jsonschema-specifications",
+      "status": "PASS",
+      "details": ">=3.9"
+    },
+    {
+      "check": "default_dependency:jsonschema-specifications:referencing",
+      "status": "PASS",
+      "details": {
+        "requirement": "referencing>=0.31.0",
+        "installed": "0.37.0"
+      }
+    },
+    {
+      "check": "exact_version:jupyter-core",
+      "status": "PASS",
+      "details": "5.9.1"
+    },
+    {
+      "check": "requires_python:jupyter-core",
+      "status": "PASS",
+      "details": ">=3.10"
+    },
+    {
+      "check": "default_dependency:jupyter-core:platformdirs",
+      "status": "PASS",
+      "details": {
+        "requirement": "platformdirs>=2.5",
+        "installed": "4.14.8"
+      }
+    },
+    {
+      "check": "default_dependency:jupyter-core:traitlets",
+      "status": "PASS",
+      "details": {
+        "requirement": "traitlets>=5.3",
+        "installed": "5.16.1"
+      }
+    },
+    {
+      "check": "exact_version:kiwisolver",
+      "status": "PASS",
+      "details": "1.5.1"
+    },
+    {
+      "check": "requires_python:kiwisolver",
+      "status": "PASS",
+      "details": ">=3.10"
+    },
+    {
+      "check": "exact_version:lazy-loader",
+      "status": "PASS",
+      "details": "0.6"
+    },
+    {
+      "check": "requires_python:lazy-loader",
+      "status": "PASS",
+      "details": ">=3.9"
+    },
+    {
+      "check": "default_dependency:lazy-loader:packaging",
+      "status": "PASS",
+      "details": {
+        "requirement": "packaging",
+        "installed": "26.3"
+      }
+    },
+    {
+      "check": "exact_version:lime",
+      "status": "PASS",
+      "details": "0.2.0.1"
+    },
+    {
+      "check": "requires_python:lime",
+      "status": "PASS",
+      "details": ">=3.5"
+    },
+    {
+      "check": "default_dependency:lime:matplotlib",
+      "status": "PASS",
+      "details": {
+        "requirement": "matplotlib",
+        "installed": "3.11.2"
+      }
+    },
+    {
+      "check": "default_dependency:lime:numpy",
+      "status": "PASS",
+      "details": {
+        "requirement": "numpy",
+        "installed": "2.4.6"
+      }
+    },
+    {
+      "check": "default_dependency:lime:scipy",
+      "status": "PASS",
+      "details": {
+        "requirement": "scipy",
+        "installed": "1.17.1"
+      }
+    },
+    {
+      "check": "default_dependency:lime:tqdm",
+      "status": "PASS",
+      "details": {
+        "requirement": "tqdm",
+        "installed": "4.70.1"
+      }
+    },
+    {
+      "check": "default_dependency:lime:scikit-learn",
+      "status": "PASS",
+      "details": {
+        "requirement": "scikit-learn>=0.18",
+        "installed": "1.9.1"
+      }
+    },
+    {
+      "check": "default_dependency:lime:scikit-image",
+      "status": "PASS",
+      "details": {
+        "requirement": "scikit-image>=0.12",
+        "installed": "0.26.0"
+      }
+    },
+    {
+      "check": "exact_version:matplotlib",
+      "status": "PASS",
+      "details": "3.11.2"
+    },
+    {
+      "check": "requires_python:matplotlib",
+      "status": "PASS",
+      "details": ">=3.11"
+    },
+    {
+      "check": "default_dependency:matplotlib:contourpy",
+      "status": "PASS",
+      "details": {
+        "requirement": "contourpy>=1.0.1",
+        "installed": "1.4.0"
+      }
+    },
+    {
+      "check": "default_dependency:matplotlib:cycler",
+      "status": "PASS",
+      "details": {
+        "requirement": "cycler>=0.10",
+        "installed": "0.12.1"
+      }
+    },
+    {
+      "check": "default_dependency:matplotlib:fonttools",
+      "status": "PASS",
+      "details": {
+        "requirement": "fonttools>=4.28.2",
+        "installed": "4.68.0"
+      }
+    },
+    {
+      "check": "default_dependency:matplotlib:kiwisolver",
+      "status": "PASS",
+      "details": {
+        "requirement": "kiwisolver>=1.3.1",
+        "installed": "1.5.1"
+      }
+    },
+    {
+      "check": "default_dependency:matplotlib:numpy",
+      "status": "PASS",
+      "details": {
+        "requirement": "numpy>=1.25",
+        "installed": "2.4.6"
+      }
+    },
+    {
+      "check": "default_dependency:matplotlib:packaging",
+      "status": "PASS",
+      "details": {
+        "requirement": "packaging>=20.0",
+        "installed": "26.3"
+      }
+    },
+    {
+      "check": "default_dependency:matplotlib:pillow",
+      "status": "PASS",
+      "details": {
+        "requirement": "pillow>=9",
+        "installed": "13.0.0"
+      }
+    },
+    {
+      "check": "default_dependency:matplotlib:pyparsing",
+      "status": "PASS",
+      "details": {
+        "requirement": "pyparsing>=3",
+        "installed": "3.3.3"
+      }
+    },
+    {
+      "check": "default_dependency:matplotlib:python-dateutil",
+      "status": "PASS",
+      "details": {
+        "requirement": "python-dateutil>=2.7",
+        "installed": "4.0.0"
+      }
+    },
+    {
+      "check": "exact_version:narwhals",
+      "status": "PASS",
+      "details": "2.29.0"
+    },
+    {
+      "check": "requires_python:narwhals",
+      "status": "PASS",
+      "details": ">=3.10"
+    },
+    {
+      "check": "exact_version:nbformat",
+      "status": "PASS",
+      "details": "5.11.1"
+    },
+    {
+      "check": "requires_python:nbformat",
+      "status": "PASS",
+      "details": ">=3.10"
+    },
+    {
+      "check": "default_dependency:nbformat:fastjsonschema",
+      "status": "PASS",
+      "details": {
+        "requirement": "fastjsonschema>=2.15",
+        "installed": "2.22.3"
+      }
+    },
+    {
+      "check": "default_dependency:nbformat:jsonschema",
+      "status": "PASS",
+      "details": {
+        "requirement": "jsonschema>=2.6",
+        "installed": "4.26.0"
+      }
+    },
+    {
+      "check": "default_dependency:nbformat:jupyter-core",
+      "status": "PASS",
+      "details": {
+        "requirement": "jupyter-core!=5.0.*,>=4.12",
+        "installed": "5.9.1"
+      }
+    },
+    {
+      "check": "default_dependency:nbformat:traitlets",
+      "status": "PASS",
+      "details": {
+        "requirement": "traitlets>=5.1",
+        "installed": "5.16.1"
+      }
+    },
+    {
+      "check": "exact_version:networkx",
+      "status": "PASS",
+      "details": "3.7"
+    },
+    {
+      "check": "requires_python:networkx",
+      "status": "PASS",
+      "details": "!=3.14.1,>=3.12"
+    },
+    {
+      "check": "exact_version:numpy",
+      "status": "PASS",
+      "details": "2.4.6"
+    },
+    {
+      "check": "requires_python:numpy",
+      "status": "PASS",
+      "details": ">=3.11"
+    },
+    {
+      "check": "exact_version:nvidia-nccl-cu12",
+      "status": "PASS",
+      "details": "2.32.6"
+    },
+    {
+      "check": "requires_python:nvidia-nccl-cu12",
+      "status": "PASS",
+      "details": ">=3"
+    },
+    {
+      "check": "exact_version:packaging",
+      "status": "PASS",
+      "details": "26.3"
+    },
+    {
+      "check": "requires_python:packaging",
+      "status": "PASS",
+      "details": ">=3.9"
+    },
+    {
+      "check": "exact_version:pandas",
+      "status": "PASS",
+      "details": "2.3.3"
+    },
+    {
+      "check": "requires_python:pandas",
+      "status": "PASS",
+      "details": ">=3.9"
+    },
+    {
+      "check": "default_dependency:pandas:numpy",
+      "status": "PASS",
+      "details": {
+        "requirement": "numpy>=1.26.0; python_version >= \"3.12\"",
+        "installed": "2.4.6"
+      }
+    },
+    {
+      "check": "default_dependency:pandas:python-dateutil",
+      "status": "PASS",
+      "details": {
+        "requirement": "python-dateutil>=2.8.2",
+        "installed": "4.0.0"
+      }
+    },
+    {
+      "check": "default_dependency:pandas:pytz",
+      "status": "PASS",
+      "details": {
+        "requirement": "pytz>=2020.1",
+        "installed": "2026.6"
+      }
+    },
+    {
+      "check": "default_dependency:pandas:tzdata",
+      "status": "PASS",
+      "details": {
+        "requirement": "tzdata>=2022.7",
+        "installed": "2026.6"
+      }
+    },
+    {
+      "check": "exact_version:pillow",
+      "status": "PASS",
+      "details": "13.0.0"
+    },
+    {
+      "check": "requires_python:pillow",
+      "status": "PASS",
+      "details": ">=3.11"
+    },
+    {
+      "check": "exact_version:pip",
+      "status": "PASS",
+      "details": "26.3"
+    },
+    {
+      "check": "requires_python:pip",
+      "status": "PASS",
+      "details": ">=3.10"
+    },
+    {
+      "check": "exact_version:platformdirs",
+      "status": "PASS",
+      "details": "4.14.8"
+    },
+    {
+      "check": "requires_python:platformdirs",
+      "status": "PASS",
+      "details": ">=3.11"
+    },
+    {
+      "check": "exact_version:pluggy",
+      "status": "PASS",
+      "details": "1.7.0"
+    },
+    {
+      "check": "requires_python:pluggy",
+      "status": "PASS",
+      "details": ">=3.10"
+    },
+    {
+      "check": "exact_version:pygments",
+      "status": "PASS",
+      "details": "2.21.0"
+    },
+    {
+      "check": "requires_python:pygments",
+      "status": "PASS",
+      "details": ">=3.9"
+    },
+    {
+      "check": "exact_version:pyparsing",
+      "status": "PASS",
+      "details": "3.3.3"
+    },
+    {
+      "check": "requires_python:pyparsing",
+      "status": "PASS",
+      "details": ">=3.9"
+    },
+    {
+      "check": "exact_version:pytest",
+      "status": "PASS",
+      "details": "9.2.0"
+    },
+    {
+      "check": "requires_python:pytest",
+      "status": "PASS",
+      "details": ">=3.10"
+    },
+    {
+      "check": "default_dependency:pytest:iniconfig",
+      "status": "PASS",
+      "details": {
+        "requirement": "iniconfig>=2",
+        "installed": "2.3.1"
+      }
+    },
+    {
+      "check": "default_dependency:pytest:packaging",
+      "status": "PASS",
+      "details": {
+        "requirement": "packaging>=24",
+        "installed": "26.3"
+      }
+    },
+    {
+      "check": "default_dependency:pytest:pluggy",
+      "status": "PASS",
+      "details": {
+        "requirement": "pluggy<2,>=1.6",
+        "installed": "1.7.0"
+      }
+    },
+    {
+      "check": "default_dependency:pytest:pygments",
+      "status": "PASS",
+      "details": {
+        "requirement": "pygments>=2.15",
+        "installed": "2.21.0"
+      }
+    },
+    {
+      "check": "exact_version:python-dateutil",
+      "status": "PASS",
+      "details": "4.0.0"
+    },
+    {
+      "check": "requires_python:python-dateutil",
+      "status": "PASS",
+      "details": ">=3.11"
+    },
+    {
+      "check": "default_dependency:python-dateutil:tzdata",
+      "status": "PASS",
+      "details": {
+        "requirement": "tzdata",
+        "installed": "2026.6"
+      }
+    },
+    {
+      "check": "exact_version:pytz",
+      "status": "PASS",
+      "details": "2026.6"
+    },
+    {
+      "check": "requires_python:pytz",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "exact_version:pyyaml",
+      "status": "PASS",
+      "details": "6.0.3"
+    },
+    {
+      "check": "requires_python:pyyaml",
+      "status": "PASS",
+      "details": ">=3.8"
+    },
+    {
+      "check": "exact_version:referencing",
+      "status": "PASS",
+      "details": "0.37.0"
+    },
+    {
+      "check": "requires_python:referencing",
+      "status": "PASS",
+      "details": ">=3.10"
+    },
+    {
+      "check": "default_dependency:referencing:attrs",
+      "status": "PASS",
+      "details": {
+        "requirement": "attrs>=22.2.0",
+        "installed": "26.1.0"
+      }
+    },
+    {
+      "check": "default_dependency:referencing:rpds-py",
+      "status": "PASS",
+      "details": {
+        "requirement": "rpds-py>=0.7.0",
+        "installed": "2026.9.1"
+      }
+    },
+    {
+      "check": "exact_version:rpds-py",
+      "status": "PASS",
+      "details": "2026.9.1"
+    },
+    {
+      "check": "requires_python:rpds-py",
+      "status": "PASS",
+      "details": ">=3.11"
+    },
+    {
+      "check": "exact_version:scikit-image",
+      "status": "PASS",
+      "details": "0.26.0"
+    },
+    {
+      "check": "requires_python:scikit-image",
+      "status": "PASS",
+      "details": ">=3.11"
+    },
+    {
+      "check": "default_dependency:scikit-image:numpy",
+      "status": "PASS",
+      "details": {
+        "requirement": "numpy>=1.24",
+        "installed": "2.4.6"
+      }
+    },
+    {
+      "check": "default_dependency:scikit-image:scipy",
+      "status": "PASS",
+      "details": {
+        "requirement": "scipy>=1.11.4",
+        "installed": "1.17.1"
+      }
+    },
+    {
+      "check": "default_dependency:scikit-image:networkx",
+      "status": "PASS",
+      "details": {
+        "requirement": "networkx>=3.0",
+        "installed": "3.7"
+      }
+    },
+    {
+      "check": "default_dependency:scikit-image:pillow",
+      "status": "PASS",
+      "details": {
+        "requirement": "pillow>=10.1",
+        "installed": "13.0.0"
+      }
+    },
+    {
+      "check": "default_dependency:scikit-image:imageio",
+      "status": "PASS",
+      "details": {
+        "requirement": "imageio!=2.35.0,>=2.33",
+        "installed": "2.38.2"
+      }
+    },
+    {
+      "check": "default_dependency:scikit-image:tifffile",
+      "status": "PASS",
+      "details": {
+        "requirement": "tifffile>=2022.8.12",
+        "installed": "2026.11.16"
+      }
+    },
+    {
+      "check": "default_dependency:scikit-image:packaging",
+      "status": "PASS",
+      "details": {
+        "requirement": "packaging>=21",
+        "installed": "26.3"
+      }
+    },
+    {
+      "check": "default_dependency:scikit-image:lazy-loader",
+      "status": "PASS",
+      "details": {
+        "requirement": "lazy-loader>=0.4",
+        "installed": "0.6"
+      }
+    },
+    {
+      "check": "exact_version:scikit-learn",
+      "status": "PASS",
+      "details": "1.9.1"
+    },
+    {
+      "check": "requires_python:scikit-learn",
+      "status": "PASS",
+      "details": ">=3.11"
+    },
+    {
+      "check": "default_dependency:scikit-learn:numpy",
+      "status": "PASS",
+      "details": {
+        "requirement": "numpy>=1.24.1",
+        "installed": "2.4.6"
+      }
+    },
+    {
+      "check": "default_dependency:scikit-learn:scipy",
+      "status": "PASS",
+      "details": {
+        "requirement": "scipy>=1.10.0",
+        "installed": "1.17.1"
+      }
+    },
+    {
+      "check": "default_dependency:scikit-learn:joblib",
+      "status": "PASS",
+      "details": {
+        "requirement": "joblib>=1.4.0",
+        "installed": "1.6.0"
+      }
+    },
+    {
+      "check": "default_dependency:scikit-learn:narwhals",
+      "status": "PASS",
+      "details": {
+        "requirement": "narwhals>=2.0.1",
+        "installed": "2.29.0"
+      }
+    },
+    {
+      "check": "default_dependency:scikit-learn:threadpoolctl",
+      "status": "PASS",
+      "details": {
+        "requirement": "threadpoolctl>=3.5.0",
+        "installed": "3.8.0"
+      }
+    },
+    {
+      "check": "exact_version:scipy",
+      "status": "PASS",
+      "details": "1.17.1"
+    },
+    {
+      "check": "requires_python:scipy",
+      "status": "PASS",
+      "details": ">=3.11"
+    },
+    {
+      "check": "default_dependency:scipy:numpy",
+      "status": "PASS",
+      "details": {
+        "requirement": "numpy<2.7,>=1.26.4",
+        "installed": "2.4.6"
+      }
+    },
+    {
+      "check": "exact_version:setuptools",
+      "status": "PASS",
+      "details": "84.2.1"
+    },
+    {
+      "check": "requires_python:setuptools",
+      "status": "PASS",
+      "details": ">=3.10"
+    },
+    {
+      "check": "exact_version:shap",
+      "status": "PASS",
+      "details": "0.54.1"
+    },
+    {
+      "check": "requires_python:shap",
+      "status": "PASS",
+      "details": ">=3.12"
+    },
+    {
+      "check": "default_dependency:shap:numpy",
+      "status": "PASS",
+      "details": {
+        "requirement": "numpy>=2",
+        "installed": "2.4.6"
+      }
+    },
+    {
+      "check": "default_dependency:shap:scipy",
+      "status": "PASS",
+      "details": {
+        "requirement": "scipy",
+        "installed": "1.17.1"
+      }
+    },
+    {
+      "check": "default_dependency:shap:scikit-learn",
+      "status": "PASS",
+      "details": {
+        "requirement": "scikit-learn",
+        "installed": "1.9.1"
+      }
+    },
+    {
+      "check": "default_dependency:shap:pandas",
+      "status": "PASS",
+      "details": {
+        "requirement": "pandas",
+        "installed": "2.3.3"
+      }
+    },
+    {
+      "check": "default_dependency:shap:tqdm",
+      "status": "PASS",
+      "details": {
+        "requirement": "tqdm>=4.27.0",
+        "installed": "4.70.1"
+      }
+    },
+    {
+      "check": "default_dependency:shap:packaging",
+      "status": "PASS",
+      "details": {
+        "requirement": "packaging>20.9",
+        "installed": "26.3"
+      }
+    },
+    {
+      "check": "default_dependency:shap:slicer",
+      "status": "PASS",
+      "details": {
+        "requirement": "slicer==0.0.8",
+        "installed": "0.0.8"
+      }
+    },
+    {
+      "check": "default_dependency:shap:cloudpickle",
+      "status": "PASS",
+      "details": {
+        "requirement": "cloudpickle",
+        "installed": "3.1.3"
+      }
+    },
+    {
+      "check": "exact_version:slicer",
+      "status": "PASS",
+      "details": "0.0.8"
+    },
+    {
+      "check": "requires_python:slicer",
+      "status": "PASS",
+      "details": ">=3.6"
+    },
+    {
+      "check": "exact_version:threadpoolctl",
+      "status": "PASS",
+      "details": "3.8.0"
+    },
+    {
+      "check": "requires_python:threadpoolctl",
+      "status": "PASS",
+      "details": ">=3.10"
+    },
+    {
+      "check": "exact_version:tifffile",
+      "status": "PASS",
+      "details": "2026.11.16"
+    },
+    {
+      "check": "requires_python:tifffile",
+      "status": "PASS",
+      "details": ">=3.12"
+    },
+    {
+      "check": "default_dependency:tifffile:numpy",
+      "status": "PASS",
+      "details": {
+        "requirement": "numpy>=2.1",
+        "installed": "2.4.6"
+      }
+    },
+    {
+      "check": "exact_version:tqdm",
+      "status": "PASS",
+      "details": "4.70.1"
+    },
+    {
+      "check": "requires_python:tqdm",
+      "status": "PASS",
+      "details": ">=3.8"
+    },
+    {
+      "check": "exact_version:traitlets",
+      "status": "PASS",
+      "details": "5.16.1"
+    },
+    {
+      "check": "requires_python:traitlets",
+      "status": "PASS",
+      "details": ">=3.10"
+    },
+    {
+      "check": "exact_version:tzdata",
+      "status": "PASS",
+      "details": "2026.6"
+    },
+    {
+      "check": "requires_python:tzdata",
+      "status": "PASS",
+      "details": ">=2"
+    },
+    {
+      "check": "exact_version:wheel",
+      "status": "PASS",
+      "details": "0.48.0"
+    },
+    {
+      "check": "requires_python:wheel",
+      "status": "PASS",
+      "details": ">=3.9"
+    },
+    {
+      "check": "default_dependency:wheel:packaging",
+      "status": "PASS",
+      "details": {
+        "requirement": "packaging >= 24.0",
+        "installed": "26.3"
+      }
+    },
+    {
+      "check": "exact_version:xgboost",
+      "status": "PASS",
+      "details": "3.2.0"
+    },
+    {
+      "check": "requires_python:xgboost",
+      "status": "PASS",
+      "details": ">=3.10"
+    },
+    {
+      "check": "default_dependency:xgboost:numpy",
+      "status": "PASS",
+      "details": {
+        "requirement": "numpy",
+        "installed": "2.4.6"
+      }
+    },
+    {
+      "check": "default_dependency:xgboost:nvidia-nccl-cu12",
+      "status": "PASS",
+      "details": {
+        "requirement": "nvidia-nccl-cu12; platform_system == 'Linux'",
+        "installed": "2.32.6"
+      }
+    },
+    {
+      "check": "default_dependency:xgboost:scipy",
+      "status": "PASS",
+      "details": {
+        "requirement": "scipy",
+        "installed": "1.17.1"
+      }
+    },
+    {
+      "check": "root_requirement:numpy",
+      "status": "PASS",
+      "details": {
+        "requirement": "numpy>=1.26,<3",
+        "installed": "2.4.6"
+      }
+    },
+    {
+      "check": "root_requirement:pandas",
+      "status": "PASS",
+      "details": {
+        "requirement": "pandas>=2.0,<3",
+        "installed": "2.3.3"
+      }
+    },
+    {
+      "check": "root_requirement:scikit-learn",
+      "status": "PASS",
+      "details": {
+        "requirement": "scikit-learn>=1.5,<2",
+        "installed": "1.9.1"
+      }
+    },
+    {
+      "check": "root_requirement:scipy",
+      "status": "PASS",
+      "details": {
+        "requirement": "scipy>=1.12,<2",
+        "installed": "1.17.1"
+      }
+    },
+    {
+      "check": "root_requirement:xgboost",
+      "status": "PASS",
+      "details": {
+        "requirement": "xgboost>=2.1,<4",
+        "installed": "3.2.0"
+      }
+    },
+    {
+      "check": "root_requirement:matplotlib",
+      "status": "PASS",
+      "details": {
+        "requirement": "matplotlib>=3.8,<4",
+        "installed": "3.11.2"
+      }
+    },
+    {
+      "check": "root_requirement:joblib",
+      "status": "PASS",
+      "details": {
+        "requirement": "joblib>=1.3,<2",
+        "installed": "1.6.0"
+      }
+    },
+    {
+      "check": "root_requirement:PyYAML",
+      "status": "PASS",
+      "details": {
+        "requirement": "PyYAML>=6,<7",
+        "installed": "6.0.3"
+      }
+    },
+    {
+      "check": "root_requirement:nbformat",
+      "status": "PASS",
+      "details": {
+        "requirement": "nbformat>=5,<6",
+        "installed": "5.11.1"
+      }
+    },
+    {
+      "check": "root_requirement:pytest",
+      "status": "PASS",
+      "details": {
+        "requirement": "pytest>=8,<10",
+        "installed": "9.2.0"
+      }
+    },
+    {
+      "check": "root_requirement:shap",
+      "status": "PASS",
+      "details": {
+        "requirement": "shap>=0.46,<1",
+        "installed": "0.54.1"
+      }
+    },
+    {
+      "check": "root_requirement:lime",
+      "status": "PASS",
+      "details": {
+        "requirement": "lime>=0.2.0.1,<1",
+        "installed": "0.2.0.1"
+      }
+    },
+    {
+      "check": "actual_import:xgboost",
+      "status": "PASS",
+      "details": {
+        "version": "3.2.0",
+        "module_file": "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages/xgboost/__init__.py",
+        "status": "PASS"
+      }
+    },
+    {
+      "check": "actual_import:scikit-learn",
+      "status": "PASS",
+      "details": {
+        "version": "1.9.1",
+        "module_file": "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages/sklearn/__init__.py",
+        "status": "PASS"
+      }
+    },
+    {
+      "check": "actual_import:shap",
+      "status": "PASS",
+      "details": {
+        "version": "0.54.1",
+        "module_file": "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages/shap/__init__.py",
+        "status": "PASS"
+      }
+    },
+    {
+      "check": "actual_import:lime",
+      "status": "PASS",
+      "details": {
+        "version": "0.2.0.1",
+        "module_file": "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages/lime/lime_tabular.py",
+        "status": "PASS"
+      }
+    },
+    {
+      "check": "actual_import:numpy",
+      "status": "PASS",
+      "details": {
+        "version": "2.4.6",
+        "module_file": "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages/numpy/__init__.py",
+        "status": "PASS"
+      }
+    },
+    {
+      "check": "actual_import:pandas",
+      "status": "PASS",
+      "details": {
+        "version": "2.3.3",
+        "module_file": "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages/pandas/__init__.py",
+        "status": "PASS"
+      }
+    },
+    {
+      "check": "actual_import:scipy",
+      "status": "PASS",
+      "details": {
+        "version": "1.17.1",
+        "module_file": "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages/scipy/__init__.py",
+        "status": "PASS"
+      }
+    },
+    {
+      "check": "actual_import:matplotlib",
+      "status": "PASS",
+      "details": {
+        "version": "3.11.2",
+        "module_file": "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages/matplotlib/__init__.py",
+        "status": "PASS"
+      }
+    },
+    {
+      "check": "Agg_render",
+      "status": "PASS",
+      "details": "Agg"
+    }
+  ],
+  "imports": {
+    "xgboost": {
+      "version": "3.2.0",
+      "module_file": "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages/xgboost/__init__.py",
+      "status": "PASS"
+    },
+    "scikit-learn": {
+      "version": "1.9.1",
+      "module_file": "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages/sklearn/__init__.py",
+      "status": "PASS"
+    },
+    "shap": {
+      "version": "0.54.1",
+      "module_file": "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages/shap/__init__.py",
+      "status": "PASS"
+    },
+    "lime": {
+      "version": "0.2.0.1",
+      "module_file": "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages/lime/lime_tabular.py",
+      "status": "PASS"
+    },
+    "numpy": {
+      "version": "2.4.6",
+      "module_file": "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages/numpy/__init__.py",
+      "status": "PASS"
+    },
+    "pandas": {
+      "version": "2.3.3",
+      "module_file": "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages/pandas/__init__.py",
+      "status": "PASS"
+    },
+    "scipy": {
+      "version": "1.17.1",
+      "module_file": "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages/scipy/__init__.py",
+      "status": "PASS"
+    },
+    "matplotlib": {
+      "version": "3.11.2",
+      "module_file": "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages/matplotlib/__init__.py",
+      "status": "PASS"
+    }
+  },
+  "optional_distributions": {
+    "wrapt": null,
+    "numba": null,
+    "llvmlite": null,
+    "optuna": null,
+    "lightgbm": null,
+    "imbalanced-learn": null,
+    "nvidia-nccl-cu12": "2.32.6"
+  },
+  "target_marker_environment": {
+    "implementation_name": "cpython",
+    "implementation_version": "3.13.18",
+    "os_name": "posix",
+    "platform_machine": "x86_64",
+    "platform_release": "6.18.55+",
+    "platform_system": "Linux",
+    "platform_version": "#1 SMP Thu Oct 22 16:37:21 UTC 2026",
+    "python_full_version": "3.13.18",
+    "platform_python_implementation": "CPython",
+    "python_version": "3.13",
+    "sys_platform": "linux",
+    "extra": ""
+  },
+  "python": "3.13.18",
+  "installed": {
+    "pygments": "2.21.0",
+    "shap": "0.54.1",
+    "tqdm": "4.70.1",
+    "packaging": "26.3",
+    "contourpy": "1.4.0",
+    "pluggy": "1.7.0",
+    "cycler": "0.12.1",
+    "pyparsing": "3.3.3",
+    "kiwisolver": "1.5.1",
+    "fonttools": "4.68.0",
+    "pillow": "13.0.0",
+    "pip": "26.3",
+    "slicer": "0.0.8",
+    "tzdata": "2026.6",
+    "pyyaml": "6.0.3",
+    "nvidia-nccl-cu12": "2.32.6",
+    "nbformat": "5.11.1",
+    "pytest": "9.2.0",
+    "traitlets": "5.16.1",
+    "tifffile": "2026.11.16",
+    "attrs": "26.1.0",
+    "lime": "0.2.0.1",
+    "iniconfig": "2.3.1",
+    "lazy-loader": "0.6",
+    "cloudpickle": "3.1.3",
+    "matplotlib": "3.11.2",
+    "platformdirs": "4.14.8",
+    "wheel": "0.48.0",
+    "imageio": "2.38.2",
+    "uet-diabetes-research": "0.3.0",
+    "rpds-py": "2026.9.1",
+    "jupyter-core": "5.9.1",
+    "pytz": "2026.6",
+    "scipy": "1.17.1",
+    "narwhals": "2.29.0",
+    "jsonschema": "4.26.0",
+    "scikit-learn": "1.9.1",
+    "fastjsonschema": "2.22.3",
+    "python-dateutil": "4.0.0",
+    "setuptools": "84.2.1",
+    "referencing": "0.37.0",
+    "networkx": "3.7",
+    "jsonschema-specifications": "2025.9.1",
+    "numpy": "2.4.6",
+    "threadpoolctl": "3.8.0",
+    "joblib": "1.6.0",
+    "scikit-image": "0.26.0",
+    "xgboost": "3.2.0",
+    "pandas": "2.3.3"
+  },
+  "sys_path": [
+    "/usr/lib/python313.zip",
+    "/usr/lib/python3.13",
+    "/usr/lib/python3.13/lib-dynload",
+    "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/venv_frozen.7ebfe6ae/lib/python3.13/site-packages",
+    "/kaggle/working/m5_20261205T165104614478Z_eada3dcbc716/UET.CS2046_7_Nhom5/src"
+  ],
+  "optional_policy": "Only [dev,explain] and active default dependencies are required. No optional packages are installed to mask warnings.",
+  "official_a4_or_a5_executed": false
+}

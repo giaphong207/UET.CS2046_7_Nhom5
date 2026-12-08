@@ -1,0 +1,13 @@
+{
+  "action": "subject",
+  "m0_input": "/kaggle/input/datasets/humanormalife/uet-diabetes-a5-v4-m0-byte-preserved/A5_V4_M0_Kaggle_Input_Bundle.zip.base64.txt",
+  "release_source": "/kaggle/input/datasets/humanormalife/uet-diabetes-a5-v4-final-release-source-v1/A5_V4_FINAL_Release_Source_v1.zip.base64.txt",
+  "release_notebook": "/kaggle/input/datasets/humanormalife/uet-diabetes-a5-v4-final-evidence-v2/A5_V4_FINAL_Release_v2_Kaggle.ipynb",
+  "data": "/kaggle/input/datasets/alexteboul/diabetes-health-indicators-dataset/diabetes_binary_health_indicators_BRFSS2015.csv",
+  "m0_evidence": "/kaggle/input/datasets/humanormalife/uet-diabetes-a5-v4-final-evidence-v2/m0_registry_evidence_20261202",
+  "xai_evidence": "/kaggle/input/datasets/humanormalife/uet-diabetes-a5-v4-final-evidence-v2/xai_qa_evidence_20261203",
+  "release_qa": "/kaggle/input/datasets/humanormalife/uet-diabetes-a5-v4-final-evidence-v2/release_qa_v3_evidence_20261203",
+  "validation_report": "/kaggle/input/datasets/humanormalife/uet-diabetes-a5-v4-final-evidence-v2/validation_adapter_report.json",
+  "team": "/kaggle/input/datasets/humanormalife/uet-diabetes-a5-v4-final-runtime/TEAM_ACCEPTANCE.json",
+  "execution_acceptance": "/kaggle/input/datasets/humanormalife/uet-diabetes-a5-v4-final-runtime/EXECUTION_ACCEPTANCE.json"
+}

@@ -1,0 +1,28 @@
+{
+  "feature_names": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "HeartDiseaseorAttack",
+    "HvyAlcoholConsump",
+    "GenHlth",
+    "DiffWalk",
+    "Sex",
+    "Age"
+  ],
+  "max_absolute_difference": 2.220446049250313e-16,
+  "model": "A3-10",
+  "tested_row_ids": [
+    1000,
+    1001,
+    1003,
+    1005,
+    1006,
+    1007,
+    1010,
+    1011,
+    1012,
+    1013
+  ]
+}

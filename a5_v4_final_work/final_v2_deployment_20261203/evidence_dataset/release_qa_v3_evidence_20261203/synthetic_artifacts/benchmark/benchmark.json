@@ -1,0 +1,115 @@
+{
+  "schema": "synthetic_shap_stability_v1",
+  "budgets": [
+    1,
+    4,
+    16
+  ],
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "features": 10,
+  "background_rows": 32,
+  "sample_rows": 24,
+  "reference": "mean of three 16-permutation runs; not ground truth",
+  "records": [
+    {
+      "permutations": 1,
+      "seed": 11,
+      "max_evals": 21,
+      "seconds": 0.02952585800005636,
+      "process_max_rss_platform_units": 372056,
+      "max_abs_additivity_residual": 5.551115123125783e-16
+    },
+    {
+      "permutations": 1,
+      "seed": 23,
+      "max_evals": 21,
+      "seconds": 0.028302220999989913,
+      "process_max_rss_platform_units": 372056,
+      "max_abs_additivity_residual": 5.551115123125783e-16
+    },
+    {
+      "permutations": 1,
+      "seed": 47,
+      "max_evals": 21,
+      "seconds": 0.026505319999955645,
+      "process_max_rss_platform_units": 372056,
+      "max_abs_additivity_residual": 5.551115123125783e-16
+    },
+    {
+      "permutations": 4,
+      "seed": 11,
+      "max_evals": 84,
+      "seconds": 0.06318982499999493,
+      "process_max_rss_platform_units": 372056,
+      "max_abs_additivity_residual": 5.551115123125783e-16
+    },
+    {
+      "permutations": 4,
+      "seed": 23,
+      "max_evals": 84,
+      "seconds": 0.06591520099993886,
+      "process_max_rss_platform_units": 372056,
+      "max_abs_additivity_residual": 5.551115123125783e-16
+    },
+    {
+      "permutations": 4,
+      "seed": 47,
+      "max_evals": 84,
+      "seconds": 0.06410574999995333,
+      "process_max_rss_platform_units": 372056,
+      "max_abs_additivity_residual": 5.551115123125783e-16
+    },
+    {
+      "permutations": 16,
+      "seed": 11,
+      "max_evals": 336,
+      "seconds": 0.21202254699994683,
+      "process_max_rss_platform_units": 372056,
+      "max_abs_additivity_residual": 5.551115123125783e-16
+    },
+    {
+      "permutations": 16,
+      "seed": 23,
+      "max_evals": 336,
+      "seconds": 0.2039255280000134,
+      "process_max_rss_platform_units": 372056,
+      "max_abs_additivity_residual": 5.551115123125783e-16
+    },
+    {
+      "permutations": 16,
+      "seed": 47,
+      "max_evals": 336,
+      "seconds": 0.20703445100002682,
+      "process_max_rss_platform_units": 372056,
+      "max_abs_additivity_residual": 5.551115123125783e-16
+    }
+  ],
+  "summaries": [
+    {
+      "permutations": 1,
+      "mean_seconds": 0.02811113300000064,
+      "mean_attribution_rmse_vs_16_seed_mean": 0.002670229901310451,
+      "mean_pairwise_global_importance_spearman": 0.9837398373983741,
+      "mean_pairwise_attribution_rmse": 0.0034697081647986354
+    },
+    {
+      "permutations": 4,
+      "mean_seconds": 0.06440359199996237,
+      "mean_attribution_rmse_vs_16_seed_mean": 0.0012014463850534042,
+      "mean_pairwise_global_importance_spearman": 0.991869918699187,
+      "mean_pairwise_attribution_rmse": 0.0016122939204682208
+    },
+    {
+      "permutations": 16,
+      "mean_seconds": 0.20766084199999568,
+      "mean_attribution_rmse_vs_16_seed_mean": 0.0005472708084229672,
+      "mean_pairwise_global_importance_spearman": 1.0,
+      "mean_pairwise_attribution_rmse": 0.000947860457579479
+    }
+  ],
+  "limits": "Synthetic nonlinear function only; timings exclude warmup, do not predict real-model runtime or establish clinical stability."
+}

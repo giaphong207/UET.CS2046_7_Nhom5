@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/kaggle/working/m5_20261203T100609578760Z_4a6a4d627cf0/venv_frozen.4563703b/bin/python",
+    "-I",
+    "-B",
+    "-m",
+    "pip",
+    "check"
+  ],
+  "returncode": 0,
+  "stdout": "No broken requirements found.\n",
+  "stderr": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'\n",
+  "started_at_utc": "2026-12-03T10:11:16.061248+00:00",
+  "completed_at_utc": "2026-12-03T10:11:16.518247+00:00",
+  "elapsed_seconds": 0.4570088980000264,
+  "working_directory": "/kaggle/working/m5_20261203T100609578760Z_4a6a4d627cf0",
+  "evidence_path": "evidence/pip_check_frozen.001.command.json"
+}

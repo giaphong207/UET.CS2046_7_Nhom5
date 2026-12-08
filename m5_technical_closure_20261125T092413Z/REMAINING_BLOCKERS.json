@@ -1,0 +1,57 @@
+{
+  "recorded_at_utc": "2026-11-25T09:51:16.508589+00:00",
+  "run_id": "m5_20261125T091211064585Z_6f36eed2d1a9",
+  "preserved_readiness_status": "BLOCKED — PREFLIGHT INCOMPLETE",
+  "native_failed_checks": [
+    "kaggle_session_identity_recorded",
+    "kaggle_session_quotas_recorded"
+  ],
+  "blockers": [
+    {
+      "id": "P1",
+      "gate": "Saved-version/run association",
+      "status": "PENDING",
+      "owner": "Kaggle operator + independent reviewer",
+      "close_with": "Authenticated saved version 373881939 source/output evidence bound to the revised ZIP/inventory/run/source/lock hashes."
+    },
+    {
+      "id": "P2",
+      "gate": "kaggle_session_identity_recorded",
+      "status": "FAIL_MISSING_METADATA",
+      "owner": "Kaggle operator + release reviewer",
+      "close_with": "Execution-specific version/session/image identity evidence; if genuinely unavailable, explicit separate reviewed contract amendment. Original check remains false."
+    },
+    {
+      "id": "P3",
+      "gate": "kaggle_session_quotas_recorded",
+      "status": "FAIL_MISSING_METADATA",
+      "owner": "Kaggle operator + capacity reviewer",
+      "close_with": "Dated provider/account evidence of time limit and output allowance for the intended runtime mode. Disk free is insufficient."
+    },
+    {
+      "id": "P4",
+      "gate": "Full official workload capacity",
+      "status": "PENDING_REVIEW",
+      "owner": "ML runtime owner + release reviewer",
+      "close_with": "Reviewed strategy covering all 127 A4 fits and A5; actual limits, memory/storage/output headroom, interruption policy and scope-approved extra capacity evidence if required."
+    },
+    {
+      "id": "S1",
+      "gate": "Scientific release source and permissions",
+      "status": "PENDING",
+      "owner": "Scientific reviewer + repository maintainer",
+      "close_with": "Separate training and held-out approvals, exact approved release-source identity and genuine unchanged native gate success. Current A4 cannot run under training-only approval."
+    },
+    {
+      "id": "S2",
+      "gate": "Common A/B/C integration",
+      "status": "PENDING_GROUP_REVIEW",
+      "owner": "A/B/C leads + QA + methods reviewer",
+      "close_with": "Exact B v16 identity/dependencies; protocol and SMOTE/inner-stacking review; common FINAL/schema; identical original prediction IDs/order/labels before any approved pairing. A narrower A-only scope must be explicitly reviewed."
+    }
+  ],
+  "scientific_release_status": "PENDING",
+  "clinical_dictionary": "PENDING; original numeric survey labels and reporting limits must be acknowledged",
+  "READY_FOR_OFFICIAL_RELEASE_REVIEW": false,
+  "official_execution_authorized": false
+}

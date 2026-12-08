@@ -1,0 +1,12 @@
+test_deterministic_case_ties_and_fidelity (test_candidate.ScientificTests.test_deterministic_case_ties_and_fidelity) ... ok
+test_eight_contrasts_shared_draws_and_identity (test_candidate.ScientificTests.test_eight_contrasts_shared_draws_and_identity) ... ok
+test_approval_and_runtime_fail_closed (test_candidate.TransportTests.test_approval_and_runtime_fail_closed) ... ok
+test_extract_verify_and_fail_closed (test_candidate.TransportTests.test_extract_verify_and_fail_closed) ... /Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/zipfile/__init__.py:1721: UserWarning: Duplicate name: 'code.py'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+ok
+test_partial_output_rejected_and_retained (test_failure_preservation.FailurePreservation.test_partial_output_rejected_and_retained) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 43.504s
+
+OK

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "refs": {
+    "refs/heads/Hưng": "614ff78e25af65502bb20b995b003dcca922b75c",
+    "refs/heads/main": "0e39f5c2fbdb007393597e9585ccb7a279ea35b0"
+  },
+  "pinned_origin_Hung_ref_matches_canonical": true,
+  "source_ref": "refs/heads/Hưng",
+  "approved_commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+  "checked_at_utc": "2026-11-25T09:12:27.566382+00:00",
+  "source_selection_changed": false
+}

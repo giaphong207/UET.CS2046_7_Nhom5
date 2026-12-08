@@ -1,0 +1,16 @@
+{
+  "schema": "A5_V4_LIME_CAPACITY_APPROVAL_2",
+  "status": "APPROVED",
+  "protocol_sha256": "9291707d082acf3060052f074a2e61f250da4855f982073653540666821a029f",
+  "approved_models": [
+    "B3",
+    "A3-10"
+  ],
+  "scope": "TRAIN_REFERENCE_AND_VALIDATION_FEATURES_ONLY",
+  "reviewer": "Ngan",
+  "approved_at_utc": "2026-12-04T10:00:00+00:00",
+  "reference": "y",
+  "output_custody": "y",
+  "access_restrictions": "y",
+  "implementation_manifest_sha256": "1246a5e9bfee6223b8af49523b2db568422efec4787bea84e7b349f676fb58bd"
+}

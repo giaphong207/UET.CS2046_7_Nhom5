@@ -1,0 +1,40 @@
+{
+  "scope": "SYNTHETIC_ONLY",
+  "kind": "WIRING_SELF_TEST",
+  "rows": 200,
+  "attempts": 3,
+  "synthetic_generation_seed": 2031,
+  "bootstrap_seed": 42,
+  "bootstrap_seconds": 0.2134607740008505,
+  "draws_npz_write_seconds": 0.0024727069976506755,
+  "draws_npz_compressed_bytes": 2035,
+  "verification_recomputation_and_npz_read_seconds": 0.11932174899993697,
+  "raw_draw_matrix_bytes": 4800,
+  "elapsed_seconds": 0.3384932260014466,
+  "before": {
+    "ru_maxrss_platform_units": 136863744,
+    "cgroup_current_bytes": null,
+    "cgroup_peak_bytes": null,
+    "cgroup_max_bytes": null,
+    "filesystem_free_bytes": 22467956736
+  },
+  "after_bootstrap": {
+    "ru_maxrss_platform_units": 136978432,
+    "cgroup_current_bytes": null,
+    "cgroup_peak_bytes": null,
+    "cgroup_max_bytes": null,
+    "filesystem_free_bytes": 22467960832
+  },
+  "during_verification": {
+    "ru_maxrss_platform_units": 137154560,
+    "cgroup_current_bytes": null,
+    "cgroup_peak_bytes": null,
+    "cgroup_max_bytes": null,
+    "filesystem_free_bytes": 22467952640
+  },
+  "source_member_hashes": {
+    "bootstrap_candidate.py": "82d2f4936c6cf955cde972d680998577c85ebeed0abde7e8b5031df686687dc3",
+    "verify_production.py": "db9a99f19d1fca538a25ca297fa181beb564fc7170943d555fbb592fffffc536"
+  },
+  "limitations": "One synthetic observation; no model, model loading, inference, SHAP, LIME, complete output verification, plotting, or custody export. No full-workflow bound, provider limit or acceptance."
+}

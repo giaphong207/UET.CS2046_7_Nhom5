@@ -1,0 +1,7 @@
+{
+  "source": "/kaggle/input/CHANGE_ME/A5_V4_LIME_Capacity_v2_Source.zip.base64.txt",
+  "m0_input": "/kaggle/input/CHANGE_ME/A5_V4_M0_Kaggle_Input_Bundle.zip.base64.txt",
+  "data": "/kaggle/input/CHANGE_ME/diabetes_binary_health_indicators_BRFSS2015.csv",
+  "approval": "/kaggle/input/CHANGE_ME/lime_capacity_approval.json",
+  "models": ["B3", "A3-10"]
+}

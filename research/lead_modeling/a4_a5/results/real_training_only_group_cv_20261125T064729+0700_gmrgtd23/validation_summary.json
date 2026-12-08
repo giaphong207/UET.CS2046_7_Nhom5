@@ -1,0 +1,23 @@
+{
+  "analysis_scope": "TRAINING_ONLY_SENSITIVITY_ANALYSIS",
+  "status": "PASSED",
+  "applicable_tests_passed": 14,
+  "applicable_tests_deselected": 34,
+  "applicable_tests_seconds": 46.18,
+  "prior_full_suite_tests_passed": 174,
+  "prior_full_suite_rerun": false,
+  "source_digest_unchanged": true,
+  "dependency_check": "PASSED",
+  "compilation": "PASSED",
+  "saved_probabilities_and_ap_recomputed_exactly": true,
+  "grouped_overlap_zero": true,
+  "all_rows_within_primary_train": true,
+  "protected_documents": {
+    "research/lead_modeling/a4_a5/docs/CROSS_BRANCH_PROTOCOL_AUDIT.md": "617af031428f865366eb62f940920de5a4d23162ed4cfa512cf292baaf2420a1",
+    "research/lead_modeling/a4_a5/docs/PROTOCOL_FREEZE_PROPOSAL.md": "9075f4e9f8c5cd1acbf3dc6c29dfabf573c43ec04c6203a22ad75c7d982bfd1f"
+  },
+  "git_status_unchanged": true,
+  "index_unchanged": true,
+  "official_a4_a5_executed": false,
+  "heldout_performance_inspected_or_measured": false
+}

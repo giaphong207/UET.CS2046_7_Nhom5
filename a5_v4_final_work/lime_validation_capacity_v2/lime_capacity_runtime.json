@@ -1,0 +1,7 @@
+{
+  "source": "/kaggle/input/datasets/humanormalife/uet-diabetes-a5-v4-lime-capacity-v2/A5_V4_LIME_Capacity_v2_Source.zip.base64.txt",
+  "m0_input": "/kaggle/input/datasets/humanormalife/uet-diabetes-a5-v4-m0-byte-preserved/A5_V4_M0_Kaggle_Input_Bundle.zip.base64.txt",
+  "data": "/kaggle/input/datasets/alexteboul/diabetes-health-indicators-dataset/diabetes_binary_health_indicators_BRFSS2015.csv",
+  "approval": "/kaggle/input/datasets/humanormalife/uet-diabetes-a5-v4-lime-capacity-runtime-v2/lime_capacity_approval.json",
+  "models": ["B3", "A3-10"]
+}

@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE",
+  "inventory_sha256": "0d92edecf82159cd4a40c60265ebebd17f3b64cf094cca276cd8d289ee34039a",
+  "verification": {
+    "status": "CONTENT_VERIFIED",
+    "models": [
+      "B3",
+      "A3-10"
+    ],
+    "cases_per_model": 8
+  }
+}

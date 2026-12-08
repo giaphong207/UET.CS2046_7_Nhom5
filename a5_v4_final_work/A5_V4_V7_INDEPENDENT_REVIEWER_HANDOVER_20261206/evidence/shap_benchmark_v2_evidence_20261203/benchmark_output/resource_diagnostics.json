@@ -1,0 +1,23 @@
+{
+  "benchmark_output_bytes_before_resource_and_inventory": 4358531,
+  "benchmark_wall_seconds": 131.02276079499995,
+  "cgroup_memory_raw": {
+    "/sys/fs/cgroup/memory.current": "6040305664",
+    "/sys/fs/cgroup/memory.max": "32212254720",
+    "/sys/fs/cgroup/memory/memory.limit_in_bytes": null,
+    "/sys/fs/cgroup/memory/memory.usage_in_bytes": null
+  },
+  "interpretation": "Null means unknown. Reserve checks compare benchmark observations only and are not FINAL capacity approval. Cgroup and provider limits differ. Size excludes this record and inventory.",
+  "max_worker_peak_rss_bytes": 545542144,
+  "memory_available_proc_meminfo": "MemAvailable:   31428692 kB",
+  "observed_benchmark_reserve_checks": {
+    "memory": "UNKNOWN",
+    "output": "UNKNOWN",
+    "time": "UNKNOWN"
+  },
+  "provider_memory_limit_bytes": null,
+  "provider_output_quota_bytes": null,
+  "provider_time_limit_seconds": null,
+  "storage_free_bytes": 17796186112,
+  "storage_total_bytes": 20957446144
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "m5_final_audit_20261125T063753Z/revised/verify_revised_bundle.py",
+    "--bundle",
+    "m5_final_audit_20261125T063753Z/revised/package/m5_kaggle_preparation_revised_bundle.zip",
+    "--checksums",
+    "m5_final_audit_20261125T063753Z/revised/package/preparation_artifact_checksums.json",
+    "--output",
+    "m5_final_audit_20261125T063753Z/revised_transport_verification.json"
+  ],
+  "started_at_utc": "2026-11-25T08:14:46.686206+00:00",
+  "completed_at_utc": "2026-11-25T08:14:54.165801+00:00",
+  "elapsed_seconds": 7.47971631099972,
+  "returncode": 0,
+  "stdout": "{\n  \"status\": \"PASS\",\n  \"scope\": \"LOCAL_TRANSPORT_AND_SYNTAX_VERIFICATION_ONLY\",\n  \"verified_at_utc\": \"2026-11-25T08:14:54.149975+00:00\",\n  \"bundle\": \"/Users/humanormal/Projects/UET.CS2046_7_Nhom5/m5_final_audit_20261125T063753Z/revised/package/m5_kaggle_preparation_revised_bundle.zip\",\n  \"bundle_sha256\": \"86914459e1751ba9919a066d939c3415fadc3c5587062206fc89091add53f810\",\n  \"bundle_bytes\": 597095031,\n  \"members_verified\": 61,\n  \"decoded_payloads_verified\": 49,\n  \"tracked_source_files_verified\": 62,\n  \"source_commit\": \"614ff78e25af65502bb20b995b003dcca922b75c\",\n  \"source_tree\": \"e5517d9bba83479174f7921e6cc84044a4e6d43f\",\n  \"source_archive_sha256\": \"1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd\",\n  \"lock_sha256\": \"6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d\",\n  \"notebook_code_cells\": 14,\n  \"clean_kaggle_replay_established\": false,\n  \"official_training_or_heldout_scoring_performed\": false\n}\n",
+  "stderr": "",
+  "scope": "BYTE_INTEGRITY_AND_NOTEBOOK_SYNTAX_ONLY"
+}

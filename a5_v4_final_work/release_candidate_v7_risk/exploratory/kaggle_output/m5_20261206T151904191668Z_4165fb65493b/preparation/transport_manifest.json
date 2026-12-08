@@ -1,0 +1,477 @@
+{
+  "schema": "M5_VERIFIED_BASE64_TRANSPORT_V2",
+  "scope": "PREPARATION_ONLY",
+  "approved_commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+  "approved_tree": "e5517d9bba83479174f7921e6cc84044a4e6d43f",
+  "original_run_id": "m5_20261125T060904805353Z_a50cfefb4a22",
+  "original_export_sha256": "5c14fdb87fc5347a8375025845f9a592287760b15a2d1d1a2db615ff435934bf",
+  "source_archive_sha256": "1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd",
+  "source_manifest_sha256": "20f561f998d2374e2d01d1316244752ca357e635c4f27b843e7615d08e40ecae",
+  "lock_sha256": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+  "wheelhouse_manifest_sha256": "84fae0eca0d248f9ba27b48feea9aeaa25f6b7aad825441c5cb39842c340a25c",
+  "profile": {
+    "python_version": "3.13.18",
+    "system": "Linux",
+    "architecture": "x86_64",
+    "observed_glibc": "2.39",
+    "wheel_minimum_glibc": "2.28"
+  },
+  "support_hashes": {
+    "m5_portable.py": "c9e2c5d7718b6f013f7fac8ff43ad9602310cac3ed9e2ca5d046104c48ca682a",
+    "build_m5_bundle.py": "a2dc233c03f8db96835fa23a9c0ef37e1107eb5402e60d85910c654e0301b4ed",
+    "verify_revised_bundle.py": "8b9c00ef65b3b988042a466e9d5da09e0906a55c1361a36175f8dcf83b8fce67",
+    "m5_native_preflight.py": "1f44bea5d57f9087ba34b5f9327b0e6b1ab3dfa131e972c4fb68bfec3974407a",
+    "source_snapshot_manifest.json": "20f561f998d2374e2d01d1316244752ca357e635c4f27b843e7615d08e40ecae",
+    "requirements-kaggle-core.constraints.txt": "cf1ff1d711e8b5c46c5f43b9a5c66242617593440a53c697f4e921b3f4ed6bfb",
+    "requirements-kaggle-tools.constraints.txt": "fff5ca4c41a1f0bd9704cd5feb41a87e45d659c5bf878eebb8c2fa27a54e2afe",
+    "requirements-kaggle.lock": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+    "requirements-resolved.txt": "fb10052d4741ed9804e92d210692b1a27b92ac35eefd56443216f09e47eb3567",
+    "wheelhouse_manifest.json": "84fae0eca0d248f9ba27b48feea9aeaa25f6b7aad825441c5cb39842c340a25c"
+  },
+  "payloads": [
+    {
+      "kind": "source",
+      "encoded_filename": "payloads/uet_diabetes_v3_614ff78e25af_root.tar.gz.base64.txt",
+      "encoded_sha256": "a40b66feac48cdf0b13bebe01112b5fb0405c12039bc375c8b9666aa6e6d2141",
+      "encoded_bytes": 1993792,
+      "decoded_filename": "uet_diabetes_v3_614ff78e25af_root.tar.gz",
+      "decoded_sha256": "1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd",
+      "decoded_bytes": 1495342
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/attrs-26.1.0-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "ddc567168ec95e3457a48b3ffdfcdcec933f652a2176d74304e8800a33ae3c5d",
+      "encoded_bytes": 90064,
+      "decoded_filename": "attrs-26.1.0-py3-none-any.whl",
+      "decoded_sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+      "decoded_bytes": 67548
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/cloudpickle-3.1.3-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "b38a69008b26890fc32ceef1e4e634afe74327c83cb09ddd52bfc5435daa2865",
+      "encoded_bytes": 29868,
+      "decoded_filename": "cloudpickle-3.1.3-py3-none-any.whl",
+      "decoded_sha256": "1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb",
+      "decoded_bytes": 22399
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.base64.txt",
+      "encoded_sha256": "fb9a3bb97c083f3dbf260302385dd72960c22ee498fa72348f6601e8757932c3",
+      "encoded_bytes": 512944,
+      "decoded_filename": "contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "decoded_sha256": "f1219a8898523cba821085f2da8a1b962cc696325763f09d7f93538ba43b2d70",
+      "decoded_bytes": 384707
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/cycler-0.12.1-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "5f312fa874e5f67ba167edcec17b15baa2b499e7392cf45ccbc1343006557aab",
+      "encoded_bytes": 11096,
+      "decoded_filename": "cycler-0.12.1-py3-none-any.whl",
+      "decoded_sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+      "decoded_bytes": 8321
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/fastjsonschema-2.22.3-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "849703f7199197cc91fa962ff7f6f898118f32d394283c27b80248b4fe56ceb3",
+      "encoded_bytes": 37924,
+      "decoded_filename": "fastjsonschema-2.22.3-py3-none-any.whl",
+      "decoded_sha256": "f670b443830b75aca3f00b75949efa20f4b2a80302ec7a21505c28dd54cffd43",
+      "decoded_bytes": 28442
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/fonttools-4.68.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.base64.txt",
+      "encoded_sha256": "c05203f6eb689ccd75b5634e17197327029db935fd631a4865019e37e0b8e095",
+      "encoded_bytes": 7224260,
+      "decoded_filename": "fonttools-4.68.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "decoded_sha256": "08851f7d2b983412f490b73a7c56f17cbda1d4d85d2ad3f857564bf15b5d9475",
+      "decoded_bytes": 5418193
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/imageio-2.38.2-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "7c40febbea542878435b4e09b177c23f7b8d5807022025ae5347bb199b80c1f0",
+      "encoded_bytes": 438252,
+      "decoded_filename": "imageio-2.38.2-py3-none-any.whl",
+      "decoded_sha256": "d71174e7af8369a4f73525c5b1c0d2621eb2827ed3cfd7327560be02ac1b4084",
+      "decoded_bytes": 328689
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/iniconfig-2.3.1-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "7f1cd4531e2bae3771ba57d3a02789c63af758a8bfcbb28a07024f1a251fc38f",
+      "encoded_bytes": 10072,
+      "decoded_filename": "iniconfig-2.3.1-py3-none-any.whl",
+      "decoded_sha256": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+      "decoded_bytes": 7552
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/joblib-1.6.0-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "fd17f5a6e44df7582774d5ce38c9337d89122d34633315164f7e1d9d9dc40448",
+      "encoded_bytes": 408156,
+      "decoded_filename": "joblib-1.6.0-py3-none-any.whl",
+      "decoded_sha256": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba",
+      "decoded_bytes": 306115
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/jsonschema-4.26.0-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "d6927dda645773872ce293ff456a2d895a05b343ac559c1ee5b8ce8f7e31aa04",
+      "encoded_bytes": 120840,
+      "decoded_filename": "jsonschema-4.26.0-py3-none-any.whl",
+      "decoded_sha256": "d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce",
+      "decoded_bytes": 90630
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/jsonschema_specifications-2025.9.1-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "4d7c16c05b4acbb1987cfbef370980cfdcd9358d86d0fb0e3d4101a4e0d58321",
+      "encoded_bytes": 24584,
+      "decoded_filename": "jsonschema_specifications-2025.9.1-py3-none-any.whl",
+      "decoded_sha256": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe",
+      "decoded_bytes": 18437
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/jupyter_core-5.9.1-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "aef79b629aac147cd714102ce404d32fb2ae62e607e82d45d7f2aabbf3c7baa0",
+      "encoded_bytes": 38712,
+      "decoded_filename": "jupyter_core-5.9.1-py3-none-any.whl",
+      "decoded_sha256": "ebf87fdc6073d142e114c72c9e29a9d7ca03fad818c5d300ce2adc1fb0743407",
+      "decoded_bytes": 29032
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.base64.txt",
+      "encoded_sha256": "48372caf4d943088386e664daff292cf9cd1402e5f81366026bbf1f510841536",
+      "encoded_bytes": 1970656,
+      "decoded_filename": "kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "decoded_sha256": "74ad5c3dad54a4641b4c28cd15ded70899d04459c6c7aeacafea716be97cce6d",
+      "decoded_bytes": 1477992
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/lazy_loader-0.6-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "b96b3da2310d82cb48ba2a84860ae1862bcf3576a176dbfadbb71e4624a5db9e",
+      "encoded_bytes": 11724,
+      "decoded_filename": "lazy_loader-0.6-py3-none-any.whl",
+      "decoded_sha256": "77253be3391b06124a0e16105bd663b6c54470af1a9ca8e1cf026f38d58ed056",
+      "decoded_bytes": 8791
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/lime-0.2.0.1-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "f891d5d0af8646d32706f98ca0f6f9e831c4acc02907b2f2f900a6dbeb6027b2",
+      "encoded_bytes": 378552,
+      "decoded_filename": "lime-0.2.0.1-py3-none-any.whl",
+      "decoded_sha256": "2630d11ad829e593ec7b8fc0a896400b277bff516c910af0f8de8b0843b617b3",
+      "decoded_bytes": 283913
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.base64.txt",
+      "encoded_sha256": "ca6915155f368e7350554e3a0ecc9057ff9ab1ddaf4552f332b6e6aea8ff4ffa",
+      "encoded_bytes": 13148080,
+      "decoded_filename": "matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "decoded_sha256": "1944895967f87c84c9b4bad29a707b31f5b36df4a3a2339ea1f8ea3ce5105539",
+      "decoded_bytes": 9861060
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/narwhals-2.29.0-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "67be6f95b79ccd559aed0c117e577c4c27b74052223744f3751a5cab6c815fe7",
+      "encoded_bytes": 668960,
+      "decoded_filename": "narwhals-2.29.0-py3-none-any.whl",
+      "decoded_sha256": "1c69b3dc30240f6e848c5a673cafc86affa44184ecce721e25b7194663ad10dc",
+      "decoded_bytes": 501718
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/nbformat-5.11.1-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "2f46dd02e12a8fea7802b08fab70830575a1ccb00673db343ed48d223f44768d",
+      "encoded_bytes": 106468,
+      "decoded_filename": "nbformat-5.11.1-py3-none-any.whl",
+      "decoded_sha256": "cc6698fa75f4fab8755ead786317815f13a6fee3b53311c0abb1a8b51d52f7ec",
+      "decoded_bytes": 79849
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/networkx-3.7-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "e395307eaa57dfe877613833c7bcdca326ed709b22d744eacecf21c6c265a247",
+      "encoded_bytes": 2856276,
+      "decoded_filename": "networkx-3.7-py3-none-any.whl",
+      "decoded_sha256": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0",
+      "decoded_bytes": 2142205
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/numpy-2.4.6-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.base64.txt",
+      "encoded_sha256": "bc622f019df915cb757c389012ee3b36fef33349160952c65725025c15764154",
+      "encoded_bytes": 22177628,
+      "decoded_filename": "numpy-2.4.6-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "decoded_sha256": "a7830bab239b79cda9c08c2da014761cafb48da6150e1da17ac06283f43b6089",
+      "decoded_bytes": 16633220
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/nvidia_nccl_cu12-2.32.6-py3-none-manylinux_2_27_x86_64.whl.base64.txt",
+      "encoded_sha256": "06d17dcc66e3c5b2e0b7b7f05f757e021a34e2218cdc2713e7b56a52a2dc26f1",
+      "encoded_bytes": 448721448,
+      "decoded_filename": "nvidia_nccl_cu12-2.32.6-py3-none-manylinux_2_27_x86_64.whl",
+      "decoded_sha256": "2a6e6d5ddfc08970eca872be3dfa2650b24fa10a2043974465a9cae9c64ed6d8",
+      "decoded_bytes": 336541086
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/packaging-26.3-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "3d5400f88cc38a690507b3b454035edf21b56ead4fefe54cd7a5b09d0a9304d3",
+      "encoded_bytes": 173276,
+      "decoded_filename": "packaging-26.3-py3-none-any.whl",
+      "decoded_sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+      "decoded_bytes": 129956
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/pandas-2.3.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.base64.txt",
+      "encoded_sha256": "1aa62deb257061211b6e49e08d1c7f4eb315c4dc9e4b2126962398bfc87ddc9f",
+      "encoded_bytes": 16408496,
+      "decoded_filename": "pandas-2.3.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+      "decoded_sha256": "318d77e0e42a628c04dc56bcef4b40de67918f7041c2b061af1da41dcff670ac",
+      "decoded_bytes": 12306371
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.base64.txt",
+      "encoded_sha256": "4a8db05b47ede34081827927b54f860cb399259e0d487c3524b7edef21f55b62",
+      "encoded_bytes": 9523392,
+      "decoded_filename": "pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "decoded_sha256": "5f56499c1a74d2b862beb0c33b8016f99d095858455df9d21583bbbc1c15b582",
+      "decoded_bytes": 7142544
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/pip-26.3-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "c2af03e847499261e5d398a9671a666c21dcd5aada41d6a1501e8bc27278ec95",
+      "encoded_bytes": 2601268,
+      "decoded_filename": "pip-26.3-py3-none-any.whl",
+      "decoded_sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "decoded_bytes": 1950951
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/platformdirs-4.14.8-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "525fbc0d66fcb612754806c0d1303c397d3dd8e95615ecd4d3951cb1cbba8b36",
+      "encoded_bytes": 125692,
+      "decoded_filename": "platformdirs-4.14.8-py3-none-any.whl",
+      "decoded_sha256": "1e34af590de4d978631b751eb2202f2fee4497537a17c1720b12fcf57b331392",
+      "decoded_bytes": 94267
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/pluggy-1.7.0-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "dba20133b2e74568bc713a1cfbc8d1d1a359abfeebe94133217b46170828912a",
+      "encoded_bytes": 36112,
+      "decoded_filename": "pluggy-1.7.0-py3-none-any.whl",
+      "decoded_sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+      "decoded_bytes": 27082
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/pygments-2.21.0-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "dd030233be6e9aa885cc1e6c75a742476fe7e575cc9fcc1c9a85cd2f68dfdf09",
+      "encoded_bytes": 1666864,
+      "decoded_filename": "pygments-2.21.0-py3-none-any.whl",
+      "decoded_sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+      "decoded_bytes": 1250147
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/pyparsing-3.3.3-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "b8c522b7ab10c3f84cd882ea9d33a15f52e004ca2021821f81ab8cd5ee1f33b1",
+      "encoded_bytes": 168560,
+      "decoded_filename": "pyparsing-3.3.3-py3-none-any.whl",
+      "decoded_sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+      "decoded_bytes": 126420
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/pytest-9.2.0-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "e6c5792a960e1fc9ef0ba0107bb418bf7e792612ffd7ace598b456ee23f87984",
+      "encoded_bytes": 549036,
+      "decoded_filename": "pytest-9.2.0-py3-none-any.whl",
+      "decoded_sha256": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588",
+      "decoded_bytes": 411776
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/python_dateutil-4.0.0-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "185f5573511116be77de8ddd0ebf147e73cb87c4d49318651af1b7aa0d1ee43f",
+      "encoded_bytes": 123804,
+      "decoded_filename": "python_dateutil-4.0.0-py3-none-any.whl",
+      "decoded_sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+      "decoded_bytes": 92853
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/pytz-2026.6-py2.py3-none-any.whl.base64.txt",
+      "encoded_sha256": "2a51e2fa4fdb880ee08259ab1ae5203ca6cd7d4e21f1128f9897e5ffbfe597a2",
+      "encoded_bytes": 675096,
+      "decoded_filename": "pytz-2026.6-py2.py3-none-any.whl",
+      "decoded_sha256": "7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3",
+      "decoded_bytes": 506321
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/pyyaml-6.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.base64.txt",
+      "encoded_sha256": "de8d7b23f5296cc637c3be2403879713b25bb8542391dd9ef104b9b8e7f221ff",
+      "encoded_bytes": 1068836,
+      "decoded_filename": "pyyaml-6.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "decoded_sha256": "0f29edc409a6392443abf94b9cf89ce99889a1dd5376d94316ae5145dfedd5d6",
+      "decoded_bytes": 801626
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/referencing-0.37.0-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "c818556adea43810fd7e127c1a12b08a92b4d9e8595e3f2af013a180d788ff62",
+      "encoded_bytes": 35688,
+      "decoded_filename": "referencing-0.37.0-py3-none-any.whl",
+      "decoded_sha256": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231",
+      "decoded_bytes": 26766
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.base64.txt",
+      "encoded_sha256": "d4603e54441180ccc11174f4c9a9bf2f6445226f8940e942a275c8fd1956cd13",
+      "encoded_bytes": 494392,
+      "decoded_filename": "rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "decoded_sha256": "7868b85224291c6cb6759f9b5adb9745f486d226f62b16a614dd5a2a5ab2b35b",
+      "decoded_bytes": 370794
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/scikit_image-0.26.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.base64.txt",
+      "encoded_sha256": "be1d0961d05e1db89bb66d6fac79bbe3486cd172aac58b8dbc75fb297b689943",
+      "encoded_bytes": 18214588,
+      "decoded_filename": "scikit_image-0.26.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+      "decoded_sha256": "b36ab5e778bf50af5ff386c3ac508027dc3aaeccf2161bdf96bde6848f44d21b",
+      "decoded_bytes": 13660939
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/scikit_learn-1.9.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.base64.txt",
+      "encoded_sha256": "a3c7755a786be431d8cae42a1bbcf2e04e146fe406f953c2503e51596498c557",
+      "encoded_bytes": 12162312,
+      "decoded_filename": "scikit_learn-1.9.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "decoded_sha256": "55e79d6e9b0923f1a978179822bd43d7f5543f45e970a00fe861f43486380aba",
+      "decoded_bytes": 9121732
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/scipy-1.17.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.base64.txt",
+      "encoded_sha256": "368cc9b18b4e5d9dc0f61fb9332af0e60a7bada9be28f32b1eb28a6ac4141507",
+      "encoded_bytes": 46938604,
+      "decoded_filename": "scipy-1.17.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "decoded_sha256": "581b2264fc0aa555f3f435a5944da7504ea3a065d7029ad60e7c3d1ae09c5464",
+      "decoded_bytes": 35203952
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/setuptools-84.2.1-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "33d77a7fbc6475449130a5859501d105753e2438ba8040df6d03b4e4817fefa0",
+      "encoded_bytes": 1168352,
+      "decoded_filename": "setuptools-84.2.1-py3-none-any.whl",
+      "decoded_sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "decoded_bytes": 876263
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/shap-0.54.1-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.base64.txt",
+      "encoded_sha256": "48d22aed967075db613ccf9e2f2a8b95c5ad09c2fd62bf3e22452c5c77f967c8",
+      "encoded_bytes": 741180,
+      "decoded_filename": "shap-0.54.1-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "decoded_sha256": "21ebf8eb8f9d407105ced63a2c60dadce23e21be35e1e8c167554a1c780c6782",
+      "decoded_bytes": 555883
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/slicer-0.0.8-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "26d6b4fec7e4c2ec2f7c4a9188514aa5aa8e7a9b084d35e11c5d63505dd99e85",
+      "encoded_bytes": 20336,
+      "decoded_filename": "slicer-0.0.8-py3-none-any.whl",
+      "decoded_sha256": "6c206258543aecd010d497dc2eca9d2805860a0b3758673903456b7df7934dc3",
+      "decoded_bytes": 15251
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/threadpoolctl-3.8.0-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "fcc6a89d0475a9c16e3c5c0857ae7ad07aa24beed447220138328bbafd256c95",
+      "encoded_bytes": 42788,
+      "decoded_filename": "threadpoolctl-3.8.0-py3-none-any.whl",
+      "decoded_sha256": "f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da",
+      "decoded_bytes": 32091
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/tifffile-2026.11.16-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "9c0e408f2c72a6a1df1fb6332683fa138c679d2bf1f4a29ede1b32a71c506aa5",
+      "encoded_bytes": 372984,
+      "decoded_filename": "tifffile-2026.11.16-py3-none-any.whl",
+      "decoded_sha256": "d2103c2537f185868f0a880eceba590b316aa1981bd76d91028e5f2eb0e1a6e6",
+      "decoded_bytes": 279737
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/tqdm-4.70.1-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "239ca1603ff5439195e57a7266f4be451d9adc1eae6956f0510ced967cb13602",
+      "encoded_bytes": 106932,
+      "decoded_filename": "tqdm-4.70.1-py3-none-any.whl",
+      "decoded_sha256": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+      "decoded_bytes": 80199
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/traitlets-5.16.1-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "5a6127c6bde5bc5c9413192fab7d6d4f48db8ea2440cbcc878604a7715d3b547",
+      "encoded_bytes": 114948,
+      "decoded_filename": "traitlets-5.16.1-py3-none-any.whl",
+      "decoded_sha256": "f775618166caa0396c8e337099240f2bd3e5e917d203b2e6fbe21a58d3cb1f6b",
+      "decoded_bytes": 86211
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/tzdata-2026.6-py2.py3-none-any.whl.base64.txt",
+      "encoded_sha256": "9ecd45da4b27b21f5d1a725200de398fe36441f5bef3cadc7e077707d07f1cc5",
+      "encoded_bytes": 464280,
+      "decoded_filename": "tzdata-2026.6-py2.py3-none-any.whl",
+      "decoded_sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+      "decoded_bytes": 348210
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/wheel-0.48.0-py3-none-any.whl.base64.txt",
+      "encoded_sha256": "ac77d60cb3c20b22adc19a296bda03ca3a5cfbd4a0df4911096a2cd0b66db787",
+      "encoded_bytes": 44428,
+      "decoded_filename": "wheel-0.48.0-py3-none-any.whl",
+      "decoded_sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab",
+      "decoded_bytes": 33320
+    },
+    {
+      "kind": "wheel",
+      "encoded_filename": "payloads/xgboost-3.2.0-py3-none-manylinux_2_28_x86_64.whl.base64.txt",
+      "encoded_sha256": "900bd89dac11fb2f54802e04fe4c65fb00a18cc2d7acbf501d4f0a986e1c3d05",
+      "encoded_bytes": 175664772,
+      "decoded_filename": "xgboost-3.2.0-py3-none-manylinux_2_28_x86_64.whl",
+      "decoded_sha256": "99b4a6bbcb47212fec5cf5fbe12347215f073c08967431b0122cfbd1ee70312c",
+      "decoded_bytes": 131748579
+    }
+  ],
+  "scientific_release_status": "PENDING",
+  "original_source_gate_unchanged": true,
+  "official_a4_or_a5_executed": false
+}

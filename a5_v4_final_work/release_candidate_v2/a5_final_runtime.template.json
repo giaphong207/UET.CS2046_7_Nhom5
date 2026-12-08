@@ -1,0 +1,14 @@
+{
+  "action": "subject",
+  "m0_input": "/kaggle/input/CHANGE_ME/A5_V4_M0_Kaggle_Input_Bundle.zip.base64.txt",
+  "release_source": "/kaggle/input/CHANGE_ME/A5_V4_FINAL_Release_Source_v1.zip.base64.txt",
+  "release_notebook": "/kaggle/input/CHANGE_ME/A5_V4_FINAL_Release_v2_Kaggle.ipynb",
+  "data": "/kaggle/input/CHANGE_ME/diabetes_binary_health_indicators_BRFSS2015.csv",
+  "m0_evidence": "/kaggle/input/CHANGE_ME/m0_registry_evidence_20261202",
+  "xai_evidence": "/kaggle/input/CHANGE_ME/xai_qa_evidence_20261203",
+  "release_qa": "/kaggle/input/CHANGE_ME/release_qa_v3_evidence_20261203",
+  "validation_report": "/kaggle/input/CHANGE_ME/validation_adapter_report.json",
+  "team": "/kaggle/input/CHANGE_ME/TEAM_ACCEPTANCE.json",
+  "execution_acceptance": "/kaggle/input/CHANGE_ME/EXECUTION_ACCEPTANCE.json",
+  "authorization": "/kaggle/input/CHANGE_ME/FINAL_APPROVAL.json"
+}

@@ -1,0 +1,32 @@
+**M5 Kaggle portability remediation — preparation revision; clean Kaggle execution remains unverified.**
+
+The revised implementation is in [revised/m5_portable.py](revised/m5_portable.py), the generator in [revised/build_m5_bundle.py](revised/build_m5_bundle.py), and the final distribution in `revised/package_final/`. The original `m5_kaggle/`, downloaded files and extracted original evidence are preserved separately. The first revised build in `revised/package/` is retained as a superseded audit artifact; use `package_final`.
+
+| Observed problem or gap | Integrated remedy | Evidence and limit |
+|---|---|---|
+| Kaggle recursively unpacked the source archive | Transport the original archive as strictly verified Base64 text; decode only inside the new working run. Transport all 48 wheels as Base64 text as well. | Original archive SHA remains `1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd`. The verifier checks encoded and decoded bytes and every one of the 62 source assets. Actual Kaggle attachment handling must still be confirmed. |
+| Python 3.13 lacked ensurepip | Create both new venvs with `--without-pip`. Bootstrap pip 26.3 directly from its verified wheel using `runpy`, then install that wheel offline with its exact SHA and `--require-hashes`. | Independent of ensurepip and the base interpreter's pip installation. Actual empty-venv bootstrap was exercised on the local Mac; this is software evidence, not a Linux replay claim. |
+| Missing `matplotlib_inline` backend broke SHAP imports | Set `MPLBACKEND=Agg` before research imports; use a private `MPLCONFIGDIR`; render a canvas and import the actual libraries. | Original `evidence/matplotlib_backend_diagnostic.json` records the unavailable previous backend and successful Agg rendering/imports. |
+| Successful environment depended on manual patches | Replay the already audited lock in an isolated resolution venv and a separate frozen venv. Do not select new versions. | Both installations use the same 48 hashed wheels, `--no-index` and `--require-hashes`. Root `[dev,explain]` installation uses `--no-deps --no-build-isolation` from the complete verified root. |
+| Original readiness did not require the reported Hưng match | Require successful lookup of main **and** exact `refs/heads/Hưng == 614ff78e25af65502bb20b995b003dcca922b75c`. | A failed lookup or ref mismatch keeps readiness blocked. The source is never updated from a moving ref. |
+| Failure logs could be incomplete or overwritten | Give every command attempt an exclusive numbered filename, retain stdout/stderr, return code and monotonic duration; create separate incomplete exports after fatal steps. | Failed exports stay BLOCKED even if their byte integrity passes. Retries create new paths. |
+| Resource and runtime provenance lacked detail | Record affinity, readable cgroup/ancestor limits, host memory, filesystem usage, observed Kaggle environment IDs and a consolidated `runtime_manifest.json`. | Raw observations never substitute for required session identity or service quotas. |
+
+The unchanged validated lock is `original_export/environment/requirements-kaggle.lock`, SHA256 `6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d`. Its wheel manifest SHA is `84fae0eca0d248f9ba27b48feea9aeaa25f6b7aad825441c5cb39842c340a25c`. The exact replay profile requires Linux x86_64 and Python 3.13.18. The observed glibc is 2.39; the relevant binary wheels require compatible manylinux support, including glibc 2.28. Actual imports and compatibility remain mandatory in the new session.
+
+| Distribution | Audited version | Compatibility evidence |
+|---|---|---|
+| XGBoost | 3.2.0 | Actual native CPU toy fitting, sklearn clone/CV and serialization passed. Linux's active `nvidia-nccl-cu12` requirement is present; it is retained. GPU execution was not established. |
+| scikit-learn | 1.9.1 | Requires Python >=3.11; exact-k selector, CV and native wrappers passed. |
+| SHAP | 0.54.1 | Wheel requires Python >=3.12 and NumPy >=2; actual 4-row/8-background permutation explanation and helper additivity assertion passed. Official 500/100 work was not performed. |
+| LIME | 0.2.0.1 | Actual TP/FP/FN HTML/PNG outputs and 1,000 perturbations per case passed on constructed data. |
+| NumPy / pandas / SciPy | 2.4.6 / 2.3.3 / 1.17.1 | Versions, wheel hashes, target markers, inventories and offline replay agree. |
+| pip / setuptools / wheel | 26.3 / 84.2.1 / 0.48.0 | Retained from the complete lock. |
+
+The exported SHAP 0.54.1 metadata has no default numba/llvmlite requirement. Their absence is accepted because active requirements and actual imports were checked. Optuna, LightGBM and imbalanced-learn are not required by this A4/A5 package. Their absence does not establish B v16 or C interoperability. No optional package was added to mask an error.
+
+Twenty-five of the 28 indexed original command logs contain the nonfatal `sitecustomize`/missing-`wrapt` warning, while all 28 return zero. The export contains neither the hook source nor its traceback, so its exact cause is unproven. Inherited Kaggle startup paths are a plausible source, not an established diagnosis. The revision preserves base and isolated startup diagnostics, removes inherited `PYTHONPATH`/`PYTHONHOME` from research subprocesses and uses isolated pip/import probes. It does not install wrapt, modify the validated lock, suppress the original warnings or change scientific authorization.
+
+The original exported notebook has 12 code cells with empty outputs and lacks the successful Base64 and `--without-pip` integration. Its successful manual bootstrap/driver history and initial failure logs are not fully serialized. Preserve that limitation. The new notebook has 14 executable cells; its clean-session claim requires actual execution and exported evidence as specified in [M5_CLEAN_SESSION_REPRODUCTION_GUIDE.md](M5_CLEAN_SESSION_REPRODUCTION_GUIDE.md).
+
+Local verification commands are recorded in `local_portability_validation_final.command.json` and `revised_bundle_verification_final.command.json`. Archive tampering, unsafe paths/links, immutable failures, missing metadata, ref mismatch and a failed native gate are covered. Local pip tests install only pip into disposable venvs; no local ML benchmark, official training or held-out scoring was performed. Original scientific source, split, model selection, thresholds, feature rules, bootstrap family and PENDING gate remain unchanged.

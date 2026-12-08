@@ -1,0 +1,14 @@
+{
+  "files": {
+    "LIME_CAPACITY_APPROVAL_PENDING.json": "78aff5b9526e323a6801121963e25f509a6799d49d098a502e8c0caa69814180",
+    "explanation_interfaces.py": "1ed9b9bb8f9ad0c0d13bc773211d0877aa2f8ccedfeebda84bcceb82c86e90e4",
+    "lime_gate.py": "8bec0f32a47324a9adb69bebb91de397681fa87f75ab3e410671e5bb482d5be3",
+    "lime_protocol.json": "9291707d082acf3060052f074a2e61f250da4855f982073653540666821a029f",
+    "lime_runner.py": "aa487e7ea4b010e14069cf2fef6513a6eb322deee40deb303fb48345a7b719ef",
+    "lime_verify.py": "4412620073c98bd124c673ae1c8d4ce3b800ba6cdcb20daddf01a5194ab4a17e",
+    "m0_transport.py": "5ddf89d9fbc4c36c4d494b963e1c2085dab516a3ae6695b876485c160d3b32d9",
+    "registry_contract.py": "40e9e338a42d4fd6ba679345c0ed22c23dabf03813d5039852aedee11ab3f333",
+    "verify_inputs.py": "8cfdca9169b0739b27f703062ba28da5dcf5878b5695e93290b280a807e33964"
+  },
+  "schema": "A5_V4_LIME_CAPACITY_SOURCE_1"
+}

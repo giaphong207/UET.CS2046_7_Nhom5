@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "counts": {
+    "tests": 295,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+}

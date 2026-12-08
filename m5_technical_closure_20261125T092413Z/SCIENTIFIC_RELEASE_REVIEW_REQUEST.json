@@ -1,0 +1,44 @@
+{
+  "schema": "M5_SCIENTIFIC_RELEASE_REVIEW_REQUEST_V1",
+  "status": "PENDING_UNSIGNED_REVIEW_PACKAGE",
+  "prepared_at_utc": "2026-11-25T09:51:16.508589+00:00",
+  "evidence_run_id": "m5_20261125T091211064585Z_6f36eed2d1a9",
+  "software_source_commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+  "software_source_tree": "e5517d9bba83479174f7921e6cc84044a4e6d43f",
+  "native_scientific_source_SHA256": "993961640a66d4eafc7d5c3a34d6ef72c81cc295426e99091e0d8d40e69fa7a1",
+  "source_archive_SHA256": "1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd",
+  "environment_lock_SHA256": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+  "dataset_SHA256": "19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0",
+  "split_archive_SHA256": "26f95eee418ae5510ce7e2f27369f02cf3385104dadb0b327715ef924c11bae3",
+  "export_SHA256": "e2614cbddcca9a3d4ff51fed5baa1e2acdbda9b77b3982a36ea6aa6b085040a7",
+  "inventory_SHA256": "ad795db39bcd9d9fb75992ca8cbd6ca09a87b947f42fcafeb706977c74a42973",
+  "native_preflight_status": "BLOCKED — PREFLIGHT INCOMPLETE",
+  "training_approval": {
+    "status": "PENDING",
+    "reviewer": null,
+    "date_utc": null,
+    "scope": null
+  },
+  "heldout_approval": {
+    "status": "PENDING",
+    "reviewer": null,
+    "date_utc": null,
+    "scope": null
+  },
+  "approved_execution_source_commit": null,
+  "approved_execution_source_tree": null,
+  "group_scope": "PENDING_EXPLICIT_REVIEW",
+  "capacity_approval": {
+    "status": "PENDING",
+    "reviewer": null
+  },
+  "reporting_limit_acknowledgment": {
+    "status": "PENDING",
+    "reviewer": null
+  },
+  "official_run_release_gate_current_status": "PENDING",
+  "source_gate_modified": false,
+  "authorizes_execution": false,
+  "official_commands_executed": false,
+  "READY_FOR_OFFICIAL_RELEASE_REVIEW": false
+}

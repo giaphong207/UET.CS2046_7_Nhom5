@@ -1,0 +1,2 @@
+PASS: actual input subject with temporary synthetic acceptance fixture, no registry load or held-out access; report: 35cbba20d9a7617d07703ab5ee07e96964dbdd6f644f3ead4430b19c3bea3ea7
+PASS: real subject without FINAL authorization denied

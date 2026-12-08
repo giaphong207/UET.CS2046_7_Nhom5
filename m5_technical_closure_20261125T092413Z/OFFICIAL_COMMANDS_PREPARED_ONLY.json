@@ -1,0 +1,43 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "run_id": "m5_20261125T091211064585Z_6f36eed2d1a9",
+  "a4_command": [
+    "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/venv_frozen.268dff42/bin/python",
+    "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/scripts/run_a4.py",
+    "--data",
+    "/kaggle/input/datasets/alexteboul/diabetes-health-indicators-dataset/diabetes_binary_health_indicators_BRFSS2015.csv",
+    "--output-dir",
+    "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/official/a4_v3_993961640a66",
+    "--trials",
+    "10",
+    "--cv",
+    "3",
+    "--shared-split-indices",
+    "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5/shared_splits/shared_split_indices.npz",
+    "--shared-split-manifest",
+    "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5/shared_splits/shared_split_manifest.json"
+  ],
+  "a5_command": [
+    "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/venv_frozen.268dff42/bin/python",
+    "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/scripts/run_a5.py",
+    "--data",
+    "/kaggle/input/datasets/alexteboul/diabetes-health-indicators-dataset/diabetes_binary_health_indicators_BRFSS2015.csv",
+    "--a4-dir",
+    "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/official/a4_v3_993961640a66",
+    "--output-dir",
+    "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/official/a5_v3_993961640a66",
+    "--bootstraps",
+    "1000",
+    "--shap",
+    "--lime",
+    "--shap-samples",
+    "500",
+    "--shap-background-samples",
+    "100"
+  ],
+  "scientific_release_status": "PENDING",
+  "current_source_gate_allows_execution": false,
+  "official_execution_authorized": false,
+  "official_commands_executed": false,
+  "future_approved_source_requires_new_identity_and_plan": true
+}

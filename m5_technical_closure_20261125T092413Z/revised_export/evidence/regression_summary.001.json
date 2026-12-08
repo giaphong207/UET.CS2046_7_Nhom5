@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "counts": {
+    "tests": 295,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "actual_testcase_count": 295,
+  "command_elapsed_seconds": 84.54112951299999
+}

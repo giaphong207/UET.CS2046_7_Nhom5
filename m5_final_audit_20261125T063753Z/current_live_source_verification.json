@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-11-25T06:45:38.750428+00:00",
+  "command": [
+    "git",
+    "ls-remote",
+    "https://github.com/giaphong207/UET.CS2046_7_Nhom5.git",
+    "refs/heads/main",
+    "refs/heads/Hưng"
+  ],
+  "returncode": 128,
+  "stdout": "",
+  "stderr": "fatal: unable to access 'https://github.com/giaphong207/UET.CS2046_7_Nhom5.git/': Could not resolve host: github.com\n",
+  "refs": {},
+  "approved_commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+  "pinned_Hung_ref_match": false,
+  "read_only": true
+}

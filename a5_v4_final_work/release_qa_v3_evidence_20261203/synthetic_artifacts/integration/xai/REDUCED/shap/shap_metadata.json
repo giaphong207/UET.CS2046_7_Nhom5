@@ -1,0 +1,26 @@
+{
+  "additivity_atol": 1e-05,
+  "background_count": 8,
+  "batch_size": 20,
+  "chunk_size": 25,
+  "elapsed_seconds": 7.208447828000089,
+  "feature_names": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "HeartDiseaseorAttack",
+    "HvyAlcoholConsump",
+    "GenHlth",
+    "DiffWalk",
+    "Sex",
+    "Age"
+  ],
+  "global_count": 8,
+  "max_abs_additivity_residual": 1.1102230246251565e-16,
+  "max_evals": 21,
+  "max_rss_platform_units": 372056,
+  "model": "REDUCED",
+  "output": "positive-class probability",
+  "seed": 42
+}

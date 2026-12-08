@@ -1,0 +1,356 @@
+{
+  "status": "PASS",
+  "scope": "PREFLIGHT_ONLY",
+  "checks": [
+    {
+      "check": "exact_version:numpy",
+      "status": "PASS",
+      "details": "2.4.6"
+    },
+    {
+      "check": "exact_version:pandas",
+      "status": "PASS",
+      "details": "2.3.3"
+    },
+    {
+      "check": "exact_version:scikit-learn",
+      "status": "PASS",
+      "details": "1.9.1"
+    },
+    {
+      "check": "exact_version:xgboost",
+      "status": "PASS",
+      "details": "3.2.0"
+    },
+    {
+      "check": "exact_version:scipy",
+      "status": "PASS",
+      "details": "1.17.1"
+    },
+    {
+      "check": "exact_version:matplotlib",
+      "status": "PASS",
+      "details": "3.11.2"
+    },
+    {
+      "check": "exact_version:joblib",
+      "status": "PASS",
+      "details": "1.6.0"
+    },
+    {
+      "check": "exact_version:PyYAML",
+      "status": "PASS",
+      "details": "6.0.3"
+    },
+    {
+      "check": "exact_version:nbformat",
+      "status": "PASS",
+      "details": "5.11.1"
+    },
+    {
+      "check": "exact_version:pytest",
+      "status": "PASS",
+      "details": "9.2.0"
+    },
+    {
+      "check": "import:numpy",
+      "status": "PASS",
+      "details": {
+        "version": "2.4.6",
+        "module_file": "/kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/lib/python3.13/site-packages/numpy/__init__.py"
+      }
+    },
+    {
+      "check": "import:pandas",
+      "status": "PASS",
+      "details": {
+        "version": "2.3.3",
+        "module_file": "/kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/lib/python3.13/site-packages/pandas/__init__.py"
+      }
+    },
+    {
+      "check": "import:scikit-learn",
+      "status": "PASS",
+      "details": {
+        "version": "1.9.1",
+        "module_file": "/kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/lib/python3.13/site-packages/sklearn/__init__.py"
+      }
+    },
+    {
+      "check": "import:xgboost",
+      "status": "PASS",
+      "details": {
+        "version": "3.2.0",
+        "module_file": "/kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/lib/python3.13/site-packages/xgboost/__init__.py"
+      }
+    },
+    {
+      "check": "import:scipy",
+      "status": "PASS",
+      "details": {
+        "version": "1.17.1",
+        "module_file": "/kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/lib/python3.13/site-packages/scipy/__init__.py"
+      }
+    },
+    {
+      "check": "import:matplotlib",
+      "status": "PASS",
+      "details": {
+        "version": "3.11.2",
+        "module_file": "/kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/lib/python3.13/site-packages/matplotlib/__init__.py"
+      }
+    },
+    {
+      "check": "import:joblib",
+      "status": "PASS",
+      "details": {
+        "version": "1.6.0",
+        "module_file": "/kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/lib/python3.13/site-packages/joblib/__init__.py"
+      }
+    },
+    {
+      "check": "import:PyYAML",
+      "status": "PASS",
+      "details": {
+        "version": "6.0.3",
+        "module_file": "/kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/lib/python3.13/site-packages/yaml/__init__.py"
+      }
+    },
+    {
+      "check": "import:nbformat",
+      "status": "PASS",
+      "details": {
+        "version": "5.11.1",
+        "module_file": "/kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/lib/python3.13/site-packages/nbformat/__init__.py"
+      }
+    },
+    {
+      "check": "import:pytest",
+      "status": "PASS",
+      "details": {
+        "version": "9.2.0",
+        "module_file": "/kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/lib/python3.13/site-packages/pytest/__init__.py"
+      }
+    },
+    {
+      "check": "import:shap",
+      "status": "PASS",
+      "details": {
+        "version": "0.54.1",
+        "module_file": "/kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/lib/python3.13/site-packages/shap/__init__.py"
+      }
+    },
+    {
+      "check": "import:lime",
+      "status": "PASS",
+      "details": {
+        "version": "0.2.0.1",
+        "module_file": "/kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/lib/python3.13/site-packages/lime/lime_tabular.py"
+      }
+    },
+    {
+      "check": "merged_requirement:numpy",
+      "status": "PASS",
+      "details": "2.4.6"
+    },
+    {
+      "check": "merged_requirement:pandas",
+      "status": "PASS",
+      "details": "2.3.3"
+    },
+    {
+      "check": "merged_requirement:scikit-learn",
+      "status": "PASS",
+      "details": "1.9.1"
+    },
+    {
+      "check": "merged_requirement:scipy",
+      "status": "PASS",
+      "details": "1.17.1"
+    },
+    {
+      "check": "merged_requirement:xgboost",
+      "status": "PASS",
+      "details": "3.2.0"
+    },
+    {
+      "check": "merged_requirement:matplotlib",
+      "status": "PASS",
+      "details": "3.11.2"
+    },
+    {
+      "check": "merged_requirement:joblib",
+      "status": "PASS",
+      "details": "1.6.0"
+    },
+    {
+      "check": "merged_requirement:PyYAML",
+      "status": "PASS",
+      "details": "6.0.3"
+    },
+    {
+      "check": "merged_requirement:nbformat",
+      "status": "PASS",
+      "details": "5.11.1"
+    },
+    {
+      "check": "merged_requirement:pytest",
+      "status": "PASS",
+      "details": "9.2.0"
+    },
+    {
+      "check": "merged_requirement:shap",
+      "status": "PASS",
+      "details": "0.54.1"
+    },
+    {
+      "check": "merged_requirement:lime",
+      "status": "PASS",
+      "details": "0.2.0.1"
+    },
+    {
+      "check": "merged_python_requirement",
+      "status": "PASS",
+      "details": {
+        "installed": "3.13.18",
+        "required": ">=3.11"
+      }
+    },
+    {
+      "check": "target_platform",
+      "status": "PASS",
+      "details": {
+        "requested": "kaggle",
+        "system": "Linux",
+        "architecture": "x86_64"
+      }
+    },
+    {
+      "check": "pip_check",
+      "status": "PASS",
+      "details": {
+        "returncode": 0,
+        "stdout": "No broken requirements found.\n",
+        "stderr": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'\n"
+      }
+    }
+  ],
+  "versions": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "architecture": "x86_64",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.2.0",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "PyYAML": "6.0.3",
+    "nbformat": "5.11.1",
+    "pytest": "9.2.0",
+    "shap": "0.54.1",
+    "lime": "0.2.0.1",
+    "optuna": "not installed"
+  },
+  "all_distributions": {
+    "pip": "26.3",
+    "numpy": "2.4.6",
+    "narwhals": "2.29.0",
+    "scipy": "1.17.1",
+    "pytz": "2026.6",
+    "nvidia-nccl-cu12": "2.32.6",
+    "lazy-loader": "0.6",
+    "pandas": "2.3.3",
+    "tzdata": "2026.6",
+    "jsonschema-specifications": "2025.9.1",
+    "Pygments": "2.21.0",
+    "cycler": "0.12.1",
+    "iniconfig": "2.3.1",
+    "wheel": "0.48.0",
+    "fonttools": "4.68.0",
+    "uet-diabetes-research": "0.3.0",
+    "tifffile": "2026.11.16",
+    "attrs": "26.1.0",
+    "threadpoolctl": "3.8.0",
+    "shap": "0.54.1",
+    "pluggy": "1.7.0",
+    "PyYAML": "6.0.3",
+    "nbformat": "5.11.1",
+    "kiwisolver": "1.5.1",
+    "slicer": "0.0.8",
+    "pyparsing": "3.3.3",
+    "scikit-image": "0.26.0",
+    "referencing": "0.37.0",
+    "joblib": "1.6.0",
+    "pillow": "13.0.0",
+    "networkx": "3.7",
+    "tqdm": "4.70.1",
+    "ImageIO": "2.38.2",
+    "fastjsonschema": "2.22.3",
+    "platformdirs": "4.14.8",
+    "setuptools": "84.2.1",
+    "jupyter_core": "5.9.1",
+    "contourpy": "1.4.0",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "cloudpickle": "3.1.3",
+    "packaging": "26.3",
+    "pytest": "9.2.0",
+    "xgboost": "3.2.0",
+    "rpds-py": "2026.9.1",
+    "python-dateutil": "4.0.0",
+    "traitlets": "5.16.1",
+    "jsonschema": "4.26.0",
+    "lime": "0.2.0.1"
+  },
+  "python_executable": "/kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/bin/python",
+  "python_full_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "python_executable_sha256": "dc9c6efba6e3583b8a2570140928b5278d8d39858dfcfe3792ca39daba7e045f",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "cpu_count": 4,
+  "memory_info": "MemTotal:       32869296 kB\nMemFree:        20795848 kB\nMemAvailable:   31433492 kB\nBuffers:          951580 kB\nCached:          9683820 kB\nSwapCached:            0 kB\nActive:          1951724 kB\nInactive:        9267796 kB\nActive(anon):        864 kB\nInactive(anon):   584524 kB\nActive(file):    1950860 kB\nInactive(file):  8683272 kB\nUnevictable:           0 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:            875836 kB\nWriteback:             0 kB\nAnonPages:        584140 kB\nMapped:           425664 kB\nShmem:              1296 kB\nKReclaimable:     469608 kB\nSlab:             548124 kB\nSReclaimable:     469608 kB\nSUnreclaim:        78516 kB\nKernelStack:        6016 kB\nPageTables:         8176 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:    16434648 kB\nCommitted_AS:    3608240 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       14448 kB\nVmallocChunk:          0 kB\nPercpu:             2032 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nCmaTotal:              0 kB\nCmaFree:               0 kB\nUnaccepted:            0 kB\nBalloon:               0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:      115484 kB\nDirectMap2M:    11415552 kB\nDirectMap1G:    24117248 kB\n",
+  "disk_free_bytes": 17840623616,
+  "xgboost_build_info": {
+    "BUILTIN_PREFETCH_PRESENT": true,
+    "CUDA_VERSION": [
+      12,
+      9
+    ],
+    "DEBUG": false,
+    "GCC_VERSION": [
+      10,
+      3,
+      1
+    ],
+    "GLIBC_VERSION": [
+      2,
+      28
+    ],
+    "MM_PREFETCH_PRESENT": true,
+    "NCCL_VERSION": [
+      2,
+      29,
+      2
+    ],
+    "THRUST_VERSION": [
+      2,
+      8,
+      2
+    ],
+    "USE_CUDA": true,
+    "USE_DLOPEN_NCCL": true,
+    "USE_FEDERATED": true,
+    "USE_NCCL": true,
+    "USE_NVCOMP": false,
+    "USE_OPENMP": true,
+    "USE_RMM": false,
+    "libxgboost": "/kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/lib/python3.13/site-packages/xgboost/lib/libxgboost.so"
+  },
+  "sklearn_show_versions": "\nSystem:\n    python: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]\nexecutable: /kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/bin/python\n   machine: Linux-6.18.55+-x86_64-with-glibc2.39\n\nPython dependencies:\n      sklearn: 1.9.1\n          pip: 26.3\n   setuptools: 84.2.1\n        numpy: 2.4.6\n        scipy: 1.17.1\n       Cython: None\n       pandas: 2.3.3\n   matplotlib: 3.11.2\n       joblib: 1.6.0\nthreadpoolctl: 3.8.0\n     narwhals: 2.29.0\n\nBuilt with OpenMP: True\n\nthreadpoolctl info:\n       user_api: blas\n   internal_api: openblas\n    num_threads: 4\n         prefix: libscipy_openblas\n       filepath: /kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so\n        version: 0.3.31.188.0\nthreading_layer: pthreads\n   architecture: Haswell\n\n       user_api: openmp\n   internal_api: openmp\n    num_threads: 4\n         prefix: libgomp\n       filepath: /kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/lib/python3.13/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0\n        version: None\n\n       user_api: blas\n   internal_api: openblas\n    num_threads: 4\n         prefix: libscipy_openblas\n       filepath: /kaggle/working/m5_20261206T151904191668Z_4165fb65493b/venv_frozen.7b7c622e/lib/python3.13/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so\n        version: 0.3.30\nthreading_layer: pthreads\n   architecture: Haswell\n",
+  "core_constraints_sha256": "cf1ff1d711e8b5c46c5f43b9a5c66242617593440a53c697f4e921b3f4ed6bfb",
+  "official_a4_or_a5_executed": false,
+  "action": "environment",
+  "started_at_utc": "2026-12-06T15:21:12.938761+00:00",
+  "completed_at_utc": "2026-12-06T15:21:16.104057+00:00"
+}

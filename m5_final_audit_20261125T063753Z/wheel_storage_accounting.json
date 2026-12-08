@@ -1,0 +1,249 @@
+{
+  "measured_at_utc": "2026-11-25T08:04:30.376201+00:00",
+  "scope": "STATIC_WHEEL_STORAGE_ACCOUNTING",
+  "wheels": [
+    {
+      "filename": "attrs-26.1.0-py3-none-any.whl",
+      "compressed_wheel_bytes": 67548,
+      "uncompressed_members_bytes": 233691
+    },
+    {
+      "filename": "cloudpickle-3.1.3-py3-none-any.whl",
+      "compressed_wheel_bytes": 22399,
+      "uncompressed_members_bytes": 69492
+    },
+    {
+      "filename": "contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "compressed_wheel_bytes": 384707,
+      "uncompressed_members_bytes": 1128322
+    },
+    {
+      "filename": "cycler-0.12.1-py3-none-any.whl",
+      "compressed_wheel_bytes": 8321,
+      "uncompressed_members_bytes": 22614
+    },
+    {
+      "filename": "fastjsonschema-2.22.3-py3-none-any.whl",
+      "compressed_wheel_bytes": 28442,
+      "uncompressed_members_bytes": 97417
+    },
+    {
+      "filename": "fonttools-4.68.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "compressed_wheel_bytes": 5418193,
+      "uncompressed_members_bytes": 23002662
+    },
+    {
+      "filename": "imageio-2.38.2-py3-none-any.whl",
+      "compressed_wheel_bytes": 328689,
+      "uncompressed_members_bytes": 1206799
+    },
+    {
+      "filename": "iniconfig-2.3.1-py3-none-any.whl",
+      "compressed_wheel_bytes": 7552,
+      "uncompressed_members_bytes": 18341
+    },
+    {
+      "filename": "joblib-1.6.0-py3-none-any.whl",
+      "compressed_wheel_bytes": 306115,
+      "uncompressed_members_bytes": 921902
+    },
+    {
+      "filename": "jsonschema-4.26.0-py3-none-any.whl",
+      "compressed_wheel_bytes": 90630,
+      "uncompressed_members_bytes": 476081
+    },
+    {
+      "filename": "jsonschema_specifications-2025.9.1-py3-none-any.whl",
+      "compressed_wheel_bytes": 18437,
+      "uncompressed_members_bytes": 47261
+    },
+    {
+      "filename": "jupyter_core-5.9.1-py3-none-any.whl",
+      "compressed_wheel_bytes": 29032,
+      "uncompressed_members_bytes": 90396
+    },
+    {
+      "filename": "kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "compressed_wheel_bytes": 1477992,
+      "uncompressed_members_bytes": 5760330
+    },
+    {
+      "filename": "lazy_loader-0.6-py3-none-any.whl",
+      "compressed_wheel_bytes": 8791,
+      "uncompressed_members_bytes": 21263
+    },
+    {
+      "filename": "lime-0.2.0.1-py3-none-any.whl",
+      "compressed_wheel_bytes": 283913,
+      "uncompressed_members_bytes": 1401427
+    },
+    {
+      "filename": "matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "compressed_wheel_bytes": 9861060,
+      "uncompressed_members_bytes": 25017006
+    },
+    {
+      "filename": "narwhals-2.29.0-py3-none-any.whl",
+      "compressed_wheel_bytes": 501718,
+      "uncompressed_members_bytes": 2121026
+    },
+    {
+      "filename": "nbformat-5.11.1-py3-none-any.whl",
+      "compressed_wheel_bytes": 79849,
+      "uncompressed_members_bytes": 289779
+    },
+    {
+      "filename": "networkx-3.7-py3-none-any.whl",
+      "compressed_wheel_bytes": 2142205,
+      "uncompressed_members_bytes": 7298220
+    },
+    {
+      "filename": "numpy-2.4.6-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "compressed_wheel_bytes": 16633220,
+      "uncompressed_members_bytes": 56519676
+    },
+    {
+      "filename": "nvidia_nccl_cu12-2.32.6-py3-none-manylinux_2_27_x86_64.whl",
+      "compressed_wheel_bytes": 336541086,
+      "uncompressed_members_bytes": 436830810
+    },
+    {
+      "filename": "packaging-26.3-py3-none-any.whl",
+      "compressed_wheel_bytes": 129956,
+      "uncompressed_members_bytes": 499179
+    },
+    {
+      "filename": "pandas-2.3.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+      "compressed_wheel_bytes": 12306371,
+      "uncompressed_members_bytes": 43358049
+    },
+    {
+      "filename": "pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "compressed_wheel_bytes": 7142544,
+      "uncompressed_members_bytes": 20409373
+    },
+    {
+      "filename": "pip-26.3-py3-none-any.whl",
+      "compressed_wheel_bytes": 1950951,
+      "uncompressed_members_bytes": 6187545
+    },
+    {
+      "filename": "platformdirs-4.14.8-py3-none-any.whl",
+      "compressed_wheel_bytes": 94267,
+      "uncompressed_members_bytes": 685785
+    },
+    {
+      "filename": "pluggy-1.7.0-py3-none-any.whl",
+      "compressed_wheel_bytes": 27082,
+      "uncompressed_members_bytes": 82101
+    },
+    {
+      "filename": "pygments-2.21.0-py3-none-any.whl",
+      "compressed_wheel_bytes": 1250147,
+      "uncompressed_members_bytes": 4621166
+    },
+    {
+      "filename": "pyparsing-3.3.3-py3-none-any.whl",
+      "compressed_wheel_bytes": 126420,
+      "uncompressed_members_bytes": 489016
+    },
+    {
+      "filename": "pytest-9.2.0-py3-none-any.whl",
+      "compressed_wheel_bytes": 411776,
+      "uncompressed_members_bytes": 1448730
+    },
+    {
+      "filename": "python_dateutil-4.0.0-py3-none-any.whl",
+      "compressed_wheel_bytes": 92853,
+      "uncompressed_members_bytes": 324297
+    },
+    {
+      "filename": "pytz-2026.6-py2.py3-none-any.whl",
+      "compressed_wheel_bytes": 506321,
+      "uncompressed_members_bytes": 1002659
+    },
+    {
+      "filename": "pyyaml-6.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "compressed_wheel_bytes": 801626,
+      "uncompressed_members_bytes": 2877432
+    },
+    {
+      "filename": "referencing-0.37.0-py3-none-any.whl",
+      "compressed_wheel_bytes": 26766,
+      "uncompressed_members_bytes": 115368
+    },
+    {
+      "filename": "rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "compressed_wheel_bytes": 370794,
+      "uncompressed_members_bytes": 1069284
+    },
+    {
+      "filename": "scikit_image-0.26.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+      "compressed_wheel_bytes": 13660939,
+      "uncompressed_members_bytes": 29824410
+    },
+    {
+      "filename": "scikit_learn-1.9.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "compressed_wheel_bytes": 9121732,
+      "uncompressed_members_bytes": 31006153
+    },
+    {
+      "filename": "scipy-1.17.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "compressed_wheel_bytes": 35203952,
+      "uncompressed_members_bytes": 114205175
+    },
+    {
+      "filename": "setuptools-84.2.1-py3-none-any.whl",
+      "compressed_wheel_bytes": 876263,
+      "uncompressed_members_bytes": 3002768
+    },
+    {
+      "filename": "shap-0.54.1-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "compressed_wheel_bytes": 555883,
+      "uncompressed_members_bytes": 1925508
+    },
+    {
+      "filename": "slicer-0.0.8-py3-none-any.whl",
+      "compressed_wheel_bytes": 15251,
+      "uncompressed_members_bytes": 52803
+    },
+    {
+      "filename": "threadpoolctl-3.8.0-py3-none-any.whl",
+      "compressed_wheel_bytes": 32091,
+      "uncompressed_members_bytes": 113744
+    },
+    {
+      "filename": "tifffile-2026.11.16-py3-none-any.whl",
+      "compressed_wheel_bytes": 279737,
+      "uncompressed_members_bytes": 1268501
+    },
+    {
+      "filename": "tqdm-4.70.1-py3-none-any.whl",
+      "compressed_wheel_bytes": 80199,
+      "uncompressed_members_bytes": 233479
+    },
+    {
+      "filename": "traitlets-5.16.1-py3-none-any.whl",
+      "compressed_wheel_bytes": 86211,
+      "uncompressed_members_bytes": 319664
+    },
+    {
+      "filename": "tzdata-2026.6-py2.py3-none-any.whl",
+      "compressed_wheel_bytes": 348210,
+      "uncompressed_members_bytes": 582438
+    },
+    {
+      "filename": "wheel-0.48.0-py3-none-any.whl",
+      "compressed_wheel_bytes": 33320,
+      "uncompressed_members_bytes": 96976
+    },
+    {
+      "filename": "xgboost-3.2.0-py3-none-manylinux_2_28_x86_64.whl",
+      "compressed_wheel_bytes": 131748579,
+      "uncompressed_members_bytes": 237896535
+    }
+  ],
+  "compressed_total_bytes": 591520140,
+  "uncompressed_member_total_bytes": 1066272653,
+  "note": "File payload accounting is not measured venv disk usage or peak RSS; bytecode, links, editable metadata and transient pip files can change allocation."
+}

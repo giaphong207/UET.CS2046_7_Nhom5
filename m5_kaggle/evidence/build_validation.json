@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "scope": "M5_PREPARATION_BUILD_ONLY",
+  "candidate_commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+  "tracked_files": 62,
+  "source_archive_sha256": "1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd",
+  "source_manifest_sha256": "20f561f998d2374e2d01d1316244752ca357e635c4f27b843e7615d08e40ecae",
+  "archive_and_manifest_byte_identical_rebuild": true,
+  "notebook_regenerated_from_current_builder": true,
+  "official_a4_or_a5_executed": false
+}

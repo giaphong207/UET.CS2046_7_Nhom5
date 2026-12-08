@@ -1,0 +1,23 @@
+test_corrupt_log_is_preserved_and_blocks (test_attempt_register.AttemptRegister.test_corrupt_log_is_preserved_and_blocks) ... ok
+test_retry_requires_failure_evidence_and_authorization (test_attempt_register.AttemptRegister.test_retry_requires_failure_evidence_and_authorization) ... ok
+test_success_prevents_repeat (test_attempt_register.AttemptRegister.test_success_prevents_repeat) ... ok
+test_deterministic_case_ties_and_fidelity (test_candidate.ScientificTests.test_deterministic_case_ties_and_fidelity) ... ok
+test_eight_contrasts_shared_draws_and_identity (test_candidate.ScientificTests.test_eight_contrasts_shared_draws_and_identity) ... ok
+test_approval_and_runtime_fail_closed (test_candidate.TransportTests.test_approval_and_runtime_fail_closed) ... ok
+test_extract_verify_and_fail_closed (test_candidate.TransportTests.test_extract_verify_and_fail_closed) ... /Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/zipfile/__init__.py:1721: UserWarning: Duplicate name: 'code.py'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+ok
+test_signed_synthetic_subject_and_tampering (test_crypto_approval.ApprovalCrypto.test_signed_synthetic_subject_and_tampering) ... ok
+test_partial_output_rejected_and_retained (test_failure_preservation.FailurePreservation.test_partial_output_rejected_and_retained) ... ok
+test_synthetic_confusion_and_metrics (test_independent_metrics.IndependentMetrics.test_synthetic_confusion_and_metrics) ... ok
+test_duplicate_and_unsafe_inventory_rejected (test_independent_output_rejection.OutputRejection.test_duplicate_and_unsafe_inventory_rejected) ... ok
+test_tampered_inventoried_file_rejected (test_independent_output_rejection.OutputRejection.test_tampered_inventoried_file_rejected) ... ok
+test_dynamo_transaction_expresses_conditional_claim (test_production_boundaries.ProductionBoundary.test_dynamo_transaction_expresses_conditional_claim) ... ok
+test_invalid_kaggle_input (test_production_boundaries.ProductionBoundary.test_invalid_kaggle_input) ... ok
+test_loader_denies_before_registry_access (test_production_boundaries.ProductionBoundary.test_loader_denies_before_registry_access) ... ok
+test_partial_output_is_not_complete (test_production_boundaries.ProductionBoundary.test_partial_output_is_not_complete) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 37.560s
+
+OK

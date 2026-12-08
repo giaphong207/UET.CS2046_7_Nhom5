@@ -1,0 +1,216 @@
+{
+  "a4_run_id": "SYNTHETIC_M5_COMPATIBILITY",
+  "final_model_id": "toy_pipeline",
+  "random_seed": 42,
+  "num_samples_per_case": 1000,
+  "num_features": 10,
+  "feature_names": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "AnyHealthcare",
+    "NoDocbcCost",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Sex",
+    "Age",
+    "Education",
+    "Income"
+  ],
+  "categorical_feature_indices": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "discretize_continuous": true,
+  "output": "P(label=1), classification",
+  "background_scope": "full A4 training partition",
+  "background_rows": 96,
+  "background_source_indices_artifact": "lime_training_source_indices.npy",
+  "case_order": [
+    "TP",
+    "FP",
+    "FN"
+  ],
+  "cases": {
+    "TP": {
+      "test_position": 3,
+      "source_row_index": 99,
+      "local_weights": [
+        [
+          "Stroke=0",
+          -0.07510343536243867
+        ],
+        [
+          "6.00 < MentHlth <= 12.50",
+          0.041387850931855714
+        ],
+        [
+          "GenHlth=5",
+          0.03687566122929624
+        ],
+        [
+          "Age=2",
+          -0.010034267964905811
+        ],
+        [
+          "PhysHlth <= 9.00",
+          -0.009754550023928582
+        ],
+        [
+          "PhysActivity=1",
+          0.008507234783477154
+        ],
+        [
+          "HvyAlcoholConsump=1",
+          0.008161176010203918
+        ],
+        [
+          "BMI > 35.25",
+          -0.0034139970173529704
+        ],
+        [
+          "AnyHealthcare=0",
+          -0.002872629779357583
+        ],
+        [
+          "Income=8",
+          -0.0026388585703151176
+        ]
+      ],
+      "local_surrogate_score": 0.31911988385366175,
+      "local_prediction": [
+        0.5192934320608615
+      ],
+      "details": {}
+    },
+    "FP": {
+      "test_position": 7,
+      "source_row_index": 103,
+      "local_weights": [
+        [
+          "Stroke=0",
+          -0.08203410369654206
+        ],
+        [
+          "MentHlth <= 6.00",
+          0.054724822156262815
+        ],
+        [
+          "GenHlth=1",
+          -0.0418253425960139
+        ],
+        [
+          "Age=11",
+          0.02296221738302968
+        ],
+        [
+          "PhysActivity=0",
+          -0.012775043870499376
+        ],
+        [
+          "9.00 < PhysHlth <= 14.00",
+          -0.012140989427573518
+        ],
+        [
+          "Sex=0",
+          -0.007398700726219584
+        ],
+        [
+          "Income=1",
+          0.0072602356767855515
+        ],
+        [
+          "HeartDiseaseorAttack=0",
+          -0.006785285888724779
+        ],
+        [
+          "HighChol=1",
+          -0.004178572002880935
+        ]
+      ],
+      "local_surrogate_score": 0.438918807748676,
+      "local_prediction": [
+        0.48368532560842986
+      ],
+      "details": {}
+    },
+    "FN": {
+      "test_position": 1,
+      "source_row_index": 97,
+      "local_weights": [
+        [
+          "Stroke=0",
+          -0.07554296492956543
+        ],
+        [
+          "GenHlth=5",
+          0.04422681517747699
+        ],
+        [
+          "6.00 < MentHlth <= 12.50",
+          0.032114024947450644
+        ],
+        [
+          "Age=6",
+          -0.015031654697019529
+        ],
+        [
+          "PhysActivity=0",
+          -0.011422499497910167
+        ],
+        [
+          "PhysHlth <= 9.00",
+          -0.008990910370334096
+        ],
+        [
+          "Sex=0",
+          0.005986283394903404
+        ],
+        [
+          "Income=7",
+          -0.004811520907525267
+        ],
+        [
+          "CholCheck=0",
+          -0.003753808197762219
+        ],
+        [
+          "HighChol=1",
+          0.0036195086432014153
+        ]
+      ],
+      "local_surrogate_score": 0.3193241688765349,
+      "local_prediction": [
+        0.5022971051479634
+      ],
+      "details": {}
+    }
+  },
+  "interpretation": "Local surrogate associations with predictions; not clinical/causal effects"
+}

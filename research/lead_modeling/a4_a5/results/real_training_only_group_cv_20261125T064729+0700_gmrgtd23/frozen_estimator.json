@@ -1,0 +1,39 @@
+{
+  "analysis_scope": "TRAINING_ONLY_SENSITIVITY_ANALYSIS",
+  "protocol_frozen": {
+    "family": "FoldAwareXGB",
+    "parameters": {
+      "n_estimators": 160,
+      "max_depth": 4,
+      "learning_rate": 0.08,
+      "min_child_weight": 1,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "reg_lambda": 1.0,
+      "weight_mode": "none",
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  },
+  "effective": {
+    "sensitivity": {
+      "model": {
+        "type": "FoldAwareXGB",
+        "parameters": {
+          "colsample_bytree": 1.0,
+          "importance_type": "gain",
+          "learning_rate": 0.08,
+          "max_depth": 4,
+          "min_child_weight": 1,
+          "n_estimators": 160,
+          "n_jobs": 2,
+          "random_state": 42,
+          "reg_lambda": 1.0,
+          "subsample": 1.0,
+          "weight_mode": "none"
+        }
+      }
+    }
+  },
+  "fitted_preprocessing": "none; all original 21 numeric features preserved"
+}

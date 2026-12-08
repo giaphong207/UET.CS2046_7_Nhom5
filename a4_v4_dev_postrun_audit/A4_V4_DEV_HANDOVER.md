@@ -1,0 +1,12 @@
+# Handover and remaining blockers before unified FINAL
+
+Preserve the original result ZIP in Downloads and independently retain its expected SHA256 and the expected manifest SHA256. It was read, not modified. `independent_audit.py` reproduces this audit without model fitting or held-out scoring. It reads the canonical split's test **indices** only to test disjointness, never predicts or scores test rows. Preserve the separately supplied human authorization record under the team's access controls; the audit checks its hash and subject, but a JSON approver string does not verify identity or authority.
+
+Before unified FINAL:
+
+1. Obtain the actual run's provider execution log, saved version ID/URL if one exists, image/session identifiers and session quota evidence, or secure explicit team acceptance of their absence and alternative provenance. The user identifies this execution as Interactive; this is not independently attested by the supplied result ZIP. The prior Interactive M5 evidence is a different run.
+2. The reviewed Kaggle instructions call for Save & Run All. The authorization JSON approves the bound DEV subject and decisions but does not state that an Interactive run or missing provenance is accepted. Obtain a documented team decision specifically accepting this Interactive run and provenance or requiring a new committed run. This audit cannot choose on the team's behalf.
+3. Confirm the recorded human approver's authority and the explicit team decision for the 1e-12 REDUCED numerical tolerance and alternative provenance; `decisions_approved: true` is a broad machine-readable assertion and contains no separate decision transcript.
+4. Preserve same-run logs for the reported 295 V3 and 16 V4 test passes and link them to the run; available historical preflight and standalone test logs are not conclusively bound to this result session.
+5. Review this audit, validation choices and limitations. Arrange a verified, isolated compatible environment before any trusted model deserialization; review the V4 model-registry adapter and artifact-consumer contract, since the older V3 A5 is not a V4 registry consumer.
+6. Complete a separate human-approved held-out evaluation and the five prespecified paired bootstrap comparisons, with no held-out use before authorization. Release or promotion of unified FINAL requires its own authorization and appropriate review. This audit does not open any gate.

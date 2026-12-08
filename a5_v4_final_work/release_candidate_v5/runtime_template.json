@@ -1,0 +1,11 @@
+{
+  "status":"PENDING_NOT_DEPLOYABLE",
+  "m0_input":"/kaggle/input/datasets/<owner>/<m0>/A5_V4_M0_Kaggle_Input_Bundle.zip.base64.txt",
+  "data":"/kaggle/input/datasets/<owner>/<canonical>/diabetes_binary_health_indicators_BRFSS2015.csv",
+  "candidate_source":"/kaggle/input/datasets/<owner>/<source>/A5_V4_Candidate_v5_Source.zip.base64.txt",
+  "candidate_source_sha256":"REPLACE_AFTER_INDEPENDENT_REVIEW",
+  "release_notebook":"/kaggle/input/datasets/<owner>/<source>/<reviewed-production-notebook>.ipynb",
+  "reviewer_public_key":"/kaggle/input/datasets/<owner>/<approval>/reviewer-ed25519-public.pem",
+  "attempt_register_descriptor":{"table_name":"REVIEWED_TABLE_REQUIRED","region":"REVIEWED_REGION_REQUIRED","account_id":"REVIEWED_ACCOUNT_REQUIRED","namespace":"REVIEWED_NAMESPACE_REQUIRED"},
+  "note":"No production notebook or backend has been accepted. Do not deploy or execute FINAL."
+}

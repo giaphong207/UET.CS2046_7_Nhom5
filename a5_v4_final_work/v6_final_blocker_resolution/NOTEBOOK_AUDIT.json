@@ -1,0 +1,30 @@
+{
+  "status": "CODE_AND_DATASET_REFERENCES_PASS",
+  "frozen_notebook_sha256": "b99f92161993cedffec270b51758d8add18167d0a168d42ae453469496781680",
+  "downloaded_notebook_sha256": "d0a1d07f17a79c70980a4730ba8cd844f1f14c67a266aed5f0626dacbb3bc4df",
+  "metadata_sha256": "3da1b8a8c12be641ff4487089dabbe12c1b271ee79df574f540ee78835c9be0e",
+  "code_cells": 8,
+  "cell_sha256": [
+    "6919b9ff1e3c868c345e1f8eef1d1818ece63ef22b4f174f988f287e79d4f059",
+    "ecad7aa028a6b34d441d5929b0c2a8c2b2500d2da5f6bbb52783517298d98dd9",
+    "d21124d0776a110b5b2a63c0eac62b5aefd9fea9a629c0da876da9fafff8a0ad",
+    "1a79a5afd0efbe1acd50f099c883600d4d8c3a07545584bc8126eb07ee3dfbfe",
+    "c864802fe0a9a6d6a48b594bffda8733a5517b2702c6fe02935a63441be007bf",
+    "11c21f3379344079c9f6b550cb40e70fe00da8834ff7b0e923d3339fab5f42fa",
+    "e2b4146cf03717cb63bfbaaa63b0f09670251de2025e0bc1b6a8a973478d293f",
+    "58d8ccf3d7a518da9bfd3aeb9fcf12c3fee3436f7140e354ba5e490a7a24b471"
+  ],
+  "dataset_sources": [
+    "humanormalife/a5-v4-v6-runtime",
+    "humanormalife/a5-v4-v6-source",
+    "alexteboul/diabetes-health-indicators-dataset",
+    "humanormalife/uet-diabetes-a5-v4-m0-byte-preserved",
+    "humanormalife/uet-diabetes-v3-m5-revised"
+  ],
+  "enable_internet": true,
+  "private": true,
+  "gpu": false,
+  "tpu": false,
+  "kernel_id": 149773300,
+  "provider_script_version": "NOT_ESTABLISHED_BY_THIS_DOWNLOAD"
+}

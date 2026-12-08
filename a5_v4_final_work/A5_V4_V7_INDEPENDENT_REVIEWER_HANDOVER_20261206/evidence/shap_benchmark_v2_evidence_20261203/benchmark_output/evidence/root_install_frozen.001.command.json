@@ -1,0 +1,25 @@
+{
+  "command": [
+    "/kaggle/working/m5_20261203T163948499955Z_f4ad7460e75c/venv_frozen.0925716f/bin/python",
+    "-I",
+    "-B",
+    "-m",
+    "pip",
+    "--isolated",
+    "install",
+    "--no-cache-dir",
+    "--no-index",
+    "--no-deps",
+    "--no-build-isolation",
+    "-e",
+    "/kaggle/working/m5_20261203T163948499955Z_f4ad7460e75c/UET.CS2046_7_Nhom5[dev,explain]"
+  ],
+  "returncode": 0,
+  "stdout": "Obtaining file:///kaggle/working/m5_20261203T163948499955Z_f4ad7460e75c/UET.CS2046_7_Nhom5\n  Checking if build backend supports build_editable: started\n  Checking if build backend supports build_editable: finished with status 'done'\n  Preparing editable metadata (pyproject.toml): started\n  Preparing editable metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: uet-diabetes-research\n  Building editable for uet-diabetes-research (pyproject.toml): started\n  Building editable for uet-diabetes-research (pyproject.toml): finished with status 'done'\n  Created wheel for uet-diabetes-research: filename=uet_diabetes_research-0.3.0-0.editable-py3-none-any.whl size=3495 sha256=dab143e432e3d0f04b1b7fb46fac6ee5a60825713d807c612ee839615a117aab\n  Stored in directory: /tmp/pip-ephem-wheel-cache-baoa2hcn/wheels/c3/89/db/0e0bcd02d3e3bcbf1033225baf8821c996696b317654b3a4a0\nSuccessfully built uet-diabetes-research\nInstalling collected packages: uet-diabetes-research\nSuccessfully installed uet-diabetes-research-0.3.0\n",
+  "stderr": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'\n",
+  "started_at_utc": "2026-12-03T16:48:10.024600+00:00",
+  "completed_at_utc": "2026-12-03T16:48:11.627145+00:00",
+  "elapsed_seconds": 1.602555886999994,
+  "working_directory": "/kaggle/working/m5_20261203T163948499955Z_f4ad7460e75c",
+  "evidence_path": "evidence/root_install_frozen.001.command.json"
+}

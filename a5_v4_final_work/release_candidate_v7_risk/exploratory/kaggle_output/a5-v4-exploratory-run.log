@@ -1,0 +1,119 @@
+[{"stream_name":"stderr","time":8.036665462,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.03672029,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":9.251638471,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.251672338,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.251679641,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.251687146,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.071506205,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.071564477,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.071571761,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.071577088,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.947243112,"data":"New immutable run directory: /kaggle/working/m5_20261206T151904191668Z_4165fb65493b\n"}
+,{"stream_name":"stdout","time":32.096676601,"data":"Verified complete root: 62 tracked files; wheelhouse: 48 distributions\n"}
+,{"stream_name":"stdout","time":32.29688918,"data":"create_venv_resolution PASS 0.163s\n"}
+,{"stream_name":"stdout","time":35.774054682,"data":"bootstrap_venv_resolution PASS 3.322s\n"}
+,{"stream_name":"stdout","time":35.77409621,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":35.774102008,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":35.774106884,"data":"\n"}
+,{"stream_name":"stdout","time":35.774111116,"data":"verify_pip_venv_resolution PASS 0.177s\n"}
+,{"stream_name":"stdout","time":35.774115246,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":35.77411992,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":35.774123802,"data":"\n"}
+,{"stream_name":"stdout","time":78.30190499,"data":"hashed_install_resolution PASS 42.313s\n"}
+,{"stream_name":"stdout","time":78.301948654,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":78.301957033,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":78.30196488,"data":"\n"}
+,{"stream_name":"stdout","time":79.879987008,"data":"root_install_resolution PASS 1.579s\n"}
+,{"stream_name":"stdout","time":79.880028845,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":79.880037568,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":79.880048223,"data":"\n"}
+,{"stream_name":"stdout","time":80.249770182,"data":"package_list_resolution PASS 0.369s\n"}
+,{"stream_name":"stdout","time":80.24999903,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":80.251237027,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":80.251281474,"data":"\n"}
+,{"stream_name":"stdout","time":80.709233852,"data":"pip_check_resolution PASS 0.459s\n"}
+,{"stream_name":"stdout","time":80.709269472,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":80.709275887,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":80.709281302,"data":"\n"}
+,{"stream_name":"stdout","time":81.519996007,"data":"pip_inspect_resolution PASS 0.796s\n"}
+,{"stream_name":"stdout","time":81.520068575,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":81.520072762,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":81.520075694,"data":"\n"}
+,{"stream_name":"stdout","time":81.775256204,"data":"pip_freeze_resolution PASS 0.443s\n"}
+,{"stream_name":"stdout","time":81.77528976400001,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":81.775294913,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":81.775298902,"data":"\n"}
+,{"stream_name":"stdout","time":81.97523117,"data":"create_venv_frozen PASS 0.156s\n"}
+,{"stream_name":"stdout","time":85.474173989,"data":"bootstrap_venv_frozen PASS 3.328s\n"}
+,{"stream_name":"stdout","time":85.474216691,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":85.474222924,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":85.474228172,"data":"\n"}
+,{"stream_name":"stdout","time":85.474241674,"data":"verify_pip_venv_frozen PASS 0.191s\n"}
+,{"stream_name":"stdout","time":85.474245667,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":85.474249876,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":85.474253635,"data":"\n"}
+,{"stream_name":"stdout","time":129.32745725,"data":"hashed_install_frozen PASS 43.659s\n"}
+,{"stream_name":"stdout","time":129.327493209,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":129.327500203,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":129.327505625,"data":"\n"}
+,{"stream_name":"stdout","time":132.460698369,"data":"root_install_frozen PASS 3.134s\n"}
+,{"stream_name":"stdout","time":132.460745697,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":132.46075328,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":132.460759171,"data":"\n"}
+,{"stream_name":"stdout","time":132.829614346,"data":"package_list_frozen PASS 0.368s\n"}
+,{"stream_name":"stdout","time":132.829652645,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":132.829660888,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":132.829666262,"data":"\n"}
+,{"stream_name":"stdout","time":133.275396733,"data":"pip_check_frozen PASS 0.445s\n"}
+,{"stream_name":"stdout","time":133.27544089,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":133.275448318,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":133.27545451700001,"data":"\n"}
+,{"stream_name":"stdout","time":134.013367371,"data":"pip_inspect_frozen PASS 0.724s\n"}
+,{"stream_name":"stdout","time":134.013447007,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":134.013454889,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":134.013460177,"data":"\n"}
+,{"stream_name":"stdout","time":134.24102994,"data":"pip_freeze_frozen PASS 0.416s\n"}
+,{"stream_name":"stdout","time":134.241059967,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":134.241065445,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":134.241069874,"data":"\n"}
+,{"stream_name":"stdout","time":138.531971945,"data":"imports_and_metadata PASS 4.073s\n"}
+,{"stream_name":"stdout","time":138.532011115,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":138.532016359,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":138.532020486,"data":"\n"}
+,{"stream_name":"stdout","time":140.423078827,"data":"native_source_verification PASS 1.888s\n"}
+,{"stream_name":"stdout","time":140.423115283,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":140.423130307,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":140.423134612,"data":"\n"}
+,{"stream_name":"stdout","time":144.190841802,"data":"native_environment_verification PASS 3.769s\n"}
+,{"stream_name":"stdout","time":144.190899272,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":144.190908346,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":144.190912869,"data":"\n"}
+,{"stream_name":"stdout","time":146.047330991,"data":"native_gate_verification PASS 1.920s\n"}
+,{"stream_name":"stdout","time":146.047369579,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":146.047375888,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":146.047380662,"data":"\n"}
+,{"stream_name":"stdout","time":146.047384539,"data":"source_compileall PASS 0.134s\n"}
+,{"stream_name":"stdout","time":146.047388539,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":146.047392956,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":146.047396873,"data":"\n"}
+,{"stream_name":"stdout","time":146.715161399,"data":"verified source ZIP and extracted original manifest: 01fbe699c2bc4861f0bc5da02251635b6601878567d3be6319ccddac9333f999\n"}
+,{"stream_name":"stdout","time":441.920176563,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":441.920216658,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":441.920221164,"data":"{\n"}
+,{"stream_name":"stdout","time":441.920224626,"data":"  \"status\": \"EXPLORATORY_NOT_INDEPENDENTLY_APPROVED\",\n"}
+,{"stream_name":"stdout","time":441.920228579,"data":"  \"verification\": {\n"}
+,{"stream_name":"stdout","time":441.920231969,"data":"    \"status\": \"EXPLORATORY_CONTENT_VERIFIED\",\n"}
+,{"stream_name":"stdout","time":441.920235637,"data":"    \"inventory_sha256\": \"94439914f61ff5ec57ba6f8903b2f2a2092abc5fc8ad46e99931f9fa3bd3b98e\"\n"}
+,{"stream_name":"stdout","time":441.920239277,"data":"  },\n"}
+,{"stream_name":"stdout","time":441.920242591,"data":"  \"export\": \"/kaggle/working/m5_20261206T151904191668Z_4165fb65493b/exploratory_attempt/exploratory_export.zip\"\n"}
+,{"stream_name":"stdout","time":441.920253678,"data":"}\n"}
+,{"stream_name":"stdout","time":441.920256463,"data":"\n"}
+,{"stream_name":"stderr","time":445.450630791,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":445.450668779,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":445.659821492,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":445.659854793,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":446.614094623,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":446.721357324,"data":"[NbConvertApp] Writing 23384 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":450.11266055,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":450.828534916,"data":"[NbConvertApp] Writing 327920 bytes to __results__.html\n"}
+]

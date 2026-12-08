@@ -1,0 +1,70 @@
+{
+  "status": "PASS for byte-level and recorded-contract checks",
+  "archive_sha256": "a336e8c2760ab46b4beeae38b3a3beeb326190fa8aa42f02035b0e6202bc596d",
+  "manifest_sha256": "9d38e3564886013479bc2ba6cf5578a564b95af3485ec5325f91ccaf72ab19c4",
+  "members": {
+    "README.md": "d40662f85d45f4f634909720b226b8d7b8a39fdff5d923c39a6a0160d1c67261",
+    "artifact_inventory.json": "45d25d3502a7127081d01da7ae5aea6b6093f10d661fedd227d8b0a0f5664492",
+    "cv_fold_indices.npz": "43374e63480b5d96c50bfec19d71285605952031c467e3ee4ce133b65076a388",
+    "cv_results.csv": "70f24e3123f1c3eaacf414a3fabc097aeb3e7bdaed55095e44133f47dcc81840",
+    "dataset_audit.json": "433a9eb2fa803a07bf1dfa00a74b9576f0af9365660fb17e96065e3ccbf5418b",
+    "environment.json": "cd40701e227cdadf699c118dcaf712a494120233080533e10dd49bf23f5bf2e5",
+    "execution.log": "9c8d2857e4b42a50edde1041eb5bedc73e82cc566d97d80afca6271ef893d925",
+    "feature_rankings.json": "b1f065c1cb6fbea873b37069ddcfaac8504b18b10dabac66daf2301253b1a3b6",
+    "feature_selection_cv.csv": "876613820134c7eccb56269f175f2a77c565179464d765410dfe95675d79a426",
+    "feature_selection_folds.json": "dc1d981d6cdd67d8b2f2ad42f5765b6cfc377e260e8306cdfcdfc049f13c43f9",
+    "feature_sets.json": "01979eb244a1bc88ce65447296f17a6d923620d4de38bfab070a5ba802b15c38",
+    "fitted_models.joblib": "d6a3bcb5fad6b67cb57414aa37f4a290018fd3084359721bc044d1ba61bbe2eb",
+    "manifest.json": "9d38e3564886013479bc2ba6cf5578a564b95af3485ec5325f91ccaf72ab19c4",
+    "requirements-lock.txt": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+    "runtime_config.json": "c91e150771e860da8df9d62158c8a16d5cbd3d4114115f6bf40665c5c7afda11",
+    "selection.json": "724ac2840b904a499a71d13c6e761d9c4c1f9b1a2ffdda11bdc92a8674262679",
+    "selection_lock.json": "24e897514905fab09af9be29b81df355dce2397f15fafa807232a8ffeb95201d",
+    "split_indices.npz": "26f95eee418ae5510ce7e2f27369f02cf3385104dadb0b327715ef924c11bae3",
+    "threshold_search.json": "06b333ff78bd7c98b54193519a97ac2e1548675daed9bc0ee5efb94377526efa",
+    "validation_metrics.csv": "1a2be1c84d1bf36eed1e613be663d15301880bd886e699e3b71cd5f908b63731",
+    "validation_predictions.npz": "0bb82c5d2ce8fde6185011dfacb2441dde4159e79704a1569d34b1ec7a34878b",
+    "validation_reference_metrics.csv": "00cd5df349f8b0a1f491fd851e42795e83e3c8bff8c991294153ad50d4c085bd",
+    "versions.txt": "278d442231cd80f3962b9cd5edfc93f5e9a872dee55afcd605b27f63ea2ee09a"
+  },
+  "source_sha256": "2d60a11aa100ca2075227148675d1aff5de34e5e77e8a936e3208b96a605c067",
+  "authorization_sha256": "d9418da9548d2a82e1b15a3acc3676e8185552d8cef7e53ef3771e1cb7441b93",
+  "authorization_subject_exact_match": true,
+  "environment_lock_sha256": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+  "python": "3.13.18",
+  "xgboost": "3.2.0",
+  "train_count": 177576,
+  "validation_count": 38052,
+  "train_index_sha256": "5ea5ac1de34615247c9e124d4a2fddf258ead135cd24bbebcf590ecf515d1b80",
+  "validation_index_sha256": "56cb4605bdf7b9bf478978472c1f2328430094e5deeeeba7a2eb29a3df887431",
+  "cv_folds": [
+    {
+      "fold": 0,
+      "train_count": 118384,
+      "validation_count": 59192,
+      "train_sha256": "790ca2a190dd000b5dd06a1d146198d23ad5c69f8e2963743178db9700d0fa99",
+      "validation_sha256": "05a1d8d55170c4eba427afac237a2ccfe455f1247041f60353a6b01a18de322c"
+    },
+    {
+      "fold": 1,
+      "train_count": 118384,
+      "validation_count": 59192,
+      "train_sha256": "45e2424a18f72265ab0aa5e2780338ffd81d80448dac114f7f804bd8f55360ee",
+      "validation_sha256": "9c6505b87fab65e4bde6aeed193f2388c449ae34a106e062b711e3bb4c84b250"
+    },
+    {
+      "fold": 2,
+      "train_count": 118384,
+      "validation_count": 59192,
+      "train_sha256": "29d804771d323e911ab4700d68427a3966d1815d419c9993822e6814d3b79933",
+      "validation_sha256": "27ffa362b8925d33415a85484c58f590e8ea481f34861f01792e51ea862defd4"
+    }
+  ],
+  "configuration_count": 32,
+  "selected": {
+    "FINAL": "B3",
+    "REDUCED": "A3-10"
+  },
+  "held_out_check": "No saved held-out predictions or metrics observed; this does not independently prove absence outside archive. Test split indices only retained.",
+  "unavailable": "Execution-mode and same-run provider identity/quota records not present in result archive; no compatible isolated model deserialization performed."
+}

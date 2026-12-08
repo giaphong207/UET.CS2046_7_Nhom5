@@ -1,0 +1,12 @@
+{
+  "command": [
+    "git",
+    "ls-remote",
+    "https://github.com/giaphong207/UET.CS2046_7_Nhom5.git",
+    "refs/heads/main",
+    "refs/heads/H\u01b0ng"
+  ],
+  "returncode": 0,
+  "stdout": "614ff78e25af65502bb20b995b003dcca922b75c\trefs/heads/H\u01b0ng\n0e39f5c2fbdb007393597e9585ccb7a279ea35b0\trefs/heads/main\n",
+  "stderr": ""
+}

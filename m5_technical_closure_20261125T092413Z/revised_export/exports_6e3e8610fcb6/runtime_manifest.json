@@ -1,0 +1,233 @@
+{
+  "schema": "M5_PREFLIGHT_RUNTIME_V2",
+  "run_id": "m5_20261125T091211064585Z_6f36eed2d1a9",
+  "recorded_at_utc": "2026-11-25T09:15:56.228692+00:00",
+  "scope": "PREFLIGHT_ONLY",
+  "source_commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+  "source_tree": "e5517d9bba83479174f7921e6cc84044a4e6d43f",
+  "source_archive_sha256": "1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd",
+  "source_manifest_sha256": "20f561f998d2374e2d01d1316244752ca357e635c4f27b843e7615d08e40ecae",
+  "transport_manifest_sha256": "83be7208f2f45e8066d11eeb9880873d39c2b404a57dba0c229412932c87e6c1",
+  "hashed_lock_sha256": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+  "wheelhouse_manifest_sha256": "84fae0eca0d248f9ba27b48feea9aeaa25f6b7aad825441c5cb39842c340a25c",
+  "installed_distributions": {
+    "attrs": "26.1.0",
+    "cloudpickle": "3.1.3",
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fastjsonschema": "2.22.3",
+    "fonttools": "4.68.0",
+    "imageio": "2.38.2",
+    "iniconfig": "2.3.1",
+    "joblib": "1.6.0",
+    "jsonschema": "4.26.0",
+    "jsonschema-specifications": "2025.9.1",
+    "jupyter-core": "5.9.1",
+    "kiwisolver": "1.5.1",
+    "lazy-loader": "0.6",
+    "lime": "0.2.0.1",
+    "matplotlib": "3.11.2",
+    "narwhals": "2.29.0",
+    "nbformat": "5.11.1",
+    "networkx": "3.7",
+    "numpy": "2.4.6",
+    "nvidia-nccl-cu12": "2.32.6",
+    "packaging": "26.3",
+    "pandas": "2.3.3",
+    "pillow": "13.0.0",
+    "pip": "26.3",
+    "platformdirs": "4.14.8",
+    "pluggy": "1.7.0",
+    "pygments": "2.21.0",
+    "pyparsing": "3.3.3",
+    "pytest": "9.2.0",
+    "python-dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "pyyaml": "6.0.3",
+    "referencing": "0.37.0",
+    "rpds-py": "2026.9.1",
+    "scikit-image": "0.26.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1",
+    "setuptools": "84.2.1",
+    "shap": "0.54.1",
+    "slicer": "0.0.8",
+    "threadpoolctl": "3.8.0",
+    "tifffile": "2026.11.16",
+    "tqdm": "4.70.1",
+    "traitlets": "5.16.1",
+    "tzdata": "2026.6",
+    "uet-diabetes-research": "0.3.0",
+    "wheel": "0.48.0",
+    "xgboost": "3.2.0"
+  },
+  "python_version": "3.13.18",
+  "python_full_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "base_python_launcher": "/usr/bin/python3",
+  "frozen_python_launcher": "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/venv_frozen.268dff42/bin/python",
+  "python_binary_sha256": "dc9c6efba6e3583b8a2570140928b5278d8d39858dfcfe3792ca39daba7e045f",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "kaggle_context": {
+    "notebook_version_url": null,
+    "session_identifier": null,
+    "image_identifier": null,
+    "session_time_limit_seconds": null,
+    "output_quota_bytes": null
+  },
+  "resource_evidence_path": "evidence/M5_CELL13_RESOURCE_EVIDENCE.001.json",
+  "native_artifact_paths": {
+    "source": "evidence/native_source.001.json",
+    "environment": "evidence/native_environment.001.json",
+    "gate": "evidence/native_gate.001.json",
+    "dataset": "evidence/native_dataset.001.json",
+    "compatibility": "evidence/native_compatibility.001.json",
+    "plan": "evidence/native_plan.001.json",
+    "source_final": "evidence/native_source_final.001.json"
+  },
+  "command_evidence_paths": {
+    "live_origin_lookup": [
+      "evidence/live_origin_lookup.001.command.json"
+    ],
+    "create_venv_resolution": [
+      "evidence/create_venv_resolution.001.command.json"
+    ],
+    "bootstrap_venv_resolution": [
+      "evidence/bootstrap_venv_resolution.001.command.json"
+    ],
+    "verify_pip_venv_resolution": [
+      "evidence/verify_pip_venv_resolution.001.command.json"
+    ],
+    "hashed_install_resolution": [
+      "evidence/hashed_install_resolution.001.command.json"
+    ],
+    "root_install_resolution": [
+      "evidence/root_install_resolution.001.command.json"
+    ],
+    "package_list_resolution": [
+      "evidence/package_list_resolution.001.command.json"
+    ],
+    "pip_check_resolution": [
+      "evidence/pip_check_resolution.001.command.json"
+    ],
+    "pip_inspect_resolution": [
+      "evidence/pip_inspect_resolution.001.command.json"
+    ],
+    "pip_freeze_resolution": [
+      "evidence/pip_freeze_resolution.001.command.json"
+    ],
+    "create_venv_frozen": [
+      "evidence/create_venv_frozen.001.command.json"
+    ],
+    "bootstrap_venv_frozen": [
+      "evidence/bootstrap_venv_frozen.001.command.json"
+    ],
+    "verify_pip_venv_frozen": [
+      "evidence/verify_pip_venv_frozen.001.command.json"
+    ],
+    "hashed_install_frozen": [
+      "evidence/hashed_install_frozen.001.command.json"
+    ],
+    "root_install_frozen": [
+      "evidence/root_install_frozen.001.command.json"
+    ],
+    "package_list_frozen": [
+      "evidence/package_list_frozen.001.command.json"
+    ],
+    "pip_check_frozen": [
+      "evidence/pip_check_frozen.001.command.json"
+    ],
+    "pip_inspect_frozen": [
+      "evidence/pip_inspect_frozen.001.command.json"
+    ],
+    "pip_freeze_frozen": [
+      "evidence/pip_freeze_frozen.001.command.json"
+    ],
+    "imports_and_metadata": [
+      "evidence/imports_and_metadata.001.command.json"
+    ],
+    "native_source_verification": [
+      "evidence/native_source_verification.001.command.json"
+    ],
+    "native_environment_verification": [
+      "evidence/native_environment_verification.001.command.json"
+    ],
+    "native_gate_verification": [
+      "evidence/native_gate_verification.001.command.json"
+    ],
+    "source_compileall": [
+      "evidence/source_compileall.001.command.json"
+    ],
+    "native_dataset_verification": [
+      "evidence/native_dataset_verification.001.command.json"
+    ],
+    "canonical_shared_split_cli": [
+      "evidence/canonical_shared_split_cli.001.command.json"
+    ],
+    "native_compatibility_verification": [
+      "evidence/native_compatibility_verification.001.command.json"
+    ],
+    "v3_regression": [
+      "evidence/v3_regression.001.command.json"
+    ],
+    "native_plan_verification": [
+      "evidence/native_plan_verification.001.command.json"
+    ],
+    "base_startup_diagnostic": [
+      "evidence/base_startup_diagnostic.001.command.json"
+    ],
+    "base_isolated_startup_diagnostic": [
+      "evidence/base_isolated_startup_diagnostic.001.command.json"
+    ],
+    "frozen_isolated_startup_diagnostic": [
+      "evidence/frozen_isolated_startup_diagnostic.001.command.json"
+    ],
+    "native_source_final_verification": [
+      "evidence/native_source_final_verification.001.command.json"
+    ],
+    "final_package_inventory": [
+      "evidence/final_package_inventory.001.command.json"
+    ]
+  },
+  "scientific_release_decision": {
+    "status": "PENDING",
+    "reason": "No authorization for official full-dataset A4 training or held-out scoring; primary selector implementation is ready subject to synthetic validation"
+  },
+  "official_commands": {
+    "a4": [
+      "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/venv_frozen.268dff42/bin/python",
+      "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/scripts/run_a4.py",
+      "--data",
+      "/kaggle/input/datasets/alexteboul/diabetes-health-indicators-dataset/diabetes_binary_health_indicators_BRFSS2015.csv",
+      "--output-dir",
+      "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/official/a4_v3_993961640a66",
+      "--trials",
+      "10",
+      "--cv",
+      "3",
+      "--shared-split-indices",
+      "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5/shared_splits/shared_split_indices.npz",
+      "--shared-split-manifest",
+      "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5/shared_splits/shared_split_manifest.json"
+    ],
+    "a5": [
+      "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/venv_frozen.268dff42/bin/python",
+      "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/UET.CS2046_7_Nhom5/research/lead_modeling/a4_a5/scripts/run_a5.py",
+      "--data",
+      "/kaggle/input/datasets/alexteboul/diabetes-health-indicators-dataset/diabetes_binary_health_indicators_BRFSS2015.csv",
+      "--a4-dir",
+      "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/official/a4_v3_993961640a66",
+      "--output-dir",
+      "/kaggle/working/m5_20261125T091211064585Z_6f36eed2d1a9/official/a5_v3_993961640a66",
+      "--bootstraps",
+      "1000",
+      "--shap",
+      "--lime",
+      "--shap-samples",
+      "500",
+      "--shap-background-samples",
+      "100"
+    ]
+  },
+  "official_commands_executed": false,
+  "official_execution_authorized": false
+}

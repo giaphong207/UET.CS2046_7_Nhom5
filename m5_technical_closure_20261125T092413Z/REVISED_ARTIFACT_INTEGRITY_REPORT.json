@@ -1,0 +1,324 @@
+{
+  "schema": "M5_REVISED_EXPORT_INDEPENDENT_BYTE_AUDIT_V1",
+  "status": "PASS",
+  "scope": "BYTE_SOURCE_TRANSPORT_INTEGRITY_ONLY; NO_RELEASE_AUTHORIZATION",
+  "verified_at_utc": "2026-11-25T09:27:36.473465+00:00",
+  "run_id": "m5_20261125T091211064585Z_6f36eed2d1a9",
+  "archive_path": "/Users/humanormal/Downloads/M5_Revised/m5_20261125T091211064585Z_6f36eed2d1a9_preflight_export.zip",
+  "archive_bytes": 600845168,
+  "archive_SHA256": "e2614cbddcca9a3d4ff51fed5baa1e2acdbda9b77b3982a36ea6aa6b085040a7",
+  "inventory_SHA256": "ad795db39bcd9d9fb75992ca8cbd6ca09a87b947f42fcafeb706977c74a42973",
+  "ZIP_members": 138,
+  "indexed_artifacts": 137,
+  "uncompressed_bytes": 600819480,
+  "checks": [
+    {
+      "check": "receipt_copy_unchanged:M5_KAGGLE_READINESS.json",
+      "status": "PASS",
+      "details": "ba015df255a6145661f7ef28916083b376fa0498e09a1a79c3aff641b475d70c"
+    },
+    {
+      "check": "receipt_copy_unchanged:artifact_inventory.json",
+      "status": "PASS",
+      "details": "ad795db39bcd9d9fb75992ca8cbd6ca09a87b947f42fcafeb706977c74a42973"
+    },
+    {
+      "check": "receipt_copy_unchanged:export_checksum.json",
+      "status": "PASS",
+      "details": "10687fd18bb2c8a9fcdfaef33eb29bcce0abcad202b35d5411864924dd6c7419"
+    },
+    {
+      "check": "expected_archive_and_run",
+      "status": "PASS",
+      "details": "m5_20261125T091211064585Z_6f36eed2d1a9"
+    },
+    {
+      "check": "archive_size",
+      "status": "PASS",
+      "details": 600845168
+    },
+    {
+      "check": "archive_external_SHA256",
+      "status": "PASS",
+      "details": "e2614cbddcca9a3d4ff51fed5baa1e2acdbda9b77b3982a36ea6aa6b085040a7"
+    },
+    {
+      "check": "inventory_external_SHA256",
+      "status": "PASS",
+      "details": "ad795db39bcd9d9fb75992ca8cbd6ca09a87b947f42fcafeb706977c74a42973"
+    },
+    {
+      "check": "readiness_export_agrees_with_receipt",
+      "status": "PASS",
+      "details": {
+        "archive": "m5_20261125T091211064585Z_6f36eed2d1a9_preflight_export.zip",
+        "sha256": "e2614cbddcca9a3d4ff51fed5baa1e2acdbda9b77b3982a36ea6aa6b085040a7",
+        "bytes": 600845168,
+        "artifact_inventory_sha256": "ad795db39bcd9d9fb75992ca8cbd6ca09a87b947f42fcafeb706977c74a42973",
+        "members": 138
+      }
+    },
+    {
+      "check": "single_embedded_inventory",
+      "status": "PASS",
+      "details": [
+        "exports_6e3e8610fcb6/artifact_inventory.json"
+      ]
+    },
+    {
+      "check": "bounded_exact_ZIP_membership",
+      "status": "PASS",
+      "details": {
+        "members": 138,
+        "uncompressed_bytes": 600819480
+      }
+    },
+    {
+      "check": "regular_unencrypted_ZIP_members",
+      "status": "PASS",
+      "details": "No links, devices, encrypted entries or unindexed directories"
+    },
+    {
+      "check": "safe_extraction_space",
+      "status": "PASS",
+      "details": {
+        "needed_uncompressed_bytes": 600819480
+      }
+    },
+    {
+      "check": "all_members_SHA256_and_CRC",
+      "status": "PASS",
+      "details": {
+        "indexed_artifacts": 137,
+        "ZIP_members": 138
+      }
+    },
+    {
+      "check": "embedded_inventory_exact_copy",
+      "status": "PASS",
+      "details": "ad795db39bcd9d9fb75992ca8cbd6ca09a87b947f42fcafeb706977c74a42973"
+    },
+    {
+      "check": "same_approved_source_snapshot",
+      "status": "PASS",
+      "details": {
+        "commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+        "tree": "e5517d9bba83479174f7921e6cc84044a4e6d43f",
+        "manifest_SHA256": "20f561f998d2374e2d01d1316244752ca357e635c4f27b843e7615d08e40ecae"
+      }
+    },
+    {
+      "check": "immutable_original_source_archive",
+      "status": "PASS",
+      "details": "1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd"
+    },
+    {
+      "check": "complete_62_source_files",
+      "status": "PASS",
+      "details": 62
+    },
+    {
+      "check": "exact_approved_Git_tree_bytes",
+      "status": "PASS",
+      "details": "e5517d9bba83479174f7921e6cc84044a4e6d43f"
+    },
+    {
+      "check": "exact_shipped_transport_manifest",
+      "status": "PASS",
+      "details": "83be7208f2f45e8066d11eeb9880873d39c2b404a57dba0c229412932c87e6c1"
+    },
+    {
+      "check": "all_preparation_helpers_match_shipped_hashes",
+      "status": "PASS",
+      "details": {
+        "m5_portable.py": "c9e2c5d7718b6f013f7fac8ff43ad9602310cac3ed9e2ca5d046104c48ca682a",
+        "build_m5_bundle.py": "a2dc233c03f8db96835fa23a9c0ef37e1107eb5402e60d85910c654e0301b4ed",
+        "verify_revised_bundle.py": "8b9c00ef65b3b988042a466e9d5da09e0906a55c1361a36175f8dcf83b8fce67",
+        "m5_native_preflight.py": "1f44bea5d57f9087ba34b5f9327b0e6b1ab3dfa131e972c4fb68bfec3974407a",
+        "source_snapshot_manifest.json": "20f561f998d2374e2d01d1316244752ca357e635c4f27b843e7615d08e40ecae",
+        "requirements-kaggle-core.constraints.txt": "cf1ff1d711e8b5c46c5f43b9a5c66242617593440a53c697f4e921b3f4ed6bfb",
+        "requirements-kaggle-tools.constraints.txt": "fff5ca4c41a1f0bd9704cd5feb41a87e45d659c5bf878eebb8c2fa27a54e2afe",
+        "requirements-kaggle.lock": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+        "requirements-resolved.txt": "fb10052d4741ed9804e92d210692b1a27b92ac35eefd56443216f09e47eb3567",
+        "wheelhouse_manifest.json": "84fae0eca0d248f9ba27b48feea9aeaa25f6b7aad825441c5cb39842c340a25c"
+      }
+    },
+    {
+      "check": "preparation_notebook_unchanged",
+      "status": "PASS",
+      "details": "26e5cdbaa35bc503b7adea046ce1b89d826963e84a55d636efecf13ae8082461"
+    },
+    {
+      "check": "exact_locked_dependency_files",
+      "status": "PASS",
+      "details": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d"
+    },
+    {
+      "check": "exact_wheelhouse_membership",
+      "status": "PASS",
+      "details": 48
+    },
+    {
+      "check": "all_wheel_bytes_exact",
+      "status": "PASS",
+      "details": {
+        "distributions": 48,
+        "wheel_bytes": 591520140
+      }
+    },
+    {
+      "check": "scientific_source_identity",
+      "status": "PASS",
+      "details": "993961640a66d4eafc7d5c3a34d6ef72c81cc295426e99091e0d8d40e69fa7a1"
+    }
+  ],
+  "extracted_file_SHA256": {
+    "SYNTHETIC_ONLY_compatibility_2a6cd2f7/SYNTHETIC_ONLY_LIME/lime_FN.html": "9db5c0409ae8abc5934ddff365f289f53584f1b938d269223157b03486900739",
+    "SYNTHETIC_ONLY_compatibility_2a6cd2f7/SYNTHETIC_ONLY_LIME/lime_FN.png": "3d7f08ee43298cc2441ab02ad4bf62f4ce9e4e5ded1019b98ec2a05fdb11d774",
+    "SYNTHETIC_ONLY_compatibility_2a6cd2f7/SYNTHETIC_ONLY_LIME/lime_FP.html": "24e2bbf4f9976aa1141ad2594ea8b1b144ce7310d1d1bb27dec858d68b719b35",
+    "SYNTHETIC_ONLY_compatibility_2a6cd2f7/SYNTHETIC_ONLY_LIME/lime_FP.png": "070338e286913671b501d3adbdd965cd81654e1e63b41d4542f9982b57022ba4",
+    "SYNTHETIC_ONLY_compatibility_2a6cd2f7/SYNTHETIC_ONLY_LIME/lime_TP.html": "f75a78294087fa7fa20e69bdf25941054875284f9ba78ff468d578176de6bb2b",
+    "SYNTHETIC_ONLY_compatibility_2a6cd2f7/SYNTHETIC_ONLY_LIME/lime_TP.png": "b52e65075d62c18cbb408e7f04576c1622e672b5c765b0b04c3308899fd6c7b9",
+    "SYNTHETIC_ONLY_compatibility_2a6cd2f7/SYNTHETIC_ONLY_LIME/lime_metadata.json": "5a5f0622e4e7c1bfffebad5875e58a2950855d78240997743a19c616012a0d3a",
+    "SYNTHETIC_ONLY_compatibility_2a6cd2f7/SYNTHETIC_ONLY_LIME/lime_training_source_indices.npy": "210ae4f4ce43141497c89980c375a9db19b173faf035d351723bae7491bdaa18",
+    "SYNTHETIC_ONLY_compatibility_2a6cd2f7/SYNTHETIC_ONLY_SHAP/shap_attributions.npz": "fd692350dd3d8a4ad598a8c2bf27736ad1d561aa0db27ba6de9b0678f751f543",
+    "SYNTHETIC_ONLY_compatibility_2a6cd2f7/SYNTHETIC_ONLY_SHAP/shap_bar_final.png": "d095dbd7cc4ee5bfe7fbf16ff7bbde7174110cc23787fe27f02bd6e39330a073",
+    "SYNTHETIC_ONLY_compatibility_2a6cd2f7/SYNTHETIC_ONLY_SHAP/shap_beeswarm_final.png": "b2a8113d63c09a20b1d5029e1daaf7ecd74fd3010c92d587eaea24ba118fee87",
+    "SYNTHETIC_ONLY_compatibility_2a6cd2f7/SYNTHETIC_ONLY_SHAP/shap_metadata.json": "6ff1a7eaff033c349441ccfe316b161f7d6572ba48cc4d1a412aae2e631cc73d",
+    "SYNTHETIC_ONLY_compatibility_2a6cd2f7/SYNTHETIC_ONLY_SHAP/shap_selected_source_rows.npz": "9c5381b2fb199b166cbb223e5d8ec9fbd74162935b97b7a94c8fa071f3ddc9e9",
+    "SYNTHETIC_ONLY_compatibility_2a6cd2f7/SYNTHETIC_ONLY_SHAP/shap_waterfall_final.png": "ad96a16221f7e75202cf6f85514c16337582b6f8447729d50aab2670c173477b",
+    "SYNTHETIC_ONLY_compatibility_2a6cd2f7/SYNTHETIC_ONLY_model.joblib": "d5b4c15f019bda8f3d081f6b76904ff70d6396cd2cfc6c7202f57c5b29a02494",
+    "environment/pip-freeze-frozen.txt": "bd9349974eabcd21bb11a219dc8c1eded05a1c86ab8e6133ce0fdf9e544202d8",
+    "environment/pip-freeze-resolution.txt": "bd9349974eabcd21bb11a219dc8c1eded05a1c86ab8e6133ce0fdf9e544202d8",
+    "environment/pip-inspect-frozen.json": "da7cf7bda47ec4b41fcc2868bbce015f5e0e54c97144a5942dd20263574ec6fd",
+    "environment/pip-inspect-resolution.json": "9a8bad856acc927df2fcf9ef2e1cd52f29c05fdbebac8e2fb6f422cdf80e8a85",
+    "environment/wheelhouse/attrs-26.1.0-py3-none-any.whl": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+    "environment/wheelhouse/cloudpickle-3.1.3-py3-none-any.whl": "1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb",
+    "environment/wheelhouse/contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "f1219a8898523cba821085f2da8a1b962cc696325763f09d7f93538ba43b2d70",
+    "environment/wheelhouse/cycler-0.12.1-py3-none-any.whl": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+    "environment/wheelhouse/fastjsonschema-2.22.3-py3-none-any.whl": "f670b443830b75aca3f00b75949efa20f4b2a80302ec7a21505c28dd54cffd43",
+    "environment/wheelhouse/fonttools-4.68.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "08851f7d2b983412f490b73a7c56f17cbda1d4d85d2ad3f857564bf15b5d9475",
+    "environment/wheelhouse/imageio-2.38.2-py3-none-any.whl": "d71174e7af8369a4f73525c5b1c0d2621eb2827ed3cfd7327560be02ac1b4084",
+    "environment/wheelhouse/iniconfig-2.3.1-py3-none-any.whl": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+    "environment/wheelhouse/joblib-1.6.0-py3-none-any.whl": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba",
+    "environment/wheelhouse/jsonschema-4.26.0-py3-none-any.whl": "d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce",
+    "environment/wheelhouse/jsonschema_specifications-2025.9.1-py3-none-any.whl": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe",
+    "environment/wheelhouse/jupyter_core-5.9.1-py3-none-any.whl": "ebf87fdc6073d142e114c72c9e29a9d7ca03fad818c5d300ce2adc1fb0743407",
+    "environment/wheelhouse/kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "74ad5c3dad54a4641b4c28cd15ded70899d04459c6c7aeacafea716be97cce6d",
+    "environment/wheelhouse/lazy_loader-0.6-py3-none-any.whl": "77253be3391b06124a0e16105bd663b6c54470af1a9ca8e1cf026f38d58ed056",
+    "environment/wheelhouse/lime-0.2.0.1-py3-none-any.whl": "2630d11ad829e593ec7b8fc0a896400b277bff516c910af0f8de8b0843b617b3",
+    "environment/wheelhouse/matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "1944895967f87c84c9b4bad29a707b31f5b36df4a3a2339ea1f8ea3ce5105539",
+    "environment/wheelhouse/narwhals-2.29.0-py3-none-any.whl": "1c69b3dc30240f6e848c5a673cafc86affa44184ecce721e25b7194663ad10dc",
+    "environment/wheelhouse/nbformat-5.11.1-py3-none-any.whl": "cc6698fa75f4fab8755ead786317815f13a6fee3b53311c0abb1a8b51d52f7ec",
+    "environment/wheelhouse/networkx-3.7-py3-none-any.whl": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0",
+    "environment/wheelhouse/numpy-2.4.6-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "a7830bab239b79cda9c08c2da014761cafb48da6150e1da17ac06283f43b6089",
+    "environment/wheelhouse/nvidia_nccl_cu12-2.32.6-py3-none-manylinux_2_27_x86_64.whl": "2a6e6d5ddfc08970eca872be3dfa2650b24fa10a2043974465a9cae9c64ed6d8",
+    "environment/wheelhouse/packaging-26.3-py3-none-any.whl": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+    "environment/wheelhouse/pandas-2.3.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": "318d77e0e42a628c04dc56bcef4b40de67918f7041c2b061af1da41dcff670ac",
+    "environment/wheelhouse/pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "5f56499c1a74d2b862beb0c33b8016f99d095858455df9d21583bbbc1c15b582",
+    "environment/wheelhouse/pip-26.3-py3-none-any.whl": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+    "environment/wheelhouse/platformdirs-4.14.8-py3-none-any.whl": "1e34af590de4d978631b751eb2202f2fee4497537a17c1720b12fcf57b331392",
+    "environment/wheelhouse/pluggy-1.7.0-py3-none-any.whl": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+    "environment/wheelhouse/pygments-2.21.0-py3-none-any.whl": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+    "environment/wheelhouse/pyparsing-3.3.3-py3-none-any.whl": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+    "environment/wheelhouse/pytest-9.2.0-py3-none-any.whl": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588",
+    "environment/wheelhouse/python_dateutil-4.0.0-py3-none-any.whl": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+    "environment/wheelhouse/pytz-2026.6-py2.py3-none-any.whl": "7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3",
+    "environment/wheelhouse/pyyaml-6.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": "0f29edc409a6392443abf94b9cf89ce99889a1dd5376d94316ae5145dfedd5d6",
+    "environment/wheelhouse/referencing-0.37.0-py3-none-any.whl": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231",
+    "environment/wheelhouse/rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "7868b85224291c6cb6759f9b5adb9745f486d226f62b16a614dd5a2a5ab2b35b",
+    "environment/wheelhouse/scikit_image-0.26.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": "b36ab5e778bf50af5ff386c3ac508027dc3aaeccf2161bdf96bde6848f44d21b",
+    "environment/wheelhouse/scikit_learn-1.9.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "55e79d6e9b0923f1a978179822bd43d7f5543f45e970a00fe861f43486380aba",
+    "environment/wheelhouse/scipy-1.17.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "581b2264fc0aa555f3f435a5944da7504ea3a065d7029ad60e7c3d1ae09c5464",
+    "environment/wheelhouse/setuptools-84.2.1-py3-none-any.whl": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+    "environment/wheelhouse/shap-0.54.1-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "21ebf8eb8f9d407105ced63a2c60dadce23e21be35e1e8c167554a1c780c6782",
+    "environment/wheelhouse/slicer-0.0.8-py3-none-any.whl": "6c206258543aecd010d497dc2eca9d2805860a0b3758673903456b7df7934dc3",
+    "environment/wheelhouse/threadpoolctl-3.8.0-py3-none-any.whl": "f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da",
+    "environment/wheelhouse/tifffile-2026.11.16-py3-none-any.whl": "d2103c2537f185868f0a880eceba590b316aa1981bd76d91028e5f2eb0e1a6e6",
+    "environment/wheelhouse/tqdm-4.70.1-py3-none-any.whl": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+    "environment/wheelhouse/traitlets-5.16.1-py3-none-any.whl": "f775618166caa0396c8e337099240f2bd3e5e917d203b2e6fbe21a58d3cb1f6b",
+    "environment/wheelhouse/tzdata-2026.6-py2.py3-none-any.whl": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+    "environment/wheelhouse/wheel-0.48.0-py3-none-any.whl": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab",
+    "environment/wheelhouse/xgboost-3.2.0-py3-none-manylinux_2_28_x86_64.whl": "99b4a6bbcb47212fec5cf5fbe12347215f073c08967431b0122cfbd1ee70312c",
+    "evidence/M5_CELL13_RESOURCE_EVIDENCE.001.json": "d918f78df974a1cfaa018f90d27bf5fa73194ef7df1d779389a467ae7387c2b6",
+    "evidence/base_isolated_startup_diagnostic.001.command.json": "4bd75c67b104ba4cb6bfd83cd482c9768429598b3232b8b980b804cc96689105",
+    "evidence/base_startup_diagnostic.001.command.json": "fd0d731b7c637d282539eb207747c024268fbdf24b421252106514fe3a0c4654",
+    "evidence/bootstrap_venv_frozen.001.command.json": "3812b4504b76e0b69cf889e4d574c289c6481ff7d6edfed660406420939b0675",
+    "evidence/bootstrap_venv_resolution.001.command.json": "91562783f7ec4ac9c41d2329c87e9290e639bf14fd2b765d3963a8a85ad2fce1",
+    "evidence/canonical_shared_split_cli.001.command.json": "8f7376de34bee4962a1453d97c5f007d4d9eb21ac96bfc9d053f806bf020c80b",
+    "evidence/create_venv_frozen.001.command.json": "3700b5ff14aaba11c7fa4ee334ac4789b224d9935fef928da2c477bac8d98844",
+    "evidence/create_venv_resolution.001.command.json": "037049642e551fe43ec4f789a3f8bc72a9d2f27d18caf1b1fdba31f9a2938ada",
+    "evidence/dataset_discovery.001.json": "2587536db124bb112c5f52dcd11e293469779abadb067578f6e00d411bbf9cda",
+    "evidence/dependency_import_diagnostic.json": "e39e1779c1f4ae3084ab95f352ec9db06a2ce6bae5331bd637f70d30762a14bc",
+    "evidence/environment_replay.json": "cce59acf783c6ca2919412ab40ade24807f4ff0b8c94cd425718a70d6becadf6",
+    "evidence/final_drift_verification.001.json": "6963f0f113a5be4a12628671c265fa6f98c0babe3e1568fec6868ae524f4ded7",
+    "evidence/final_package_inventory.001.command.json": "ba34acce3012997d532d3804fdb0694ec89475d4fc7c36cd235e403e96382903",
+    "evidence/frozen_isolated_startup_diagnostic.001.command.json": "3feb85ac567313d8dea7b04fdc0fce44f87c711500da2afdd62610f51da220da",
+    "evidence/hashed_install_frozen.001.command.json": "c7ab54091c3e2d8983249c0ccbb79c70cce4e50374b896e4216c295eb710da62",
+    "evidence/hashed_install_resolution.001.command.json": "685ecd378949020c101ce2c93844c63cd8f7caed16b1af74913f6c12f2e754fa",
+    "evidence/imports_and_metadata.001.command.json": "48a1bd74f31b30eb0a47773e539c683047fb7be8985dfd0bf30b2ca9dfbb664f",
+    "evidence/live_origin_lookup.001.command.json": "fbc3a507c731b10467fbcc4e0b31b09ca97a5e69810c7a6ff2c20a6a9e93a4ab",
+    "evidence/live_source.001.json": "a54be4a498f633b3496a6fe64a7721d7f7247d1b059c1eae2503cdbb9f25b108",
+    "evidence/native_compatibility.001.json": "e8f159eb16e3e4673f7317237078753bcb88cca9ea415c2881b60fe2bee8065c",
+    "evidence/native_compatibility_verification.001.command.json": "db872271650ea4a71f95f80002f5a4d9b9b0bd4927bac3d421a2b711ad1df466",
+    "evidence/native_dataset.001.json": "5f9bd77929437b47aa65dc809d3506030678e2d84721e5f0dfd44d5f640150bf",
+    "evidence/native_dataset_verification.001.command.json": "d2c8bfcbfe8da1c9a337e81d87b9b0071e2ca7a5deed78c0ed1aef4a5e0ce460",
+    "evidence/native_environment.001.json": "e7828c4ba8d43fa6f8f5f28a235e8463d45172d08033701c410fa154f938bef5",
+    "evidence/native_environment_verification.001.command.json": "6a9f9fb4e010b42226ffe708b2279f50d8d4904198b6eed709cd5c911ef617db",
+    "evidence/native_gate.001.json": "c16909b4561500531d524e92af5eb42f25a21c45347156a03a02f1a349a16d91",
+    "evidence/native_gate_verification.001.command.json": "e55f779ae56bb072814dfc8aa363ddadf7f238026c3ac202442bfb3ccca82c4b",
+    "evidence/native_plan.001.json": "ff555262d909b13426c886278448bc132e1fe270f5b0610423bc4adc23339a5a",
+    "evidence/native_plan_verification.001.command.json": "89f47c1229b52ba03c1142cd39a37823076357a3355bc24cfc0adb4ce2641eb3",
+    "evidence/native_source.001.json": "7063de7057c01e03301e29e40551b0a6a9492feec8819f5cc1ced4560a0906e0",
+    "evidence/native_source_final.001.json": "31631382c6027d6641af9aaa378cbc6a9b46439db755f5cf9311c43b83dc05ec",
+    "evidence/native_source_final_verification.001.command.json": "ae4743f7f93763510842ed8def5ed2c16d83cb4f7f0c210c0f4ba074e3726cf6",
+    "evidence/native_source_verification.001.command.json": "1d52603d2c1217f215c72344cc7047226504d849d5a296b9ccce561e8e84f310",
+    "evidence/official_runtime_environment.json": "72893bd60521869ff157b35036a4525eca8b105f74342319a18bd4d2268140b7",
+    "evidence/package_list_frozen.001.command.json": "c23639412a347c9f698bcd7790f122b8b0147c512b74c0f7f22c55ca1f59b251",
+    "evidence/package_list_resolution.001.command.json": "c4b70a3c56b3a174b816308b850740956b25546df19e75d863d24ef4e511866c",
+    "evidence/pip_bootstrap_venv_frozen.001.lock": "321898f94f26b2e9bcddb2b214e5e7c73ab240555ccb17fb9038a2445d50391a",
+    "evidence/pip_bootstrap_venv_resolution.001.lock": "321898f94f26b2e9bcddb2b214e5e7c73ab240555ccb17fb9038a2445d50391a",
+    "evidence/pip_check_frozen.001.command.json": "49aa3cb5ba48f7f1725c03ea455f6a6ea36e5d00063f59a35c474d2fe4c1c6ec",
+    "evidence/pip_check_resolution.001.command.json": "573fc9c5061312237628f147edd68af3b1c3f99991dcd3b72033aabdd29ebe24",
+    "evidence/pip_freeze_frozen.001.command.json": "95cb37ca7481d5b2983e34a6649545ab8bb8fe01ff232d1d7a2faebd39d2ff38",
+    "evidence/pip_freeze_resolution.001.command.json": "a29a9a3ab3a5f8dfccdf7523b306808659cf508c50fb9ed36b593fc0cfcd44f3",
+    "evidence/pip_inspect_frozen.001.command.json": "813aba90d01c3ebee89e2ba883722ca78dcf179d57a7da4fbdb6e32971084b59",
+    "evidence/pip_inspect_resolution.001.command.json": "24dedc5203240953af51f8fd647a807f6a727e7197ca03c6901dbffb196e1a7f",
+    "evidence/regression.001.xml": "85c208dd6e0436bd12a93bc1b552eb2ea5d09b5605ded1087079e460ea7f077c",
+    "evidence/regression_summary.001.json": "5ce65ae76331d9aff9dbe6e93d770ec26ff12dd1c5a4dc7c4e57329d00e16d2e",
+    "evidence/resources_setup.json": "6f6db44c12d79db29ba10218ae69b762325b61adb832af9ff3b39a1986b8d1dd",
+    "evidence/root_install_frozen.001.command.json": "4c3bd5a0b064000bd800343df48e759e3cd56b381718817fe2e4d5aaf350fd94",
+    "evidence/root_install_resolution.001.command.json": "233f5f247ed1f586882cadeb2345ddde6b4562db58e9afd89601bb93dbd54e47",
+    "evidence/setup.json": "d1efa694b02dba77f73f3281206823913d1424ef0da15e077547b11fcb564e15",
+    "evidence/source_compileall.001.command.json": "cf466126cadc7b847394a24d4c70bbfd3eece543a84421601192580870655c52",
+    "evidence/transport_verification.json": "a683d997268d082f995d86f64795772ca1f792b476529c6c089bdf6ccad2ca06",
+    "evidence/v3_regression.001.command.json": "1fdcb982aba53304d3ba005e0f91e5cf82857d2ec7a443eec27f461ec0dc87c8",
+    "evidence/verify_pip_venv_frozen.001.command.json": "343be6cac003c3c63c8effe4c36fd82573caafd11764d355d14dc3dfa294f62f",
+    "evidence/verify_pip_venv_resolution.001.command.json": "6bab5debf204217b9d259e0617c8e57ef15dfb67e16d0a20dad2c468e5fb8c46",
+    "exports_6e3e8610fcb6/M5_PREFLIGHT_CHECKS.json": "d4f5d984f49d36cbe41c2a1980565ec7aa60433094739bb6c7fe27571339fc5a",
+    "exports_6e3e8610fcb6/runtime_manifest.json": "d0c6aae5bddee1d75e0310874f0bd410e27f6a0137cec9cd7e673fc5f57d4371",
+    "preparation/M5_Kaggle_Preparation_Revised.ipynb": "26e5cdbaa35bc503b7adea046ce1b89d826963e84a55d636efecf13ae8082461",
+    "preparation/build_m5_bundle.py": "a2dc233c03f8db96835fa23a9c0ef37e1107eb5402e60d85910c654e0301b4ed",
+    "preparation/m5_native_preflight.py": "1f44bea5d57f9087ba34b5f9327b0e6b1ab3dfa131e972c4fb68bfec3974407a",
+    "preparation/m5_portable.py": "c9e2c5d7718b6f013f7fac8ff43ad9602310cac3ed9e2ca5d046104c48ca682a",
+    "preparation/requirements-kaggle-core.constraints.txt": "cf1ff1d711e8b5c46c5f43b9a5c66242617593440a53c697f4e921b3f4ed6bfb",
+    "preparation/requirements-kaggle-tools.constraints.txt": "fff5ca4c41a1f0bd9704cd5feb41a87e45d659c5bf878eebb8c2fa27a54e2afe",
+    "preparation/requirements-kaggle.lock": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+    "preparation/requirements-resolved.txt": "fb10052d4741ed9804e92d210692b1a27b92ac35eefd56443216f09e47eb3567",
+    "preparation/source_snapshot_manifest.json": "20f561f998d2374e2d01d1316244752ca357e635c4f27b843e7615d08e40ecae",
+    "preparation/transport_manifest.json": "83be7208f2f45e8066d11eeb9880873d39c2b404a57dba0c229412932c87e6c1",
+    "preparation/uet_diabetes_v3_614ff78e25af_root.tar.gz": "1e1f00f15939fc6f738a1a43d3d0404631f3fdc47a38ed4dce7cc977e00e90dd",
+    "preparation/verify_revised_bundle.py": "8b9c00ef65b3b988042a466e9d5da09e0906a55c1361a36175f8dcf83b8fce67",
+    "preparation/wheelhouse_manifest.json": "84fae0eca0d248f9ba27b48feea9aeaa25f6b7aad825441c5cb39842c340a25c",
+    "exports_6e3e8610fcb6/artifact_inventory.json": "ad795db39bcd9d9fb75992ca8cbd6ca09a87b947f42fcafeb706977c74a42973"
+  },
+  "approved_commit": "614ff78e25af65502bb20b995b003dcca922b75c",
+  "approved_tree": "e5517d9bba83479174f7921e6cc84044a4e6d43f",
+  "source_files_verified": 62,
+  "native_scientific_source_SHA256": "993961640a66d4eafc7d5c3a34d6ef72c81cc295426e99091e0d8d40e69fa7a1",
+  "wheel_distributions_verified": 48,
+  "exact_previous_preparation_notebook_and_helpers": true,
+  "preparation_notebook_modified_by_audit": false,
+  "scientific_release_status": "PENDING",
+  "official_execution_performed_by_audit": false
+}

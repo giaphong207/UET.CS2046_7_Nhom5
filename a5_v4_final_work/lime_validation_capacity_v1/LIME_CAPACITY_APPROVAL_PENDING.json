@@ -1,0 +1,15 @@
+{
+  "schema": "A5_V4_LIME_CAPACITY_APPROVAL_1",
+  "status": "PENDING",
+  "protocol_sha256": "9291707d082acf3060052f074a2e61f250da4855f982073653540666821a029f",
+  "approved_models": [
+    "B3",
+    "A3-10"
+  ],
+  "scope": "TRAIN_REFERENCE_AND_VALIDATION_FEATURES_ONLY",
+  "reviewer": "",
+  "approved_at_utc": "",
+  "reference": "",
+  "output_custody": "",
+  "access_restrictions": ""
+}

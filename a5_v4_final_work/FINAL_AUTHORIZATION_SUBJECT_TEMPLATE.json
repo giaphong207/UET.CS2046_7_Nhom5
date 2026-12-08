@@ -1,0 +1,20 @@
+{
+  "status": "PENDING_TEMPLATE_NOT_AUTHORIZATION",
+  "scope": "UNIFIED_A5_V4_FINAL",
+  "dev_archive_sha256": "a336e8c2760ab46b4beeae38b3a3beeb326190fa8aa42f02035b0e6202bc596d",
+  "dev_manifest_sha256": "9d38e3564886013479bc2ba6cf5578a564b95af3485ec5325f91ccaf72ab19c4",
+  "dev_authorization_sha256": "d9418da9548d2a82e1b15a3acc3676e8185552d8cef7e53ef3771e1cb7441b93",
+  "selection_lock_sha256": "24e897514905fab09af9be29b81df355dce2397f15fafa807232a8ffeb95201d",
+  "registry_sha256": "d6a3bcb5fad6b67cb57414aa37f4a290018fd3084359721bc044d1ba61bbe2eb",
+  "dataset_sha256": "19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0",
+  "split_sha256": "26f95eee418ae5510ce7e2f27369f02cf3385104dadb0b327715ef924c11bae3",
+  "protocol_sha256": "e98b23f99b316df472e2741b73f9cba4f279216e5cc9f57a7aeb3fb485b467c5",
+  "environment_lock_sha256": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+  "registry_verification_report_sha256": null,
+  "reviewed_consumer_source_sha256": null,
+  "unified_evaluation_contract_sha256": null,
+  "bootstrap_policy_sha256": null,
+  "explanation_policy_sha256": null,
+  "interactive_dev_provenance_acceptance_reference": null,
+  "human_approval_reference": null
+}
