@@ -1,0 +1,16 @@
+# Du lieu (khong commit - tai tu Kaggle Input)
+data/
+input/
+
+# Output tam cua script
+b1_eda_out/
+b2_out/
+*_out/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store

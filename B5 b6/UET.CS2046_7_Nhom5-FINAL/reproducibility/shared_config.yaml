@@ -1,0 +1,19 @@
+# Cấu hình thực nghiệm chung của nhóm (nguồn chuẩn cho check_shared_config.py).
+# Khớp bảng "Cấu hình thực nghiệm chung" đã thống nhất.
+dataset:
+  name: BRFSS 2015
+  rows: 253680
+  features: 21
+split:
+  train_val_test: [0.70, 0.15, 0.15]
+  counts: {train: 177576, validation: 38052, test: 38052}
+seed: 42
+cross_validation: {type: StratifiedKFold, folds: 3}
+primary_metric: average_precision
+secondary_metrics: [roc_auc, f1, f1_macro, f2, mcc, recall, precision, specificity]
+threshold: {selection: maximize_f2_validation, beta: 2}
+preprocessing: fit trên train / training fold
+test_set: >-
+  Không dùng để lựa chọn mô hình, ngưỡng, đặc trưng. LƯU Ý: test của bản v9 (LightGBM) đã từng bị xem trước khi
+  chuyển XGBoost/F2; báo cáo phải nêu rõ (xem RUN_GUIDE.md §7).
+bootstrap: {kind: paired, n: 1000, confidence_level: 0.95}

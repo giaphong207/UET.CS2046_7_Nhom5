@@ -1,0 +1,78 @@
+{
+  "code_version": "2026-11-22.1",
+  "created": "2026-11-22 14:43:15",
+  "strategy": "class_weight",
+  "seed": 42,
+  "n_folds": 3,
+  "beta": 2,
+  "xgb_params": {
+    "n_estimators": 150,
+    "learning_rate": 0.1,
+    "max_depth": 4
+  },
+  "selected_method": "xgb_gain",
+  "k": 10,
+  "feature_sets": {
+    "all_features": [
+      "HighBP",
+      "HighChol",
+      "CholCheck",
+      "BMI",
+      "Smoker",
+      "Stroke",
+      "HeartDiseaseorAttack",
+      "PhysActivity",
+      "Fruits",
+      "Veggies",
+      "HvyAlcoholConsump",
+      "AnyHealthcare",
+      "NoDocbcCost",
+      "GenHlth",
+      "MentHlth",
+      "PhysHlth",
+      "DiffWalk",
+      "Sex",
+      "Age",
+      "Education",
+      "Income"
+    ],
+    "selected": [
+      "HighBP",
+      "GenHlth",
+      "HighChol",
+      "DiffWalk",
+      "Age",
+      "HeartDiseaseorAttack",
+      "BMI",
+      "CholCheck",
+      "HvyAlcoholConsump",
+      "Sex"
+    ],
+    "k15_xgb_gain": [
+      "HighBP",
+      "GenHlth",
+      "HighChol",
+      "DiffWalk",
+      "Age",
+      "HeartDiseaseorAttack",
+      "BMI",
+      "CholCheck",
+      "HvyAlcoholConsump",
+      "Sex",
+      "Income",
+      "Stroke",
+      "Education",
+      "MentHlth",
+      "PhysHlth"
+    ]
+  },
+  "thresholds_val_maxF2": {
+    "all_features": 0.46040404040404037,
+    "selected": 0.4505050505050505,
+    "k15_xgb_gain": 0.46040404040404037
+  },
+  "n_rows": 253680,
+  "n_train": 177576,
+  "n_val": 38052,
+  "n_test": 38052
+}

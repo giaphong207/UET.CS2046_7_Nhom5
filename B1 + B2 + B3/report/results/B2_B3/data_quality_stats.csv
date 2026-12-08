@@ -1,0 +1,2 @@
+n_rows,n_unique_vectors,n_extra_copies,pct_extra_copies,n_conflict_groups,n_rows_in_conflict_groups,pct_rows_in_conflict_groups,n_rows_relabeled_if_majority,pct_rows_relabeled_if_majority
+253680,227908,25772,10.16,1566,5218,2.06,1640,0.65

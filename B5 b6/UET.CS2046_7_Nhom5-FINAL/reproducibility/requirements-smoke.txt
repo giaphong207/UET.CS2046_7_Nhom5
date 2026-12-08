@@ -1,0 +1,18 @@
+# Môi trường SMOKE của B5 (A4 V4 DEV chính thức dùng v4_support/requirements-lock.txt, Python 3.13.18): 311/311 pytest (V3+V4) pass.
+# File này CỐ Ý nằm trong reproducibility/, không ở gốc repo: provenance V3 của A băm mọi requirements*.txt ở gốc.
+#   - Bộ phiên bản này là bộ A đã validate (Python 3.11, macOS); B5 chạy lại trên Python 3.12 / Linux: 295 passed.
+#   - KHÔNG dùng bản mới nhất của thư viện: xgboost 3.4.1 + numpy 2.5.5 làm 27/295 test fail
+#     (sensitivity.native.enable_categorical), tức kết quả/audit không còn khớp bản đã validate.
+# Cài:  python -m pip install -r reproducibility/requirements-smoke.txt && python -m pip install --no-deps -e .
+numpy==2.4.6
+pandas==2.3.3
+scikit-learn==1.9.1
+xgboost==3.2.0
+scipy==1.17.1
+matplotlib==3.11.2
+joblib==1.6.0
+PyYAML==6.0.3
+nbformat==5.11.1
+pytest==9.2.0
+# chỉ cho pipeline B (SMOTE/ADASYN trong research/b_pipeline); gói A không cần
+imbalanced-learn==0.14.2

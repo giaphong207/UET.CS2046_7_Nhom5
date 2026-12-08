@@ -1,0 +1,11 @@
+feature,selected_by,k,n_selected
+HighBP,xgb_gain,10,10
+GenHlth,xgb_gain,10,10
+HighChol,xgb_gain,10,10
+DiffWalk,xgb_gain,10,10
+Age,xgb_gain,10,10
+HeartDiseaseorAttack,xgb_gain,10,10
+BMI,xgb_gain,10,10
+CholCheck,xgb_gain,10,10
+HvyAlcoholConsump,xgb_gain,10,10
+Sex,xgb_gain,10,10

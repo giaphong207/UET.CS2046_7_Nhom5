@@ -1,0 +1,4 @@
+factor,setting,scope,cv_AP,cv_AP_std,cv_recall_1,cv_f1_macro,cv_auc,n_final,delta_AP
+preprocessing,"raw (khong dedup, giu nhan)",fold-local: bien the chi ap dung len phan TRAIN cua tung fold; fold danh gia giu du lieu + nhan goc,0.4065,0.0041,0.1565,0.5837,0.8225,118384.0,0.0
+preprocessing,dedup (giu nhan),fold-local: bien the chi ap dung len phan TRAIN cua tung fold; fold danh gia giu du lieu + nhan goc,0.4065,0.0041,0.1519,0.581,0.8224,110616.0,0.0
+preprocessing,noise-majority (khong dedup),fold-local: bien the chi ap dung len phan TRAIN cua tung fold; fold danh gia giu du lieu + nhan goc,0.4065,0.004,0.1577,0.5842,0.8226,118384.0,0.0

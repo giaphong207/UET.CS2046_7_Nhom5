@@ -1,0 +1,3 @@
+split_type,cv_AP,cv_AP_std,n_groups,note
+stratified (mac dinh),0.436,0.0035,162300,"baseline so sanh cung model + strategy, chi TRAIN"
+group_split (theo nhom vector trung),0.435,0.0038,162300,de cuong 4.1; chi TRAIN; XGBoost + class_weight

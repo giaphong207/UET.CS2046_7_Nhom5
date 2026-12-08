@@ -1,0 +1,72 @@
+
+>>> 1/8 Môi trường khớp requirements-final.txt
+[OK ] numpy              cần 2.4.6    | đang có 2.4.6
+[OK ] pandas             cần 2.3.3    | đang có 2.3.3
+[OK ] scikit-learn       cần 1.9.1    | đang có 1.9.1
+[OK ] xgboost            cần 3.2.0    | đang có 3.2.0
+[OK ] scipy              cần 1.17.1   | đang có 1.17.1
+[OK ] matplotlib         cần 3.11.2   | đang có 3.11.2
+[OK ] joblib             cần 1.6.0    | đang có 1.6.0
+[OK ] PyYAML             cần 6.0.3    | đang có 6.0.3
+[OK ] nbformat           cần 5.11.1   | đang có 5.11.1
+[OK ] pytest             cần 9.2.0    | đang có 9.2.0
+[OK ] imbalanced-learn   cần 0.14.2   | đang có 0.14.2
+Python 3.12.3 (OK)
+MÔI TRƯỜNG KHỚP
+
+>>> 2/8 Biên dịch
+
+>>> 3/8 Pytest gói A
+........................................................................ [ 24%]
+........................................................................ [ 48%]
+........................................................................ [ 73%]
+........................................................................ [ 97%]
+.......                                                                  [100%]
+295 passed in 50.76s
+
+>>> 4/8 Archive split chung (offline)
+[OK] archive split chung hợp lệ: sha256=26f95eee418ae551..., 177.576/38.052/38.052, rời nhau, phủ đủ 253,680 dòng.
+
+>>> 5/8 A4 -> A5 trên dữ liệu giả (QA)
+[A4] status=SMOKE_NOT_RESEARCH_RESULT | split_mode=qa_legacy_test_first_sorted | rows=260/400
+[A5] status=SMOKE_NOT_RESEARCH_RESULT | A4 run=a4_20261125T044639973595Z_c057e6fec735
+[OK] thư mục kết quả đầy đủ (chế độ thường)
+
+>>> 6/8 --official phải TỪ CHỐI kết quả giả
+OK: kết quả giả bị từ chối ở chế độ official
+
+>>> 7/8 Cổng release: A4 trên CSV không chuẩn, không --demo/--quick phải dừng
+OK: A4 official bị chặn
+
+>>> 8/8 Pipeline B (tham chiếu) + đối chiếu
+[synthetic] (6000, 22) pos=0.140 -> data
+
+>>> B2/B3 dev
+
+>>> B4 dev
+
+>>> Pha TEST của B phải bị khóa khi không có B_ALLOW_TEST
+OK: pha TEST của B bị khóa
+
+>>> B2/B3 test (B_FAST=1, không bootstrap)
+
+>>> B4 test (B_FAST=1)
+
+>>> Kiểm tra chặn chạy lại test
+OK: chặn chạy lại
+
+>>> Kiểm tra file kết quả
+
+>>> Vẽ hình
+
+SMOKE TEST: PASS
+mô hình    AP (A4)    AP (B)        Δ  kết quả
+B0          0.1393    0.1393  +0.0000  OK
+B1          0.4042    0.4040  -0.0002  OK
+B2          0.4230    0.4231  +0.0001  OK
+B3          0.4250    0.4258  +0.0008  OK
+A1          0.4260    0.4256  -0.0004  OK
+ĐỐI CHIẾU ĐẠT
+OK: crosscheck bắt được lệch
+
+REPO SMOKE TEST: PASS

@@ -1,0 +1,16 @@
+# Bản ghim TRÙNG lock A4 V4 DEV (v4_support/requirements-lock.txt, Python 3.13.18) cho các gói dùng chung, để chạy lại cho số tương đương A4.
+# LƯU Ý: kết quả DEV 28/11 của B chạy trên ảnh Kaggle mặc định (xgboost 3.4.1, thư viện cài sẵn), KHÔNG phải bản ghim này.
+# Đã chứng minh: B2/B3 trùng A4 DEV đến 4 chữ số (xgboost 3.2.0 so với 3.4.1) và smoke test của pipeline B PASS trong môi trường ghim này; chưa chạy lại toàn bộ DEV của B bằng bản ghim.
+
+# --- Core (B1 + B2/B3) ---
+pandas==2.3.3
+numpy==2.4.6
+scikit-learn==1.9.1
+matplotlib==3.11.2
+imbalanced-learn==0.14.2   # không có trong lock A4 (A4 không resample); đã kiểm tương thích với scikit-learn 1.9.1
+
+# --- XGBoost (B3/A1; CPU, tree_method=hist) ---
+xgboost==3.2.0
+
+# chỉ cho tests/smoke_test.sh
+pytest>=8

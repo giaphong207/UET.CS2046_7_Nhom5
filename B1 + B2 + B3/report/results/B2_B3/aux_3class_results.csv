@@ -1,0 +1,3 @@
+strategy,AP_class2,AP_class2_std,F1_macro,n_rows,scope,note
+none,0.4347,0.0021,0.4005,177576,train-only,"SMOTE/ADASYN khong dung: lop 1 (tien duong) chi ~1,8%"
+class_weight,0.4125,0.0033,0.4207,177576,train-only,"SMOTE/ADASYN khong dung: lop 1 (tien duong) chi ~1,8%"
