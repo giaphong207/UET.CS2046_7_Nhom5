@@ -1,0 +1,1005 @@
+[
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/PBNF3SFW",
+		"type": "article-journal",
+		"container-title": "PLOS ONE",
+		"DOI": "10.1371/journal.pone.0118432",
+		"ISSN": "1932-6203",
+		"issue": "3",
+		"journalAbbreviation": "PLoS ONE",
+		"language": "en",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"note": "number: e0118432",
+		"PMID": "25738806",
+		"PMCID": "PMC4349800",
+		"source": "DOI.org (Crossref)",
+		"title": "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
+		"URL": "https://dx.plos.org/10.1371/journal.pone.0118432",
+		"volume": "10",
+		"author": [
+			{
+				"family": "Saito",
+				"given": "Takaya"
+			},
+			{
+				"family": "Rehmsmeier",
+				"given": "Marc"
+			}
+		],
+		"editor": [
+			{
+				"family": "Brock",
+				"given": "Guy"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					6
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2015",
+					3,
+					4
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/MGRYGGYU",
+		"type": "article-journal",
+		"container-title": "Preventing Chronic Disease",
+		"DOI": "10.5888/pcd16.190109",
+		"ISSN": "1545-1151",
+		"journalAbbreviation": "Prev. Chronic Dis.",
+		"language": "en",
+		"note": "number: 190109",
+		"PMID": "31538566",
+		"PMCID": "PMC6795062",
+		"source": "DOI.org (Crossref)",
+		"title": "Building Risk Prediction Models for Type 2 Diabetes Using Machine Learning Techniques",
+		"URL": "http://www.cdc.gov/pcd/issues/2019/19_0109.htm",
+		"volume": "16",
+		"author": [
+			{
+				"family": "Xie",
+				"given": "Zidian"
+			},
+			{
+				"family": "Nikolayeva",
+				"given": "Olga"
+			},
+			{
+				"family": "Luo",
+				"given": "Jiebo"
+			},
+			{
+				"family": "Li",
+				"given": "Dongmei"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					6
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2019",
+					9,
+					19
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/VIFJJ7X2",
+		"type": "article-journal",
+		"abstract": "Diabetes is a chronic disease that can cause several forms of chronic damage to the human body, including heart problems, kidney failure, depression, eye damage, and nerve damage. There are several risk factors involved in causing this disease, with some of the most common being obesity, age, insulin resistance, and hypertension. Therefore, early detection of these risk factors is vital in helping patients reverse diabetes from the early stage to live healthy lives. Machine learning (ML) is a useful tool that can easily detect diabetes from several risk factors and, based on the findings, provide a decision-based model that can help in diagnosing the disease. This study aims to detect the risk factors of diabetes using ML methods and to provide a decision support system for medical practitioners that can help them in diagnosing diabetes. Moreover, besides various other preprocessing steps, this study has used the synthetic minority over-sampling technique integrated with the edited nearest neighbor (SMOTE-ENN) method for balancing the BRFSS dataset. The SMOTE-ENN is a more powerful method than the individual SMOTE method. Several ML methods were applied to the processed BRFSS dataset and built prediction models for detecting the risk factors that can help in diagnosing diabetes patients in the early stage. The prediction models were evaluated using various measures that show the high performance of the models. The experimental results show the reliability of the proposed models, demonstrating that k-nearest neighbor (KNN) outperformed other methods with an accuracy of 98.38%, sensitivity, specificity, and ROC/AUC score of 98%. Moreover, compared with the existing state-of-the-art methods, the results confirm the efficacy of the proposed models in terms of accuracy and other evaluation measures. The use of SMOTE-ENN is more beneficial for balancing the dataset to build more accurate prediction models. This was the main reason it was possible to achieve models more accurate than the existing ones.",
+		"container-title": "Computational Intelligence and Neuroscience",
+		"DOI": "10.1155/2022/2557795",
+		"ISSN": "1687-5273, 1687-5265",
+		"journalAbbreviation": "Computational Intelligence and Neuroscience",
+		"language": "en",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"note": "number: 2557795",
+		"source": "DOI.org (Crossref)",
+		"title": "Detecting High-Risk Factors and Early Diagnosis of Diabetes Using Machine Learning Methods",
+		"URL": "https://www.hindawi.com/journals/cin/2022/2557795/",
+		"volume": "2022",
+		"author": [
+			{
+				"family": "Ullah",
+				"given": "Zahid"
+			},
+			{
+				"family": "Saleem",
+				"given": "Farrukh"
+			},
+			{
+				"family": "Jamjoom",
+				"given": "Mona"
+			},
+			{
+				"family": "Fakieh",
+				"given": "Bahjat"
+			},
+			{
+				"family": "Kateb",
+				"given": "Faris"
+			},
+			{
+				"family": "Ali",
+				"given": "Abdullah Marish"
+			},
+			{
+				"family": "Shah",
+				"given": "Babar"
+			}
+		],
+		"editor": [
+			{
+				"family": "Javed",
+				"given": "Abdul Rehman"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					6
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2022",
+					9,
+					29
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/RT474ERW",
+		"type": "article-journal",
+		"abstract": "Diabetes, as an incurable lifelong chronic disease, has profound and far-reaching effects on patients. Given this, early intervention is particularly crucial, as it can not only significantly improve the prognosis of patients but also provide valuable reference information for clinical treatment. This study selected the BRFSS (Behavioral Risk Factor Surveillance System) dataset, which is publicly available on the Kaggle platform, as the research object, aiming to provide a scientific basis for the early diagnosis and treatment of diabetes through advanced machine learning techniques. Firstly, the dataset was balanced using various sampling methods; secondly, a Stacking model based on GA-XGBoost (XGBoost model optimized by genetic algorithm) was constructed for the risk prediction of diabetes; finally, the interpretability of the model was deeply analyzed using Shapley values. The results show: (1) Random oversampling, ADASYN, SMOTE, and SMOTEENN were used for data balance processing, among which SMOTEENN showed better efficiency and effect in dealing with data imbalance. (2) The GA-XGBoost model optimized the hyperparameters of the XGBoost model through a genetic algorithm to improve the model’s predictive accuracy. Combined with the better-performing LightGBM model and random forest model, a two-layer Stacking model was constructed. This model not only outperforms single machine learning models in predictive effect but also provides a new idea and method in the field of model integration. (3) Shapley value analysis identified features that have a significant impact on the prediction of diabetes, such as age and body mass index. This analysis not only enhances the transparency of the model but also provides more precise treatment decision support for doctors and patients. In summary, this study has not only improved the accuracy of predicting the risk of diabetes by adopting advanced machine learning techniques and model integration strategies but also provided a powerful tool for the early diagnosis and personalized treatment of diabetes.",
+		"container-title": "PLOS ONE",
+		"DOI": "10.1371/journal.pone.0311222",
+		"ISSN": "1932-6203",
+		"issue": "9",
+		"journalAbbreviation": "PLoS ONE",
+		"language": "en",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"note": "number: e0311222",
+		"PMID": "39348356",
+		"PMCID": "PMC11441666",
+		"source": "DOI.org (Crossref)",
+		"title": "Diabetes prediction model based on GA-XGBoost and stacking ensemble algorithm",
+		"URL": "https://dx.plos.org/10.1371/journal.pone.0311222",
+		"volume": "19",
+		"author": [
+			{
+				"family": "Li",
+				"given": "Wenguang"
+			},
+			{
+				"family": "Peng",
+				"given": "Yan"
+			},
+			{
+				"family": "Peng",
+				"given": "Ke"
+			}
+		],
+		"editor": [
+			{
+				"family": "Rathnayake",
+				"given": "Upaka"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					6
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					9,
+					30
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/FJJ6HHYY",
+		"type": "article-journal",
+		"abstract": "Abstract\n            \n              Background\n              Early detection and prediction of type two diabetes mellitus incidence by baseline measurements could reduce associated complications in the future. The low incidence rate of diabetes in comparison with non-diabetes makes accurate prediction of minority diabetes class more challenging.\n            \n            \n              Methods\n              Deep neural network (DNN), extremely gradient boosting (XGBoost), and random forest (RF) performance is compared in predicting minority diabetes class in Tehran Lipid and Glucose Study (TLGS) cohort data. The impact of changing threshold, cost-sensitive learning, over and under-sampling strategies as solutions to class imbalance have been compared in improving algorithms performance.\n            \n            \n              Results\n              DNN with the highest accuracy in predicting diabetes, 54.8%, outperformed XGBoost and RF in terms of AUROC, g-mean, and f1-measure in original imbalanced data. Changing threshold based on the maximum of f1-measure improved performance in g-mean, and f1-measure in three algorithms. Repeated edited nearest neighbors (RENN) under-sampling in DNN and cost-sensitive learning in tree-based algorithms were the best solutions to tackle the imbalance issue. RENN increased ROC and Precision-Recall AUCs, g-mean and f1-measure from 0.857, 0.603, 0.713, 0.575 to 0.862, 0.608, 0.773, 0.583, respectively in DNN. Weighing improved g-mean and f1-measure from 0.667, 0.554 to 0.776, 0.588 in XGBoost, and from 0.659, 0.543 to 0.775, 0.566 in RF, respectively. Also, ROC and Precision-Recall AUCs in RF increased from 0.840, 0.578 to 0.846, 0.591, respectively.\n            \n            \n              Conclusion\n              G-mean experienced the most increase by all imbalance solutions. Weighing and changing threshold as efficient strategies, in comparison with resampling methods are faster solutions to handle class imbalance. Among sampling strategies, under-sampling methods had better performance than others.",
+		"container-title": "BMC Medical Informatics and Decision Making",
+		"DOI": "10.1186/s12911-022-01775-z",
+		"ISSN": "1472-6947",
+		"issue": "1",
+		"journalAbbreviation": "BMC Med Inform Decis Mak",
+		"language": "en",
+		"note": "number: 36",
+		"PMID": "35139846",
+		"PMCID": "PMC8830137",
+		"source": "DOI.org (Crossref)",
+		"title": "Diabetes mellitus risk prediction in the presence of class imbalance using flexible machine learning methods",
+		"URL": "https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-022-01775-z",
+		"volume": "22",
+		"author": [
+			{
+				"family": "Sadeghi",
+				"given": "Somayeh"
+			},
+			{
+				"family": "Khalili",
+				"given": "Davood"
+			},
+			{
+				"family": "Ramezankhani",
+				"given": "Azra"
+			},
+			{
+				"family": "Mansournia",
+				"given": "Mohammad Ali"
+			},
+			{
+				"family": "Parsaeian",
+				"given": "Mahboubeh"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					6
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2022",
+					2,
+					10
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/WDE5R8DD",
+		"type": "dataset",
+		"genre": "Dataset",
+		"license": "CC0: Public Domain",
+		"medium": "CSV",
+		"note": "Nguồn gốc: CDC BRFSS 2015. Tệp dùng: diabetes_binary_health_indicators_BRFSS2015.csv (253.680 dòng). Kaggle ghi tần suất cập nhật: Never.",
+		"publisher": "Kaggle",
+		"publisher-place": "alexteboul/diabetes-health-indicators-dataset",
+		"title": "Diabetes Health Indicators Dataset",
+		"URL": "https://www.kaggle.com/datasets/alexteboul/diabetes-health-indicators-dataset",
+		"author": [
+			{
+				"family": "Teboul",
+				"given": "Alex"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					1
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/INZBLS2D",
+		"type": "article-journal",
+		"container-title": "Machine Learning",
+		"DOI": "10.1023/A:1010933404324",
+		"ISSN": "0885-6125, 1573-0565",
+		"issue": "1",
+		"journalAbbreviation": "Machine Learning",
+		"language": "en",
+		"page": "5-32",
+		"source": "DOI.org (Crossref)",
+		"title": "Random Forests",
+		"URL": "https://link.springer.com/10.1023/A:1010933404324",
+		"volume": "45",
+		"author": [
+			{
+				"family": "Breiman",
+				"given": "Leo"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2001",
+					10
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/UWAYGBN4",
+		"type": "article-journal",
+		"abstract": "Function estimation/approximation is viewed from the perspective of numerical optimization in function space, rather than parameter space. A connection is made between stagewise additive expansions and steepest-descent minimization. A general gradient descent “boosting” paradigm is developed for additive expansions based on any fitting criterion.Specific algorithms are presented for least-squares, least absolute deviation, and Huber-M loss functions for regression, and multiclass logistic likelihood for classification. Special enhancements are derived for the particular case where the individual additive components are regression trees, and tools for interpreting such “TreeBoost” models are presented. Gradient boosting of regression trees produces competitive, highly robust, interpretable procedures for both regression and classification, especially appropriate for mining less than clean data. Connections between this approach and the boosting methods of Freund and Shapire and Friedman, Hastie and Tibshirani are discussed.",
+		"container-title": "The Annals of Statistics",
+		"DOI": "10.1214/aos/1013203451",
+		"ISSN": "0090-5364, 2168-8966",
+		"issue": "5",
+		"journalAbbreviation": "Ann. Statist.",
+		"language": "en",
+		"page": "1189-1232",
+		"source": "DOI.org (Crossref)",
+		"title": "Greedy function approximation: A gradient boosting machine",
+		"title-short": "Greedy function approximation",
+		"URL": "https://projecteuclid.org/journals/annals-of-statistics/volume-29/issue-5/Greedy-function-approximation-A-gradient-boosting-machine/10.1214/aos/1013203451.full",
+		"volume": "29",
+		"author": [
+			{
+				"family": "Friedman",
+				"given": "Jerome H."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2001",
+					10,
+					1
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/WYVBVHVP",
+		"type": "paper-conference",
+		"container-title": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+		"DOI": "10.1145/2939672.2939785",
+		"event-title": "KDD '16: The 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+		"ISBN": "978-1-4503-4232-2",
+		"language": "en",
+		"page": "785-794",
+		"publisher": "ACM",
+		"publisher-place": "San Francisco California USA",
+		"source": "DOI.org (Crossref)",
+		"title": "XGBoost: A Scalable Tree Boosting System",
+		"title-short": "XGBoost",
+		"URL": "https://dl.acm.org/doi/10.1145/2939672.2939785",
+		"author": [
+			{
+				"family": "Chen",
+				"given": "Tianqi"
+			},
+			{
+				"family": "Guestrin",
+				"given": "Carlos"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2016",
+					8,
+					13
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/8XCUVUR2",
+		"type": "article-journal",
+		"abstract": "An approach to the construction of classifiers from    imbalanced datasets is described. A dataset is imbalanced if the    classification categories are not approximately equally    represented. Often real-world data sets are predominately composed of    ``normal'' examples with only a small percentage of ``abnormal'' or    ``interesting'' examples. It is also the case that the cost of    misclassifying an abnormal (interesting) example as a normal example    is often much higher than the cost of the reverse    error. Under-sampling of the majority (normal) class has been proposed    as a good means of increasing the sensitivity of a classifier to the    minority class. This paper shows that a combination of our method of    over-sampling the minority (abnormal) class and under-sampling the    majority (normal) class can achieve better classifier performance (in    ROC space) than only under-sampling the majority class.  This paper    also shows that a combination of our method of over-sampling the    minority class and under-sampling the majority class can achieve    better classifier performance (in ROC space) than varying the loss    ratios in Ripper or class priors in Naive Bayes. Our method of    over-sampling the minority class involves creating synthetic minority    class examples.  Experiments are performed using C4.5, Ripper and a    Naive Bayes classifier. The method is evaluated using the area under    the Receiver Operating Characteristic curve (AUC) and the ROC convex    hull strategy.",
+		"container-title": "Journal of Artificial Intelligence Research",
+		"DOI": "10.1613/jair.953",
+		"ISSN": "1076-9757",
+		"journalAbbreviation": "J. Artif. Intell. Res.",
+		"language": "en",
+		"page": "321-357",
+		"source": "DOI.org (Crossref)",
+		"title": "SMOTE: Synthetic Minority Over-sampling Technique",
+		"title-short": "SMOTE",
+		"URL": "https://www.jair.org/index.php/jair/article/view/10302",
+		"volume": "16",
+		"author": [
+			{
+				"family": "Chawla",
+				"given": "N. V."
+			},
+			{
+				"family": "Bowyer",
+				"given": "K. W."
+			},
+			{
+				"family": "Hall",
+				"given": "L. O."
+			},
+			{
+				"family": "Kegelmeyer",
+				"given": "W. P."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2002",
+					6,
+					1
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/EK9XTX9I",
+		"type": "paper-conference",
+		"container-title": "2008 IEEE International Joint Conference on Neural Networks (IEEE World Congress on Computational Intelligence)",
+		"DOI": "10.1109/IJCNN.2008.4633969",
+		"event-title": "2008 IEEE International Joint Conference on Neural Networks (IJCNN 2008 - Hong Kong)",
+		"ISBN": "978-1-4244-1820-6",
+		"language": "en",
+		"page": "1322-1328",
+		"publisher": "IEEE",
+		"publisher-place": "Hong Kong, China",
+		"source": "DOI.org (Crossref)",
+		"title": "ADASYN: Adaptive synthetic sampling approach for imbalanced learning",
+		"title-short": "ADASYN",
+		"URL": "http://ieeexplore.ieee.org/document/4633969/",
+		"author": [
+			{
+				"family": "He",
+				"given": "Haibo"
+			},
+			{
+				"family": "Bai",
+				"given": "Yang"
+			},
+			{
+				"family": "Garcia",
+				"given": "Edwardo A."
+			},
+			{
+				"family": "Li",
+				"given": "Shutao"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2008",
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/IMBKW9QL",
+		"type": "paper-conference",
+		"container-title": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+		"DOI": "10.1145/2939672.2939778",
+		"event-title": "KDD '16: The 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+		"ISBN": "978-1-4503-4232-2",
+		"language": "en",
+		"page": "1135-1144",
+		"publisher": "ACM",
+		"publisher-place": "San Francisco California USA",
+		"source": "DOI.org (Crossref)",
+		"title": "\"Why Should I Trust You?\": Explaining the Predictions of Any Classifier",
+		"title-short": "\"Why Should I Trust You?",
+		"URL": "https://dl.acm.org/doi/10.1145/2939672.2939778",
+		"author": [
+			{
+				"family": "Ribeiro",
+				"given": "Marco Tulio"
+			},
+			{
+				"family": "Singh",
+				"given": "Sameer"
+			},
+			{
+				"family": "Guestrin",
+				"given": "Carlos"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2016",
+					8,
+					13
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/XXFHHAZL",
+		"type": "webpage",
+		"container-title": "Centers for Disease Control and Prevention",
+		"language": "en",
+		"title": "2015 BRFSS Survey Data and Documentation",
+		"URL": "https://www.cdc.gov/brfss/annual_data/annual_2015.html",
+		"author": [
+			{
+				"literal": "Centers for Disease Control and Prevention"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/GIL2M52G",
+		"type": "webpage",
+		"container-title": "scikit-learn 1.6.1 documentation",
+		"language": "en",
+		"title": "Metrics and scoring: quantifying the quality of predictions",
+		"URL": "https://scikit-learn.org/1.6/modules/model_evaluation.html",
+		"author": [
+			{
+				"literal": "Scikit-learn Developers"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/QHSLZ6TD",
+		"type": "webpage",
+		"container-title": "scikit-learn 1.6.1 documentation",
+		"language": "en",
+		"title": "Permutation feature importance",
+		"URL": "https://scikit-learn.org/1.6/modules/permutation_importance.html",
+		"author": [
+			{
+				"literal": "Scikit-learn Developers"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/X3S9DMGJ",
+		"type": "webpage",
+		"container-title": "XGBoost 3.2.1 documentation",
+		"language": "en",
+		"note": "Documentation branch: release_3.2.0; displayed documentation version: 3.2.1. A4 V4 DEV runtime: XGBoost 3.2.0.",
+		"title": "XGBoost Parameters",
+		"URL": "https://xgboost.readthedocs.io/en/release_3.2.0/parameter.html",
+		"author": [
+			{
+				"literal": "XGBoost Developers"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/TEYTGAHC",
+		"type": "paper-conference",
+		"abstract": "Understanding why a model makes a certain prediction can be as crucial as the prediction's accuracy in many applications. However, the highest accuracy for large modern datasets is often achieved by complex models that even experts struggle to interpret, such as ensemble or deep learning models, creating a tension between accuracy and interpretability. In response, various methods have recently been proposed to help users interpret the predictions of complex models, but it is often unclear how these methods are related and when one method is preferable over another. To address this problem, we present a unified framework for interpreting predictions, SHAP (SHapley Additive exPlanations). SHAP assigns each feature an importance value for a particular prediction. Its novel components include: (1) the identification of a new class of additive feature importance measures, and (2) theoretical results showing there is a unique solution in this class with a set of desirable properties. The new class unifies six existing methods, notable because several recent methods in the class lack the proposed desirable properties. Based on insights from this unification, we present new methods that show improved computational performance and/or better consistency with human intuition than previous approaches.",
+		"container-title": "Advances in Neural Information Processing Systems 30",
+		"language": "en",
+		"note": "Preprint: arXiv:1705.07874",
+		"page": "4765-4774",
+		"publisher": "Curran Associates, Inc.",
+		"source": "arXiv.org",
+		"title": "A Unified Approach to Interpreting Model Predictions",
+		"URL": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html",
+		"author": [
+			{
+				"family": "Lundberg",
+				"given": "Scott M."
+			},
+			{
+				"family": "Lee",
+				"given": "Su-In"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2017"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/LFPIH8D4",
+		"type": "book",
+		"call-number": "QA276.8 .E3745 1993",
+		"collection-number": "57",
+		"collection-title": "Monographs on statistics and applied probability",
+		"ISBN": "978-0-412-04231-7",
+		"language": "en",
+		"number-of-pages": "436",
+		"publisher": "Chapman & Hall",
+		"publisher-place": "New York",
+		"source": "Library of Congress ISBN",
+		"title": "An Introduction to the Bootstrap",
+		"author": [
+			{
+				"family": "Efron",
+				"given": "Bradley"
+			},
+			{
+				"family": "Tibshirani",
+				"given": "Robert J."
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1993"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/PXDZRFAI",
+		"type": "article-journal",
+		"abstract": "Scikit-learn is a Python module integrating a wide range of state-of-the-art machine learning algorithms for medium-scale supervised and unsupervised problems. This package focuses on bringing machine learning to non-specialists using a general-purpose high-level language. Emphasis is put on ease of use, performance, documentation, and API consistency. It has minimal dependencies and is distributed under the simplified BSD license, encouraging its use in both academic and commercial settings. Source code, binaries, and documentation can be downloaded from http://scikit-learn.org.",
+		"container-title": "Journal of Machine Learning Research",
+		"issue": "85",
+		"journalAbbreviation": "J. Mach. Learn. Res.",
+		"language": "en",
+		"note": "Related arXiv version: arXiv:1201.0490",
+		"page": "2825-2830",
+		"source": "arXiv.org",
+		"title": "Scikit-learn: Machine Learning in Python",
+		"title-short": "Scikit-learn",
+		"URL": "https://www.jmlr.org/papers/v12/pedregosa11a.html",
+		"volume": "12",
+		"author": [
+			{
+				"family": "Pedregosa",
+				"given": "Fabian"
+			},
+			{
+				"family": "Varoquaux",
+				"given": "Gaël"
+			},
+			{
+				"family": "Gramfort",
+				"given": "Alexandre"
+			},
+			{
+				"family": "Michel",
+				"given": "Vincent"
+			},
+			{
+				"family": "Thirion",
+				"given": "Bertrand"
+			},
+			{
+				"family": "Grisel",
+				"given": "Olivier"
+			},
+			{
+				"family": "Blondel",
+				"given": "Mathieu"
+			},
+			{
+				"family": "Prettenhofer",
+				"given": "Peter"
+			},
+			{
+				"family": "Weiss",
+				"given": "Ron"
+			},
+			{
+				"family": "Dubourg",
+				"given": "Vincent"
+			},
+			{
+				"family": "Vanderplas",
+				"given": "Jake"
+			},
+			{
+				"family": "Passos",
+				"given": "Alexandre"
+			},
+			{
+				"family": "Cournapeau",
+				"given": "David"
+			},
+			{
+				"family": "Brucher",
+				"given": "Matthieu"
+			},
+			{
+				"family": "Perrot",
+				"given": "Matthieu"
+			},
+			{
+				"family": "Duchesnay",
+				"given": "Édouard"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2011"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/J8Q5Z2SK",
+		"type": "article-journal",
+		"abstract": "Imbalanced-learn is an open-source python toolbox aiming at providing a wide range of methods to cope with the problem of imbalanced dataset frequently encountered in machine learning and pattern recognition. The implemented state-of-the-art methods can be categorized into 4 groups: (i) under-sampling, (ii) over-sampling, (iii) combination of over- and under-sampling, and (iv) ensemble learning methods. The proposed toolbox only depends on numpy, scipy, and scikit-learn and is distributed under MIT license. Furthermore, it is fully compatible with scikit-learn and is part of the scikit-learn-contrib supported project. Documentation, unit tests as well as integration tests are provided to ease usage and contribution. The toolbox is publicly available in GitHub: https://github.com/scikit-learn-contrib/imbalanced-learn.",
+		"container-title": "Journal of Machine Learning Research",
+		"issue": "17",
+		"journalAbbreviation": "J. Mach. Learn. Res.",
+		"language": "en",
+		"note": "Preprint: arXiv:1609.06570",
+		"page": "1-5",
+		"source": "arXiv.org",
+		"title": "Imbalanced-learn: A Python Toolbox to Tackle the Curse of Imbalanced Datasets in Machine Learning",
+		"title-short": "Imbalanced-learn",
+		"URL": "https://www.jmlr.org/papers/v18/16-365.html",
+		"volume": "18",
+		"author": [
+			{
+				"family": "Lemaître",
+				"given": "Guillaume"
+			},
+			{
+				"family": "Nogueira",
+				"given": "Fernando"
+			},
+			{
+				"family": "Aridas",
+				"given": "Christos K."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2017"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/83PTWACS",
+		"type": "webpage",
+		"container-title": "Scikit-learn 1.6.1 Documentation",
+		"language": "en",
+		"title": "Cross-validation: evaluating estimator performance",
+		"URL": "https://scikit-learn.org/1.6/modules/cross_validation.html",
+		"author": [
+			{
+				"literal": "Scikit-learn Developers"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/ULNTW3IZ",
+		"type": "webpage",
+		"container-title": "Scikit-learn 1.6.1 Documentation",
+		"language": "en",
+		"title": "Common pitfalls and recommended practices",
+		"URL": "https://scikit-learn.org/1.6/common_pitfalls.html",
+		"author": [
+			{
+				"literal": "Scikit-learn Developers"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/MILGJDP9",
+		"type": "webpage",
+		"container-title": "Imbalanced-learn 0.14.2 Documentation",
+		"language": "en",
+		"title": "Common pitfalls and recommended practices",
+		"URL": "https://imbalanced-learn.org/stable/common_pitfalls.html",
+		"author": [
+			{
+				"literal": "Imbalanced-learn Developers"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/ZWP3IMJI",
+		"type": "webpage",
+		"container-title": "Scikit-learn 1.6.1 Documentation",
+		"language": "en",
+		"title": "Feature selection",
+		"URL": "https://scikit-learn.org/1.6/modules/feature_selection.html",
+		"author": [
+			{
+				"literal": "Scikit-learn Developers"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/1iqboUdc/items/ZBQGJT4L",
+		"type": "webpage",
+		"container-title": "Scikit-learn 1.6.1 Documentation",
+		"language": "en",
+		"title": "Probability calibration",
+		"URL": "https://scikit-learn.org/1.6/modules/calibration.html",
+		"author": [
+			{
+				"literal": "Scikit-learn Developers"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					6
+				]
+			]
+		}
+	}
+]
