@@ -1,0 +1,171 @@
+
+>>> 1/10 Môi trường khớp requirements-smoke.txt + không mâu thuẫn lock A4 V4
+[OK ] numpy              cần 2.4.6    | đang có 2.4.6
+[OK ] pandas             cần 2.3.3    | đang có 2.3.3
+[OK ] scikit-learn       cần 1.9.1    | đang có 1.9.1
+[OK ] xgboost            cần 3.2.0    | đang có 3.2.0
+[OK ] scipy              cần 1.17.1   | đang có 1.17.1
+[OK ] matplotlib         cần 3.11.2   | đang có 3.11.2
+[OK ] joblib             cần 1.6.0    | đang có 1.6.0
+[OK ] PyYAML             cần 6.0.3    | đang có 6.0.3
+[OK ] nbformat           cần 5.11.1   | đang có 5.11.1
+[OK ] pytest             cần 9.2.0    | đang có 9.2.0
+[OK ] imbalanced-learn   cần 0.14.2   | đang có 0.14.2
+Python 3.12.3 (OK)
+MÔI TRƯỜNG KHỚP
+[lock] 48 gói trong lock đã kiểm toán; 11 gói ghim trong requirements-smoke.txt
+[INFO] chỉ có trong requirements-smoke (không có trong lock): ['imbalanced-learn']
+[OK] mọi gói trùng tên đều cùng phiên bản với lock
+
+>>> 2/10 Biên dịch
+
+>>> 3/10 Pytest gói A (V3 + V4 = 311 test)
+........................................................................ [ 23%]
+........................................................................ [ 46%]
+........................................................................ [ 69%]
+........................................................................ [ 92%]
+.......................                                                  [100%]
+311 passed in 43.06s
+
+>>> 4/10 Archive split chung (offline)
+[OK] archive split chung hợp lệ: sha256=26f95eee418ae551..., 177.576/38.052/38.052, rời nhau, phủ đủ 253,680 dòng.
+
+>>> 5/10 A4 V4: authorization subject của repo == subject đã duyệt (nguồn bị ràng buộc không bị B5 sửa)
+OK: subject khớp
+
+>>> 6/10 A4 V4: cổng cấp phép — thiếu approval phải dừng, template placeholder phải bị từ chối
+OK: không tạo thư mục kết quả khi thiếu approval
+OK: template chưa điền bị từ chối
+
+>>> 7/10 A4 V4 DEV tổng hợp đủ 32 cấu hình -> kiểm tra độc lập + 17 kiểm thử âm
+[OK] manifest: scope DEV_TRAIN_VALIDATION_ONLY
+[OK] manifest: không có dự đoán/đánh giá/chọn lọc dựa trên held-out: {'held_out_prediction_performed': False, 'held_out_evaluation_performed': False, 'test_derived_selection_performed': False, 'official_a4_a5_test_complete': False}
+[OK] manifest.artifact_sha256 == inventory
+[OK] hash inventory/selection_lock khớp manifest
+[OK] mọi file trong inventory còn đúng hash: []
+[OK] không có file lạ ngoài inventory: []
+[OK] selection_lock khớp inventory
+[OK] không có file mang tên 'test'
+       manifest.json sha256 (ĐĂNG ĐỘC LẬP VÀO NHÓM): b6a0db0549b13d74d27ee69ee889ac942be3f1380491abe5dbd504572148c4db
+[OK] validation_predictions: điểm hữu hạn trong [0,1]
+[OK] A2 và A1 dùng cùng điểm (alias)
+[OK] row_index == tập validation của split (đúng thứ tự)
+[OK] row_index không giao với test
+[OK] y_true khớp nhãn thật
+[OK] 3 fold validation rời nhau và phủ đủ train
+[OK] hợp các fold == train của split
+[OK] fold == StratifiedKFold(3, shuffle, seed 42) trên train theo thứ tự archive
+[OK] AP tính lại == selection.validation_ap
+[OK] AP/ROC-AUC tính lại == validation_metrics.csv
+[OK] ngưỡng F2 (lưới 199, hòa -> nhỏ nhất) tính lại == selection.thresholds
+[OK] ma trận nhầm lẫn, F2, F1-macro, MCC tính lại == validation_metrics.csv
+[OK] FINAL tính lại (AP cao nhất -> ít biến -> thứ tự): A3-5 vs A3-5
+[OK] REDUCED tính lại (k nhỏ nhất thỏa AP(A2)-AP(k) <= 0,01+1e-12, không có -> A2): A3-5 vs A3-5
+[OK] final_threshold == ngưỡng của mô hình FINAL
+[INFO] A3-21 (chỉ đối chứng) vs A2: |ΔAP| = 0.00e+00 (kỳ vọng ~0; không tham gia FINAL)
+[OK] A3-21 không nằm trong ứng viên FINAL
+[OK] cv_results: 10/10/12 cấu hình (tổng 32)
+[OK] lưới đúng thứ tự/giá trị theo protocol (khớp runtime_config)
+[OK] mean_cv_ap == trung bình 3 fold (chưa làm tròn)
+[OK] cấu hình thắng tính lại (CV-AP cao nhất, hòa -> đầu tiên) == selection.selected_configs
+[OK] feature_selection_cv: 4 giá trị k x 3 fold = 12 dòng
+[OK] số đặc trưng: B1/B2/B3/A1/A2/A3-21 = 21; A3-k = k
+[OK] runtime_config.json == v4_support/protocol_v4.json (không lệch protocol)
+
+KẾT LUẬN: ĐẠT
+[INFO] Dataset: số dòng: 3000 (chỉ bắt buộc ở --official)
+[OK] Số đặc trưng: 21
+[INFO] Số mẫu train/validation: 2100/450 (chỉ bắt buộc ở --official)
+[OK] Tỷ lệ train:validation ~ 70:15: train=2100, val=450
+[OK] Random seed: 42
+[OK] Cross-validation 3 fold: 3
+[OK] Ngưỡng: tối ưu F2 trên validation (lưới 199, score >= ngưỡng): positive-class F2 on validation only
+[OK] Primary + secondary metrics có trực tiếp (AP, ROC-AUC, F1, F1-macro, F2, MCC, Recall, Precision, Specificity)
+[OK] Bootstrap khai báo: 1.000 lần, 5 cặp, chỉ chạy trên held-out sau này: 1000 lần, 5 cặp
+[OK] Test không dùng để chọn mô hình/ngưỡng/đặc trưng (cờ manifest)
+[OK] Weighting: scale_pos_weight N0/N1 theo từng lần fit
+
+KẾT LUẬN: ĐẠT
+OK: check_dev_run --official từ chối DEV giả
+.................                                                        [100%]
+17 passed in 13.97s
+
+>>> 8/10 A4 V3 -> A5 trên dữ liệu giả (QA, giữ để hồi quy)
+[A4] status=SMOKE_NOT_RESEARCH_RESULT | split_mode=qa_legacy_test_first_sorted | rows=260/400
+[A5] status=SMOKE_NOT_RESEARCH_RESULT | A4 run=a4_20261130T071837211910Z_5fb467e9dacc
+[OK] thư mục kết quả đầy đủ (chế độ thường)
+
+>>> 8b/10 Cấu hình thực nghiệm chung (F1-macro/MCC bổ sung, kiểm tra tuân thủ)
+..                                                                       [100%]
+2 passed in 1.88s
+[OK] validation_metrics.csv: 10 dòng -> /tmp/tmp.DbN4WxiIX0/sec/secondary_validation_metrics.csv
+[OK] validation_reference_metrics.csv: 10 dòng -> /tmp/tmp.DbN4WxiIX0/sec/secondary_validation_reference_metrics.csv
+[OK] test_metrics.csv: 8 dòng -> /tmp/tmp.DbN4WxiIX0/sec/secondary_test_metrics.csv
+[OK] test_reference_metrics.csv: 8 dòng -> /tmp/tmp.DbN4WxiIX0/sec/secondary_test_reference_metrics.csv
+Sai lệch lớn nhất giữa chỉ số A4 và tính lại từ ma trận nhầm lẫn: 1.11e-16
+[INFO] Dataset: số dòng: 400/260 (chỉ bắt buộc ở --official)
+[OK] Số đặc trưng: 21
+[OK] Tỷ lệ train/val/test: [0.7, 0.15, 0.15]
+[INFO] Số mẫu từng tập: {'train': 182, 'validation': 39, 'test': 39} (chỉ bắt buộc ở --official)
+[OK] Random seed: 42
+[INFO] Cross-validation Stratified 3-fold: cv_folds=2 (chỉ bắt buộc ở --official)
+[OK] Ngưỡng: tối ưu F2 trên validation: maximize_f2_validation, beta=2
+[OK] Chọn k/ngưỡng chỉ trên validation
+[OK] Test chỉ dùng sau khi khóa lựa chọn
+[OK] Primary metric (AP) có mặt
+[OK] Secondary metrics trực tiếp (ROC-AUC, F1, F2, Recall, Precision, Specificity)
+[OK] F1-macro và MCC (bổ sung từ ma trận nhầm lẫn)
+[INFO] Paired bootstrap 1.000 lần, CI 95%: 3 phép so sánh (chỉ bắt buộc ở --official)
+[OK] Bootstrap có paired + cùng chỉ số mẫu
+
+KẾT LUẬN: ĐẠT
+OK: check_shared_config --official từ chối chạy giả
+
+>>> 9a/10 --official phải TỪ CHỐI kết quả giả
+OK: kết quả giả bị từ chối ở chế độ official
+
+>>> 9b/10 Cổng release: A4 trên CSV không chuẩn, không --demo/--quick phải dừng
+OK: A4 official bị chặn
+
+>>> 10/10 Pipeline B (tham chiếu) + đối chiếu
+[synthetic] (6000, 22) pos=0.140 + file 3 lop -> data
+
+>>> Khối runlog nhúng phải đồng bộ với code/runlog.py
+
+>>> Unit test: thẳng hàng 3 lớp (== 2) + ablation fold-local
+........                                                                 [100%]
+8 passed in 0.98s
+
+>>> B2/B3 dev (mô phỏng ô notebook: exec, không có __file__, không có runlog.py)
+
+>>> Kiểm tra bằng chứng 3 lớp + ablation fold-local
+OK: 3 lớp thẳng hàng theo S9; ablation ghi scope fold-local
+
+>>> B4 dev
+
+>>> Pha TEST của B phải bị khóa khi không có B_ALLOW_TEST
+OK: pha TEST của B bị khóa
+
+>>> B2/B3 test (B_FAST=1, không bootstrap)
+
+>>> B4 test (B_FAST=1)
+
+>>> Kiểm tra chặn chạy lại test
+OK: chặn chạy lại
+
+>>> Kiểm tra file kết quả
+
+>>> Vẽ hình
+
+SMOKE TEST: PASS
+mô hình    AP (A4)    AP (B)        Δ  kết quả
+B0          0.1393    0.1393  +0.0000  OK
+B1          0.4042    0.4040  -0.0002  OK
+B2          0.4230    0.4231  +0.0001  OK
+B3          0.4250    0.4258  +0.0008  OK
+A1          0.4260    0.4256  -0.0004  OK
+ĐỐI CHIẾU ĐẠT
+OK: crosscheck bắt được lệch
+
+REPO SMOKE TEST: PASS
+DONE exit=0 sec=215

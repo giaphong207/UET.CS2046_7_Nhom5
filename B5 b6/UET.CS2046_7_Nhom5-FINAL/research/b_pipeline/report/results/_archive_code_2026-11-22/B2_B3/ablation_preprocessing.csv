@@ -1,0 +1,4 @@
+factor,setting,n_final,cv_AP,cv_AP_std,cv_recall_1,cv_f1_macro,cv_auc,delta_AP
+preprocessing,"raw (khong dedup, giu nhan)",253680,0.4065,0.0041,0.1565,0.5837,0.8225,0.0
+preprocessing,dedup (giu nhan),229474,0.4053,0.0044,0.1469,0.5739,0.8059,-0.0012
+preprocessing,noise-majority (khong dedup),253680,0.4059,0.0041,0.1622,0.5886,0.8315,-0.0006

@@ -1,0 +1,16 @@
+feature,selected_by,k,n_selected
+HighBP,xgb_gain,15,15
+GenHlth,xgb_gain,15,15
+HighChol,xgb_gain,15,15
+DiffWalk,xgb_gain,15,15
+Age,xgb_gain,15,15
+HeartDiseaseorAttack,xgb_gain,15,15
+BMI,xgb_gain,15,15
+CholCheck,xgb_gain,15,15
+HvyAlcoholConsump,xgb_gain,15,15
+Sex,xgb_gain,15,15
+Income,xgb_gain,15,15
+Stroke,xgb_gain,15,15
+Education,xgb_gain,15,15
+MentHlth,xgb_gain,15,15
+PhysHlth,xgb_gain,15,15

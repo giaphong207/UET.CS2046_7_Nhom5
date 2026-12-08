@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+.venv/
+.venv-*/
+.env
+.env.*
+.DS_Store
+/results/
+/runs/
+/data/*.csv
+/data/*.zip
+/datasets/
+*.joblib
+*.pkl
+*.pickle
+
+# pipeline B (B5)
+research/b_pipeline/data/*.csv
+research/b_pipeline/data/*.zip

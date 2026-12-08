@@ -1,0 +1,42 @@
+{
+  "status": "APPROVED",
+  "approver": "TEN_NGUOI_DUOC_UY_QUYEN",
+  "approved_at": "ĐIỀN_ISO8601_CÓ_MÚI_GIỜ_VD_2026-11-30T09:00:00+07:00",
+  "reference": "ĐIỀN_THAM_CHIẾU_BIÊN_BẢN_DUYỆT",
+  "decisions_approved": true,
+  "subject": {
+    "dataset_sha256": "19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0",
+    "environment_lock_sha256": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d",
+    "protocol_sha256": "e98b23f99b316df472e2741b73f9cba4f279216e5cc9f57a7aeb3fb485b467c5",
+    "scope": "DEV_TRAIN_VALIDATION_ONLY",
+    "source": {
+      "files": {
+        "research/lead_modeling/a4_a5/scripts/run_a4.py": "70ddd6f990ead324d8bd75be9416213e2ce262f08ac31ea03c7ff9860f5c75a8",
+        "research/lead_modeling/a4_a5/scripts/run_a4_dev.py": "5c6b2c7794a812a2c634dadd41ae37ea6f98e2f105ce6221aca675319f0cbeb7",
+        "research/lead_modeling/a4_a5/scripts/run_a5.py": "2c0a3f8d702a159b6d4cb482338e08a60b79c7072fa5bc31340ce0f594a39066",
+        "research/lead_modeling/a4_a5/scripts/run_group_sensitivity.py": "f5618d513acfdb03bb7056b6e6741c99b7013f479875a997d42c8bde93668d14",
+        "shared_splits/shared_split_indices.npz": "26f95eee418ae5510ce7e2f27369f02cf3385104dadb0b327715ef924c11bae3",
+        "shared_splits/shared_split_manifest.json": "34f958e9975a8df8af5bf021f4c230478bdf30fce08e3e85f3c063bb95c36996",
+        "src/diabetes_research/__init__.py": "f1023acd7cb2c7b1e761f1f69d3e92918e84ffe070581dfc766c8ab2e332f3f0",
+        "src/diabetes_research/analysis.py": "d998cd1bb58b2a08a8c3dee94098e49fc4d5faf0733b124fcb4c7b953fee3940",
+        "src/diabetes_research/artifact_validation.py": "a692637fa48e62eab36e447f3c11e3cb8e7af96c45f170454e4238ed84382343",
+        "src/diabetes_research/core.py": "a6ea6549f69bf5806b1d2e776d59028cc06d84348b1138ac6ddb16b71d350a0a",
+        "src/diabetes_research/dev_v4.py": "35a73db7cee294f8576e99005a74d9db756c3b89752c20225155ec3556658a7a",
+        "src/diabetes_research/group_sensitivity.py": "39e426a7d4f565fbcd24224a91cda3621803511107009933dda92a530ce7bfca",
+        "src/diabetes_research/modeling.py": "1494e383e9cec9bb737350abf504b52c7899c3f69c21311cf8e093d6f6ae8ebc",
+        "src/diabetes_research/paths.py": "546e6b03e6561dbe0f80a0e69b99c5e64f4dcda271382b98abddef11bc7b8136",
+        "src/diabetes_research/provenance.py": "90541cc8b81446d797448f19e97f1a8b943352d34682e7e2e6b1d157cf1b49ff",
+        "src/diabetes_research/sensitivity_contract.py": "1941c124e928fb8ab6287eb84e6feb2de42656ba745674c052a3082262919999",
+        "src/diabetes_research/shared_splits.py": "fbf931986f27728ebfcafa12e455609baa10d068ff06fd54d9f45ccb4c729fff",
+        "src/diabetes_research/v4_policy.py": "72a760089493d094b11bae94b7aafb4b72cb457ca05a79f6cb62b9225b20043b",
+        "v4_support/audited-freeze.txt": "bd9349974eabcd21bb11a219dc8c1eded05a1c86ab8e6133ce0fdf9e544202d8",
+        "v4_support/ordered_tuning_grids.json": "6c61faf90df6d0d140278929eee2ac555074fb8e4e75f3419d16dfdc942a54e1",
+        "v4_support/protocol_amendments_v4.json": "89b5d12e9c14f8b2aa9adae6dc5deaea6e0d7f034e4202f2584ef6967c00227f",
+        "v4_support/protocol_v4.json": "e98b23f99b316df472e2741b73f9cba4f279216e5cc9f57a7aeb3fb485b467c5",
+        "v4_support/requirements-lock.txt": "6864913e08a80c69a6c8aae333bc7cfeb24e8e3264628d56f6346b827eb4b19d"
+      },
+      "sha256": "2d60a11aa100ca2075227148675d1aff5de34e5e77e8a936e3208b96a605c067"
+    },
+    "split_sha256": "26f95eee418ae5510ce7e2f27369f02cf3385104dadb0b327715ef924c11bae3"
+  }
+}
